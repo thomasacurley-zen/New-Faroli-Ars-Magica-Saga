@@ -1,0 +1,16 @@
+---
+title: "Sir Finlo"
+aliases:
+  - "Finlo"
+tags:
+  - noble
+  - isle-of-man
+---
+
+Close associate of the king; open-minded and good-humoured. Was in the party that first met the magi at [[Faroli]].
+
+## Timeline
+
+- **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Sails [[Hotch]] north; quietly realises Hotch's magic is behind the 'miracles'.
+
+*Every chapter that mentions this page is listed under **Backlinks** below.*

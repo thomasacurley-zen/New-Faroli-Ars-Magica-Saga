@@ -1,0 +1,13 @@
+---
+title: "Domnal"
+tags:
+  - companion
+---
+
+Local of the [[Isle of Man]] who knows its spirit places and can dowse; being sized up by [[Faroli]].
+
+## Timeline
+
+- **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Dowses for the Corpse Candles oil in the Curragh.
+
+*Every chapter that mentions this page is listed under **Backlinks** below.*

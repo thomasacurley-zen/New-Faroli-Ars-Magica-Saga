@@ -1,0 +1,16 @@
+---
+title: "Riona ex Diedne"
+aliases:
+  - "Riona"
+tags:
+  - magus
+  - diedne
+---
+
+Maga of [[House Diedne]], formerly of [[Aedan's Barrow]], now at [[Salmon's Eye]]. [[Jalen]] helped her in Eire. Her parens [[Cormac]] died in unusual circumstances.
+
+## Timeline
+
+- **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Offers Faroli Salmon's Eye's old [[Vis Sources|vis sources]] on Mann for alliance; hunts [[Sgoagh]] with Jalen; has Cormac's grimoire opened. Warned off going home by a threat from [[Laimbaird]], she stays at Faroli.
+
+*Every chapter that mentions this page is listed under **Backlinks** below.*

@@ -1,0 +1,16 @@
+---
+title: "Griffons of Faroli"
+aliases:
+  - "griffon"
+tags:
+  - creature
+  - faroli
+---
+
+Faroli keeps two trained griffons in its stables. The wild mother griffon was the last living link to the original covenant.
+
+## Timeline
+
+- **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — The wounded mother griffon attacks the sheep and is killed on [[Fotios]]'s spear.
+
+*Every chapter that mentions this page is listed under **Backlinks** below.*

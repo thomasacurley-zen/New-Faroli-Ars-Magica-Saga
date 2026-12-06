@@ -1,0 +1,19 @@
+---
+title: "Ragnall mac Gofraid"
+aliases:
+  - "King Ragnall"
+  - "Ragnall"
+tags:
+  - noble
+  - isle-of-man
+---
+
+King of Mann and the Isles. Retook his father's throne by beating [[Jarl Gilli]] in single combat. Revered by his men and sparing of their lives.
+
+- Put aside his previous wife for a fae bride provided by [[Faroli]]; the new queen is with child (1005).
+
+## Timeline
+
+- **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Campaigns against the rebel lords of the northern isles; survives [[Sir Eric]]'s attack; wins when [[Castle Leòdamas]] falls and [[Sturri]] surrenders.
+
+*Every chapter that mentions this page is listed under **Backlinks** below.*

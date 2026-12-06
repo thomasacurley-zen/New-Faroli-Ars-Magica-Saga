@@ -1,0 +1,12 @@
+---
+title: "Isle of Man"
+aliases:
+  - "Mann"
+tags:
+  - place
+  - isle-of-man
+---
+
+Island kingdom of [[Ragnall mac Gofraid|King Ragnall]]. Harvests failed badly in 1004–1005. The King's Road runs from the south to the north end.
+
+*Every chapter that mentions this page is listed under **Backlinks** below.*
