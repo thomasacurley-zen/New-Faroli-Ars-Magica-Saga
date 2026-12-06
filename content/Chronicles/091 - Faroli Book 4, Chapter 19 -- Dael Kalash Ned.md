@@ -19,7 +19,7 @@ source: https://rpggeek.com/thread/3718984/faroli-book-4-chapter-19-dael-kalash-
 > [!info] In this chapter
 > **Seasons:** [[1004-3 SUM]] · **Played:** 4/30/26, 5/7/26, 5/14/26, 5/21/26, 5/28/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3718984/faroli-book-4-chapter-19-dael-kalash-ned)
 >
-> **People:** [[Aed]], [[Aemelia]], [[Alexios]], [[Alilainia]], [[Aston]], [[Bjorn]], [[Bollox]], [[Brother Cedric]], [[Callychrowney]], [[Captain Davey]], [[Crispin]], [[Emeric]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Gerard]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Jalen]], [[Jalen's Gnome]], [[John]], [[Johnny Rife]], [[Leofric]], [[Maldouen]], [[Marin]], [[Master Gerrylt]], [[Natalia]], [[Nollick]], [[Praelix]], [[Reynylt]], [[Shailyn]], [[Sir Richard]], [[Tyvor]]
+> **People:** [[Aed]], [[Aemelia]], [[Alexios]], [[Alilainia]], [[Aston]], [[Bjorn]], [[Bollox]], [[Brother Cedric]], [[Callychrowney]], [[Captain Davey]], [[Crispin]], [[Emeric]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Gerard]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Jalen]], [[Jalen's Gnome]], [[John]], [[Jonny Rife]], [[Leofric]], [[Maldouen]], [[Marin]], [[Master Gerrylt]], [[Natalia]], [[Nollick]], [[Praelix]], [[Reynylt]], [[Shailyn]], [[Sir Richard]], [[Tyvor]]
 >
 > **Places:** [[Blackthorn]], [[Burroo Ned]], [[Calf of Man]], [[Castletown]], [[Dael Kalash-Ned]], [[Faroli]], [[Isle of Man]], [[Lezayre]]
 >
@@ -185,7 +185,7 @@ Jalen tries, thinking now that he’s outside the Burroo his magic should work a
 
 Despite Jalen’s invisibility, as he gives up on convincing Crispin and turns to head south toward Faroli (he doesn’t really need the grogs when he’s invisible anyway, right?) his path is suddenly blocked. A little gnome is standing before him, arms crossed and scowling.
 
-	 “Took you long enough!” –Jalen's Gnome
+	 “Took you long enough!” –the gnome
 
 Jalen pushes around the gnome and heads south. Crispin moves to intercept him (the tracks in the grass make it clear enough where he is) but several more gnomes appear and block his way. Jalen doesn’t take any chances and casts _Wizard’s Leap_ to get far out of reach.
 

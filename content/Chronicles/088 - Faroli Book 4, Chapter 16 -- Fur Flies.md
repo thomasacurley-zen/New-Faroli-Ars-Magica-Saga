@@ -13,7 +13,7 @@ source: https://rpggeek.com/thread/3679719/faroli-book-4-chapter-16-fur-flies
 > [!info] In this chapter
 > **Seasons:** [[1004-2 SPR]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3679719/faroli-book-4-chapter-16-fur-flies)
 >
-> **People:** [[Alexios]], [[Barnabas]], [[Bollox]], [[Captain Davey]], [[Crispin]], [[Dory]], [[Flynn]], [[Gerard]], [[Griffen]], [[Ishaq bar Ishodahd]], [[John]], [[Johnny Rife]], [[Laisren]], [[Leofric]], [[Old Nan]], [[Sir Richard]]
+> **People:** [[Alexios]], [[Barnabas]], [[Bollox]], [[Captain Davey]], [[Crispin]], [[Dory]], [[Flynn]], [[Gerard]], [[Griffen]], [[Ishaq bar Ishodahd]], [[John]], [[Jonny Rife]], [[Laisren]], [[Leofric]], [[Old Nan]], [[Sir Richard]]
 >
 > **Places:** [[Castletown]], [[Cregneash]], [[Faroli]], [[Port Erin]]
 >
@@ -55,7 +55,7 @@ In the morning when the villagers come out Alexios holds up fistfulls of the thi
 
 Alexios leads the group back to where John ferries them across. Dory is awake now, but very badly hurt. They drop her off at the infirmary Ishaq has recently completed and Alexios goes to report the news.
 
-It’s agreed that the villagers might not be entirely wrong, especially since there’s no body. A larger group is assembled to return to Cregneash the next night. This time Flynn and Griffin go, with Sir Richard, Alexios, Barnabas, Bol, Jonny, and Leofric. The villagers clearly judge them touched with madness to come back.
+It’s agreed that the villagers might not be entirely wrong, especially since there’s no body. A larger group is assembled to return to Cregneash the next night. This time Flynn and Griffen go, with Sir Richard, Alexios, Barnabas, Bol, Jonny, and Leofric. The villagers clearly judge them touched with madness to come back.
 
 The sun sets and everything is uneventful – until midnight. That’s when the rain starts {Turn for the Worse Whimsy Card}. Flynn casts Cloak of the Duck’s Feathers on himself, noting that he feels a bit of a boost – a slight magic aura here tonight?
 

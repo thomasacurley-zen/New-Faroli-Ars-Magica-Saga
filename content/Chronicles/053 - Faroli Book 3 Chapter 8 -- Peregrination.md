@@ -107,7 +107,7 @@ There’s some confusion with languages until the magi settle on Latin, which en
 >
 >  “Uh… Yeah, you should just come in.” –Hotch
 
-The visitors are led into the courtyard, where they marvel at the barely-tamed young griffin stabled in the room adjacent to the gateway, the gigantic oak tree with striking pink leaves towering in the courtyard, and the perfectly clear glass panes on all the windows overlooking the courtyard. Hotch leads them through the entryway and leaves them in the great hall while he goes to find Flynn.
+The visitors are led into the courtyard, where they marvel at the barely-tamed young griffon stabled in the room adjacent to the gateway, the gigantic oak tree with striking pink leaves towering in the courtyard, and the perfectly clear glass panes on all the windows overlooking the courtyard. Hotch leads them through the entryway and leaves them in the great hall while he goes to find Flynn.
 
 While Ishaq and company wait, Isolde hears the voices and hastens in, somewhat mortified that the guests haven’t been offered proper hospitality. She offers apologies and manages to get across that she’ll have refreshments brought.
 

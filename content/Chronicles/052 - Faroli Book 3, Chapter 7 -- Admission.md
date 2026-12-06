@@ -47,11 +47,11 @@ They cautiously introduce themselves, although everybody’s accent poses a cons
 
 They half-explain that they were until very recently in service to Blackthorn, and meanwhile descend to solid ground, but before they manage to get much of the story out, while saying something about fighting strange men in some magical land, the man from the top of the stairs gestures behind them.
 
- “Well, looks like yer going to be fighting a griffin now!”
+ “Well, looks like yer going to be fighting a griffon now!”
 
 They realize that a strange creature has swept down toward them from the sky. It’s the size of a pony, it’s got huge wings, and it’s coming at them.
 
-A chaotic fight ensues. The little man from the top of the stairs quickly casts a spell, which causes all of the grogs to suddenly grow a good foot taller. Before they manage to deal with the first griffin, a second one lands behind it and joins the fray. But the grogs are (mostly) seasoned warriors, and as a team they manage to get several good wounds in. The beasts are tough, but get worn down. Eventually they manage to get ropes around one, who’s only thrashing feebly at this point, and drive the second one away.
+A chaotic fight ensues. The little man from the top of the stairs quickly casts a spell, which causes all of the grogs to suddenly grow a good foot taller. Before they manage to deal with the first griffon, a second one lands behind it and joins the fray. But the grogs are (mostly) seasoned warriors, and as a team they manage to get several good wounds in. The beasts are tough, but get worn down. Eventually they manage to get ropes around one, who’s only thrashing feebly at this point, and drive the second one away.
 
 Once things calm down the introductions resume, and Flynn invites them to come up to Faroli for some rest after their travels and struggles.
 
@@ -59,7 +59,7 @@ Once things calm down the introductions resume, and Flynn invites them to come u
 
 —
 
-Only minutes after the group reaches Faroli, bearing the trussed griffin, John the Ferryman hustles up to the gate to announce a visitor. It seems to be a magus, a very dour one. He introduces himself as Elemyr of House Guernicus. He’s come in response to their petition to join the Hibernian Tribunal.
+Only minutes after the group reaches Faroli, bearing the trussed griffon, John the Ferryman hustles up to the gate to announce a visitor. It seems to be a magus, a very dour one. He introduces himself as Elemyr of House Guernicus. He’s come in response to their petition to join the Hibernian Tribunal.
 
 Elemyr is obviously a very rules-minded type. He explains, in a very precise manner, that their petition would normally have been accepted with approval by one out of every two magi officially resident in the tribunal. However, there is a problem. The one in two requirement is special, and based on the fact that they were filing to reactivate an existing covenant. It turns out that there are no records of prior recognition of the covenant of Faroli in Hibernia or anywhere else. Elemyr does concede that records indicate a magus named Rhodaur, as well as some of the other names they cited from the Faroli records, but there’s no mention of a covenant that they were associated with.
 

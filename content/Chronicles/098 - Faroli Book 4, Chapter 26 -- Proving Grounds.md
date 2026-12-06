@@ -16,7 +16,7 @@ source: https://rpggeek.com/thread/3756333/faroli-book-4-chapter-26-proving-grou
 > [!info] In this chapter
 > **Seasons:** [[1005-3 SUM]] · **Played:** 8/6/26, 8/13/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3756333/faroli-book-4-chapter-26-proving-grounds)
 >
-> **People:** [[Aed]], [[Alastair]], [[Alexios]], [[Barnabas]], [[Captain Davey]], [[Dory]], [[Fotios]], [[Fredrik]], [[Griffen]], [[Harrel]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Johnny Rife]], [[Keelan]], [[Maia]], [[Sir Richard]], [[The Boar Prince]]
+> **People:** [[Aed]], [[Alastair]], [[Alexios]], [[Barnabas]], [[Captain Davey]], [[Dory]], [[Fotios]], [[Fredrik]], [[Griffen]], [[Harrel]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Jonny Rife]], [[Keelan]], [[Maia]], [[Sir Richard]], [[The Boar Prince]]
 >
 > **Places:** [[Castletown]], [[Dael Kalash-Ned]], [[Douglas]], [[Faroli]], [[Isle of Man]], [[Onchan]], [[Port St. Mary]]
 >
@@ -48,33 +48,33 @@ Ishaq ponders for a minute, then says a bigger boat will be looked into and sugg
 
 ***
 
-Illwan (who has recently told everyone he prefers to be called by name now rather than his old nickname Ratter) and Johnny are on guard duty. They’re grumbling about how their lunch was due to be brought to them a while ago, but they’re both afraid of leaving their post (or really of being blamed for leaving) to check on it.
+Illwan (who has recently told everyone he prefers to be called by name now rather than his old nickname Ratter) and Jonny are on guard duty. They’re grumbling about how their lunch was due to be brought to them a while ago, but they’re both afraid of leaving their post (or really of being blamed for leaving) to check on it.
 
 The bell rings, indicating that John has ferried someone across from the Isle of Man.
 
-Eventually a rather scruffy-looking figure comes shuffling up the path to the covenant. Maybe he’s weary from a long journey, or maybe he’s just that old. Ilwan and Johnny wait, watching, while he approaches.
+Eventually a rather scruffy-looking figure comes shuffling up the path to the covenant. Maybe he’s weary from a long journey, or maybe he’s just that old. Ilwan and Jonny wait, watching, while he approaches.
 
 “Uh… Is it true there’s some soldiers here?” –Harrel
 
 It turns out the man’s name is Harrel, and he’s from the village of Onchan halfway up near the eastern coast of the Isle of Man. He explains that the village has been beset by a group of bandits. They’ve stolen nearly everything in the village, particularly including all the livestock, vital given the crop failure of the last two years. With the king away, and having taken so many of his warriors with him, there’s been no authority to stand against them.
 
-Johnny and Ilwan/Ratter confer, deciding that it’s now officially their duty that one of them should leave their post to fetch someone (and maybe find out about lunch too). Ilwan heads to look for Isolda, reasoning that it’s definitely fair to look for her down by the kitchens.
+Jonny and Ilwan/Ratter confer, deciding that it’s now officially their duty that one of them should leave their post to fetch someone (and maybe find out about lunch too). Ilwan heads to look for Isolda, reasoning that it’s definitely fair to look for her down by the kitchens.
 
-Meanwhile, Johnny suggests they could pass the time entertaining themselves with a dice game, and proceeds to mercilessly win away every penny Harrel has. Harrel is no match for Johnny’s savvy at the game, let alone his ease at switching dice. Eventually they’re down to Harrel betting his socks against everything he lost in the last three rounds…
+Meanwhile, Jonny suggests they could pass the time entertaining themselves with a dice game, and proceeds to mercilessly win away every penny Harrel has. Harrel is no match for Jonny’s savvy at the game, let alone his ease at switching dice. Eventually they’re down to Harrel betting his socks against everything he lost in the last three rounds…
 
 ***
 
 Ilwan finds Isolda in the kitchens where he expected. He interrupts her conversation with the cooks to explain about Harrel’s request. Isolda harumphs a bit, saying it’s really Sir Richard’s place to decide about the disposition of the grogs, but since he’s away with Hotch that’s a problem. She also says that it seems unlikely they could help, since the “most capable soldiers” are mostly away right now. Ilwan takes that as yet another sleight, but doesn’t dare say so. Ilwan tries suggesting that Alastair could perhaps decide in Sir Richard’s place, but Isolda says she’ll take it up with him herself and Ilwan shouldn’t concern himself with it further – except of course to offer Harrel hospitality, since impressions matter.
 
-Ilwan has meanwhile noticed that the plates of food for himself and Johnny have been sitting, evidently forgotten, on a counter near the door. He grabs them and heads back upstairs grumbling.
+Ilwan has meanwhile noticed that the plates of food for himself and Jonny have been sitting, evidently forgotten, on a counter near the door. He grabs them and heads back upstairs grumbling.
 
 Out in the courtyard Ilwan crosses paths with Dory, who’s angrily eating an apple. When Ilwan explains the situation to Dory, she proclaims that they should just go help Harrel, the same way as grogs came and helped when she and her mother and brother were being held up in Eire. They can surely go up, take care of the bandits, and be back before anyone even notices they‘re gone.
 
-Ilwan isn’t quite as convinced as Dory, but he definitely doesn’t say no. Dory heads off to find Barnabas, sure that he’ll be up for it too. Ilwan takes the plates to find Johnny and Harrel (who’s for some reason peeling off his socks), explaining to Harrel that there’s food waiting for him inside. Johnny explains his elaborate idea of telling Isolda that Alastair said they could go, and Alastair that Alexios said so, and so on, but Ilwan isn’t nearly as impressed with the idea as Johnny.
+Ilwan isn’t quite as convinced as Dory, but he definitely doesn’t say no. Dory heads off to find Barnabas, sure that he’ll be up for it too. Ilwan takes the plates to find Jonny and Harrel (who’s for some reason peeling off his socks), explaining to Harrel that there’s food waiting for him inside. Jonny explains his elaborate idea of telling Isolda that Alastair said they could go, and Alastair that Alexios said so, and so on, but Ilwan isn’t nearly as impressed with the idea as Jonny.
 
 Dory heads out looking for Barnabas, and finds him [Hunt 13] practicing climbing the walls of the griffon enclosure. She explains her plan to him, and he doesn’t take much persuading. Back at the gate, Dory sends Harrel to her mother Maia’s alehouse in the village. He protests that he has no coin (left) to pay with, but Dory says to say Dory sent him and it’ll be fine.
 
-As soon as their shift at the gate is done everyone sets out to make quick preparations. Ilwan, who sometimes assists Ishaq with his work in the infirmary, helps himself to some of the rations stored there, as well as an assortment of bandages and such. Johnny gathers some things and, as they pass out through the gates, tells Aed not to wait for them before closing the gate – Johnny reminds Aed of their trip to rescue Angus’s family with several winks. As they walk away, Johnny is still muttering under his breath about how the Alastair/Alexios/Isolda ruse was really a better plan.
+As soon as their shift at the gate is done everyone sets out to make quick preparations. Ilwan, who sometimes assists Ishaq with his work in the infirmary, helps himself to some of the rations stored there, as well as an assortment of bandages and such. Jonny gathers some things and, as they pass out through the gates, tells Aed not to wait for them before closing the gate – Jonny reminds Aed of their trip to rescue Angus’s family with several winks. As they walk away, Jonny is still muttering under his breath about how the Alastair/Alexios/Isolda ruse was really a better plan.
 
 Down at the dock they’re a bit surprised that John – and his ferry – aren’t there. It’s only a minute, though, before they see the boat coming around the curve of the shoreline. But rather than John rowing, it’s Dory’s little brother Keelan. Keelan proudly – but wearily – proclaims that he’s now John’s apprentice and has been practicing rowing.
 
@@ -82,31 +82,31 @@ They get in the boat and John directs Keelan’s rowing. They wobble quite a bit
 
 “Well, I can say at least this… I don’t have any wet socks!” –Harrel
 
-John and Keelan bed down there along the coast, while Dory, Ilwan, Barnabas and Johnny make their way to Port St. Mary before complete darkness falls. They find an alehouse there with all of six tables and arrange a barn they can sleep in for the night. There’s a group of old geezers playing dice at one of the tables, but Johnny doesn’t know if they’re worth the trouble of fleecing.
+John and Keelan bed down there along the coast, while Dory, Ilwan, Barnabas and Jonny make their way to Port St. Mary before complete darkness falls. They find an alehouse there with all of six tables and arrange a barn they can sleep in for the night. There’s a group of old geezers playing dice at one of the tables, but Jonny doesn’t know if they’re worth the trouble of fleecing.
 
 Then Barnabas notices that there’s a group of men at the place across the road, sailors by the look of them. They’re jovial, taking turns singing songs and drinking a great deal. But what’s really interesting is that one of them has a sturdy little wooden box slung at his side and attached by a chain. Each time they order another round he makes a big show of opening it up to pull out one of what seems to be a great many coins in there, then sealing it back up, all the while held close by that chain.
 
-Johnny immediately grasps what Barnabas is seeing and heads across the street. He does an excellent job of getting the guy’s attention [Guile 13] while Barnabas works his way over. Then Barnabas has an idea of his own and prods Dory, who’s not at all clear on what’s going on, but knows she doesn’t want to be insulted. Dory angrily turns and tells the sailor off loudly for what Barnabas convinced her was a “short crack”. Things go downhill quickly, with the sailor confused but indignant and Dory escalating wildly. “Fish breath” is quickly followed by something about “say that to my face” and then Dory comes back with something about “which end is face and which is ass” that’s just too much.
+Jonny immediately grasps what Barnabas is seeing and heads across the street. He does an excellent job of getting the guy’s attention [Guile 13] while Barnabas works his way over. Then Barnabas has an idea of his own and prods Dory, who’s not at all clear on what’s going on, but knows she doesn’t want to be insulted. Dory angrily turns and tells the sailor off loudly for what Barnabas convinced her was a “short crack”. Things go downhill quickly, with the sailor confused but indignant and Dory escalating wildly. “Fish breath” is quickly followed by something about “say that to my face” and then Dory comes back with something about “which end is face and which is ass” that’s just too much.
 
-The sailor swings at Dory, but her armor does a bit to blunt the blow and her anger does even more. She swings back and bloodies his nose. He obviously didn’t expect that from a girl a foot shorter than him, and Barnabas and Johnny expertly fan the flames until the place is descending into an all-out brawl. In the midst of that Johnny gives a good bump [Ledgerdemain 9] which Barnabas times his move to [Ledgerdemain 15], cutting the sailor’s belt cleanly in two and nonchalantly walking away with the belt, chain, and box [Stealth 12].
+The sailor swings at Dory, but her armor does a bit to blunt the blow and her anger does even more. She swings back and bloodies his nose. He obviously didn’t expect that from a girl a foot shorter than him, and Barnabas and Jonny expertly fan the flames until the place is descending into an all-out brawl. In the midst of that Jonny gives a good bump [Ledgerdemain 9] which Barnabas times his move to [Ledgerdemain 15], cutting the sailor’s belt cleanly in two and nonchalantly walking away with the belt, chain, and box [Stealth 12].
 
 Ilwan tries frantically to calm the fight down, but if anything makes it worse [Folk Ken 2, but at least no Botch], taking an elbow to the nose in the process. Before Ilwan can get up off the floor another sailor trips over him and gets a couple of additional bystanders involved [`Turn for the Worse` Whimsy Card]. Everything is a mess.
 
 Ratter/Ilwan manages to get back to his feet and grabs Dory, trying to heft her over his shoulder to get her out of there. The shoulder part doesn’t really work with Dory struggling, but he manages to get her dragged back across the street away from the melee. Meanwhile, behind another building and safely out of sight, Barnabas has pried open the box, finding a great many coins including some exotic gold ones. He tries to make the box look like it broke open upon falling to the ground and discretely leaves it back on the floor near where the sailors had been sitting.
 
-Ilwan/Ratter is still trying to get Dory over his shoulder and away, meanwhile she’s spewing a truly impressive string of curses at Ilwan in her own native Irish Gaelic [12]. He responds nearly as well in his own Scots Gaelic [9]. The scene gradually begins to settle down. Barnabas clears out and heads to the barn, while Johnny stays to watch the rest of the show. There are plenty of bruises and bloody noses around, but eventually things calm. Johnny studiously avoids being noticed paying attention as one of the sailors finds the sliced belt and money box on the floor under their table, notices the clean cut, and looks around suspiciously. [`Things Are Not As They Seem` and `Unexplained Consequences` Whimsy cards got played in the late stages of this, with suggestion of followup events to come eventually.]
+Ilwan/Ratter is still trying to get Dory over his shoulder and away, meanwhile she’s spewing a truly impressive string of curses at Ilwan in her own native Irish Gaelic [12]. He responds nearly as well in his own Scots Gaelic [9]. The scene gradually begins to settle down. Barnabas clears out and heads to the barn, while Jonny stays to watch the rest of the show. There are plenty of bruises and bloody noses around, but eventually things calm. Jonny studiously avoids being noticed paying attention as one of the sailors finds the sliced belt and money box on the floor under their table, notices the clean cut, and looks around suspiciously. [`Things Are Not As They Seem` and `Unexplained Consequences` Whimsy cards got played in the late stages of this, with suggestion of followup events to come eventually.]
 
-Back at the barn, Ilwan/Ratter tends to Dory’s injuries and his own bloody nose, still not understanding how the violence broke out so suddenly. Soon Johnny returns with news of the cut belt, and goes on at some length about how he just knew they should have told Alastair they were going.
+Back at the barn, Ilwan/Ratter tends to Dory’s injuries and his own bloody nose, still not understanding how the violence broke out so suddenly. Soon Jonny returns with news of the cut belt, and goes on at some length about how he just knew they should have told Alastair they were going.
 
-In the morning there’s an extended discussion about whether it’s better to sail or walk up to Onchan. It’s eventually decided that the docks are the last place some of them should be showing their faces, and they make their way on foot to Castle Town. Johnny gets a good deal there on passage to Douglas, at least as long as you don’t mind a ship crowded with scores of cages filled with chickens. Barnabas tries, but decides not to exchange any of his newfound wealth of gold coins here, since the exchange rates he’s offered are terrible [was there a Whimsy Card involved there too?].
+In the morning there’s an extended discussion about whether it’s better to sail or walk up to Onchan. It’s eventually decided that the docks are the last place some of them should be showing their faces, and they make their way on foot to Castle Town. Jonny gets a good deal there on passage to Douglas, at least as long as you don’t mind a ship crowded with scores of cages filled with chickens. Barnabas tries, but decides not to exchange any of his newfound wealth of gold coins here, since the exchange rates he’s offered are terrible [was there a Whimsy Card involved there too?].
 
 Another hour of walking gets them from Douglas to Onchan by early afternoon. The scene is sobering. Crops look terrible and animal pens are utterly empty. The grogs talk briefly with the inhabitants, but the information they need is more on the ground than in the people. Dory has no trouble spotting the trail left as the bandits have taken batch after batch of stolen livestock northward away from the village.
 
-Following the trail, there’s a range of second thoughts. Dory is suddenly realizing that just showing up isn’t necessarily enough to drive the bandits away. Johnny, seeing the number of tracks, realizes that they might well be outnumbered – why didn’t they bring more help? Barnabas and Ilwan/Ratter start muttering about how they don’t actually know that everything Harrel has told them is true.
+Following the trail, there’s a range of second thoughts. Dory is suddenly realizing that just showing up isn’t necessarily enough to drive the bandits away. Jonny, seeing the number of tracks, realizes that they might well be outnumbered – why didn’t they bring more help? Barnabas and Ilwan/Ratter start muttering about how they don’t actually know that everything Harrel has told them is true.
 
 But if there’s one thing this group is good at it’s sneaking. They manage to move quietly and it’s not hard to spot a smudge of smoke in the northern sky. Eventually they find their way to what seems to have once been a small fortification of some sort, mostly fallen into ruin but with a portion recently propped back together. Most of the newly reconstructed portion is a raised walled platform – lookout tower seems too generous a term. But even from this distance it’s easy to see that there are more than half a dozen figures standing watch there, which inspires even greater doubts.
 
-Johnny, his fears about being outnumbered confirmed, looks back and forth to his companions – will someone else state the obvious, that they’re outmatched and need to leave? He doesn’t want to be the one to say it and have them think he’s a coward. Dory turns to look at Ratter/Ilwan, thinking he’s older and should know what to do. Ilwan thinks Sir Richard would surely know what to do in a situation like this… But Sir Richard isn’t here.
+Jonny, his fears about being outnumbered confirmed, looks back and forth to his companions – will someone else state the obvious, that they’re outmatched and need to leave? He doesn’t want to be the one to say it and have them think he’s a coward. Dory turns to look at Ratter/Ilwan, thinking he’s older and should know what to do. Ilwan thinks Sir Richard would surely know what to do in a situation like this… But Sir Richard isn’t here.
 
 And Barnabas keeps watching the watchtower. His eyes are good, and after a few minutes he points out that most of the figures standing there haven’t budged. He says he thinks they might be dummies. Only two of the lookouts seem to be real people.
 
@@ -116,7 +116,7 @@ And then [`Inopportune Arrival` Whimsy Card] a few new bandits come up the trail
 
 The grogs settle in to watch, shifting to better concealment where they still have a good view. Barnabas scouts forward, reaching a vantage point where he can see [14 Awareness with his Keen Vision] that there are a couple of large rough straw pallets in the enclosure that look like they’re serving as beds. Everything is crude and dirty.
 
-Johnny [Keen Hearing Awareness 17] is the first to hear the sounds, but he can’t identify them. It’s Dory who recognizes [Awareness 13] that it’s the squealing of pigs and other animals as they’re slaughtered. That seems like a lot of animals for a few bandits.
+Jonny [Keen Hearing Awareness 17] is the first to hear the sounds, but he can’t identify them. It’s Dory who recognizes [Awareness 13] that it’s the squealing of pigs and other animals as they’re slaughtered. That seems like a lot of animals for a few bandits.
 
 As darkness approaches, a strange drumming begins from the enclosure. The grogs can see enough to tell that there’s a feast going on. Then they spot the feasters faces, which are smeared with blood, maybe as a deliberate decoration?
 
@@ -126,23 +126,23 @@ The bandits are prodding the captive woman ahead of them. They stop and one begi
 
 Played 8/13/26
 
-Ratter/Ilwan makes a speech about picking the bandits off one by one as they pursue the woman. Johnny says that’s crazy talk – there are eight bandits versus only four grogs. But Dory glares until Johnny meekly gives in [Intimidation 6 versus Brave 1 – Johnny is too afraid to refuse to fight].
+Ratter/Ilwan makes a speech about picking the bandits off one by one as they pursue the woman. Jonny says that’s crazy talk – there are eight bandits versus only four grogs. But Dory glares until Jonny meekly gives in [Intimidation 6 versus Brave 1 – Jonny is too afraid to refuse to fight].
 
 So the grogs give chase. The bandits have broken into three groups, fanned out to make sure the woman can’t elude them in either direction. The center group, three of them including the leader, is a bit behind the others, so the grogs can catch up with them and at least briefly have numerical advantage.
 
-Dory’s initial attack takes them by surprise – it’s not unfair to stab in the back if they’re pursuing someone unarmed, right? She thought it was a great lunge and is disappointed at not getting more reaction, but it does stop this group of bandits. Barnabas runs his spear straight into the neck of one and leaves him thrashing on the ground. Johnny lags behind a bit but lets fly with his sling, distracting the leader for a crucial moment. Dory follows up with a great blow that drops the leader and whoops in delight… which might not have been wise under the circumstances.
+Dory’s initial attack takes them by surprise – it’s not unfair to stab in the back if they’re pursuing someone unarmed, right? She thought it was a great lunge and is disappointed at not getting more reaction, but it does stop this group of bandits. Barnabas runs his spear straight into the neck of one and leaves him thrashing on the ground. Jonny lags behind a bit but lets fly with his sling, distracting the leader for a crucial moment. Dory follows up with a great blow that drops the leader and whoops in delight… which might not have been wise under the circumstances.
 
 “Stay down, ya bastard!” –Dory [and a `Say What You Mean` Metawhismy Card]
 
-The remaining bandit from the group manages to get a decent hit in on Dory [Medium Wound] but Johnny’s next slingstone puts him down too.
+The remaining bandit from the group manages to get a decent hit in on Dory [Medium Wound] but Jonny’s next slingstone puts him down too.
 
-Ratter/Ilwan quickly tries to use the bandit’s belts to restrain them. The other two groups of bandits are mostly out of sight now, but will presumably be catching up with their quarry soon. Ilwan quickly tries to tend to the others’ wounds. Johnny, conveniently unhurt (lagging behind can work out), thinks for a minute and then snatches up the horn that one of the bandits had been blowing to signal the others. He ponders, there having been quite a variety of clearly different signals, triple-toots, long-short, and others. Johnny decides to keep it simple and just gives one long bleat, then yells something indistinct as loud as he can. Hopefully that will stop the pursuit of the woman… Right?
+Ratter/Ilwan quickly tries to use the bandit’s belts to restrain them. The other two groups of bandits are mostly out of sight now, but will presumably be catching up with their quarry soon. Ilwan quickly tries to tend to the others’ wounds. Jonny, conveniently unhurt (lagging behind can work out), thinks for a minute and then snatches up the horn that one of the bandits had been blowing to signal the others. He ponders, there having been quite a variety of clearly different signals, triple-toots, long-short, and others. Jonny decides to keep it simple and just gives one long bleat, then yells something indistinct as loud as he can. Hopefully that will stop the pursuit of the woman… Right?
 
-One of the other bandits shouts something back, probably “Whadja catch, Ignaid?” Johnny suddenly regrets that drawing attention away from the woman meant bringing attention to himself. The grogs look at each other and all together turn to run back toward the fortification. Suddenly they’re painfully aware that they’re outnumbered and darkness is close [`I’ve Got a Bad Feeling about This` Whimsy Card]. As they run back toward the meagre shelter of the ramshackle fortification there’s a sudden flash of lightning and then almost immediate crack of thunder, then rain starts to come down hard [`Ominous Omen` Whimsy Card].
+One of the other bandits shouts something back, probably “Whadja catch, Ignaid?” Jonny suddenly regrets that drawing attention away from the woman meant bringing attention to himself. The grogs look at each other and all together turn to run back toward the fortification. Suddenly they’re painfully aware that they’re outnumbered and darkness is close [`I’ve Got a Bad Feeling about This` Whimsy Card]. As they run back toward the meagre shelter of the ramshackle fortification there’s a sudden flash of lightning and then almost immediate crack of thunder, then rain starts to come down hard [`Ominous Omen` Whimsy Card].
 
-Dory is first to the high ground and turns to look for their pursuers. She spots all five, but then there’s another flash of lightning and then she can only spot four. Is one trying to sneak around by a different route? She also realizes that Johnny’s not here – he tripped and fell a couple minutes ago, but nobody realized it. Johnny, by the time he pulls himself together and breaks into a flat-out sprint, is barely a spearlength ahead of the bandits.
+Dory is first to the high ground and turns to look for their pursuers. She spots all five, but then there’s another flash of lightning and then she can only spot four. Is one trying to sneak around by a different route? She also realizes that Jonny’s not here – he tripped and fell a couple minutes ago, but nobody realized it. Jonny, by the time he pulls himself together and breaks into a flat-out sprint, is barely a spearlength ahead of the bandits.
 
-As Johnny runs faster than he ever has in his life he hears a loud squealing from behind him, but he doesn’t dare slow to look back. He manages to vault over the makeshift wall and continues toward the raised lookout platform, but he’s too frantic and only manages to topple the crude ladder down on top of himself and collapse in a heap.
+As Jonny runs faster than he ever has in his life he hears a loud squealing from behind him, but he doesn’t dare slow to look back. He manages to vault over the makeshift wall and continues toward the raised lookout platform, but he’s too frantic and only manages to topple the crude ladder down on top of himself and collapse in a heap.
 
 The other grogs try to defend the wall, but suddenly a figure rises out of the tall dry grass. It’s half again taller than a man and horrific. It’s coming fast, right behind the remaining bandit – there’s only one left in sight.
 
@@ -154,13 +154,13 @@ As that last bandit tries to scramble over the wall, obviously frantically afrai
 
 The boar-creature bends down and shreds the last bandit’s body more, then announces “I will come to my table!” and easily steps over the barricade to approach the table that the bandits had piled skulls and cooked meat on. He begins to noisily and messily devour the roasted pig there as the grogs can’t help but watch.
 
-Eventually he pauses in his feast and turns to talk to Dory. He congratulates her on her successful hunt and demands to know her name. Dory stutters for a moment but then tells him. He asks if she’s willing to serve him, but she manages to stammer out that she’s already sworn to serve others. He offers some of the roast meat, and Dory feels like she has to eat some to appease him. Ilwan does too, then carries some over to Johnny and Barnabas, but neither of them actually eats any.
+Eventually he pauses in his feast and turns to talk to Dory. He congratulates her on her successful hunt and demands to know her name. Dory stutters for a moment but then tells him. He asks if she’s willing to serve him, but she manages to stammer out that she’s already sworn to serve others. He offers some of the roast meat, and Dory feels like she has to eat some to appease him. Ilwan does too, then carries some over to Jonny and Barnabas, but neither of them actually eats any.
 
 While the boar-creature continues to gorge itself the grogs quietly slink away. Once they get out of sight they pause to re-bandage their wounds, but then hasten back to Onchan.
 
 Perhaps unsurprisingly the villagers are grateful but have essentially nothing but thanks to give as reward. The grogs feel jilted, but still they acquitted themselves well and can take satisfaction in that.
 
-They quickly head back to Faroli, hoping their absence hasn’t been noticed. Johnny is again muttering about how they should have told Isolda that Alastair said… but nobody is paying him any attention.
+They quickly head back to Faroli, hoping their absence hasn’t been noticed. Jonny is again muttering about how they should have told Isolda that Alastair said… but nobody is paying him any attention.
 
 ***
 
@@ -176,9 +176,9 @@ Aed makes the mistake of letting Alastair hear him snickering at the others [`Sc
 
 ***
 
-Johnny and Barnabas are on duty at the gate, sweltering under the hot sun in their armor – Alastair has decreed that they’ll keep loaded packs on while on guard duty “to get ‘em in shape.” A couple of the farmers come running up the hill to the covenant. They’re panting for breath but manage to gasp out something about the griffon attacking the sheep.
+Jonny and Barnabas are on duty at the gate, sweltering under the hot sun in their armor – Alastair has decreed that they’ll keep loaded packs on while on guard duty “to get ‘em in shape.” A couple of the farmers come running up the hill to the covenant. They’re panting for breath but manage to gasp out something about the griffon attacking the sheep.
 
-Johnny and Barnabas launch into their usual argument about whether someone should go fetch someone, which of them it should be, who they should fetch. It’s hurried this time since the farmers seem so urgent. Barnabas hustles off to tell Isolda, who immediately redirects him to go tell Ishaq as Disceptator. Ishaq is down in the infirmary, so Barnabas runs back out the gate.
+Jonny and Barnabas launch into their usual argument about whether someone should go fetch someone, which of them it should be, who they should fetch. It’s hurried this time since the farmers seem so urgent. Barnabas hustles off to tell Isolda, who immediately redirects him to go tell Ishaq as Disceptator. Ishaq is down in the infirmary, so Barnabas runs back out the gate.
 
 Ishaq quickly sends Barnabas running right back to tell Isolda to bring Griffen (since she has the enchanted badge and can go up the the third floor where the magi have their labs). Meanwhile the general commotion brings most of the grogs up. Everyone converges in the courtyard and heads down in the direction the farmers had indicated, toward the griffon’s nest.
 
@@ -192,7 +192,7 @@ Griffen begins scratching the end of his staff in a large circle surrounding all
 
 “I was hoping it would make it run away” –Ishaq
 
-“What if _we_ run away?” –Johnny
+“What if _we_ run away?” –Jonny
 
 Griffen tries casting _Demon’s Eternal Oblivion_, but it has no apparent effect. Jalen has had a minute to consider now [Magic Theory 16] and realizes that Griffen is on to something but slightly off the mark. He tries a spontaneous counterpart, _Oblivion of the Magical Creature_, aiming for a first magnitude effect with the best Penetration he can manage. He gives it everything he’s got and [Level 25.5, so penetration of 20.5] takes some satisfaction in hearing the griffon screech again, this time more a wail of anguish than rage. The griffon is visibly a bit less awesome than it was a moment ago.
 

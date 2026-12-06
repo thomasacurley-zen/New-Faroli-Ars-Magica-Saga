@@ -17,7 +17,7 @@ source: https://rpggeek.com/thread/3570254/faroli-book-3-chapter-27-the-cairn
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]], [[1002-3 SUM]] · **Played:** 8/21/25, 8/28/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3570254/faroli-book-3-chapter-27-the-cairn)
 >
-> **People:** [[Aemelia]], [[Alastair]], [[Brigid Cintyre]], [[Brother Cedric]], [[Byrum]], [[Dordalus]], [[Emeric]], [[Eormenhild]], [[Fredrik]], [[Gram]], [[Griffen]], [[Ilvitch]], [[Jalen]], [[Johnny Rife]], [[Lloryn]], [[Mary Lloryn]], [[Sir Richard]], [[UCKOBACH]]
+> **People:** [[Aemelia]], [[Alastair]], [[Brigid Cintyre]], [[Brother Cedric]], [[Byrum]], [[Dordalus]], [[Emeric]], [[Eormenhild]], [[Fredrik]], [[Gram]], [[Griffen]], [[Ilvitch]], [[Jalen]], [[Jonny Rife]], [[Lloryn]], [[Mary Lloryn]], [[Sir Richard]], [[UCKOBACH]]
 >
 > **Places:** [[Blackthorn]], [[Dachaigh Eòlais]], [[Darkstone]], [[Faroli]], [[Latraland]]
 
@@ -46,7 +46,7 @@ So I really think that unburying it in hopes that it can protect the village is 
 
 And the other first thing we did was to return to the stone cairn north of town to be sure that everything was still the same there. Only it wasn’t. Well, I should also say that on the walk up there we noticed that they’ve raised a marker, sort of a pillar, in the spot where they reburied the remains of the Romans, or whoever the past villagers were, the ones who had haunted the place once their graves were disturbed in plowing the new field.
 
-But as I said, the cairn wasn’t the same. Well, the first thing anyone noticed – it was Fredrik of course, he’s quite good at spotting things I’ve noticed – well he noticed that there was a shattered and burned cask. We decided it must be the one that Johnny Rife and his friends had brought up. Of course that doesn’t explain why it would be charred like it was. But it was. And Fredrik also found a knife that was twisted and looked to have been somewhat melted, and it had the initials JR on it, which of course we recognized and understood.
+But as I said, the cairn wasn’t the same. Well, the first thing anyone noticed – it was Fredrik of course, he’s quite good at spotting things I’ve noticed – well he noticed that there was a shattered and burned cask. We decided it must be the one that Jonny Rife and his friends had brought up. Of course that doesn’t explain why it would be charred like it was. But it was. And Fredrik also found a knife that was twisted and looked to have been somewhat melted, and it had the initials JR on it, which of course we recognized and understood.
 
 Well, as I said, something had changed about the cairn. Specifically the door. Well, it’s not exactly a door, but a huge upright stone slab that serves as a door, in the sense that it sealed the doorway. Except now it doesn’t. It’s shoved a bit to the side now. And there’s an orange glow, really quite bright, from inside that you can see perfectly well through the gap.
 

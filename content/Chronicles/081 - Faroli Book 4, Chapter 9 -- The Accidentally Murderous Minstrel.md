@@ -15,7 +15,7 @@ source: https://rpggeek.com/thread/3641047/faroli-book-4-chapter-9-the-accidenta
 > [!info] In this chapter
 > **Seasons:** [[1003-3 SUM]] · **Played:** 12/11/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3641047/faroli-book-4-chapter-9-the-accidentally-murderous)
 >
-> **People:** [[Alastair]], [[Bartholomew]], [[Brother Alfonse]], [[Creeney]], [[Crispin]], [[Emeric]], [[Father Taig]], [[Fredrik]], [[Gerard]], [[Griffen]], [[Gustav]], [[Hotch]], [[Inen]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Johnny Rife]], [[Kieran Craig]], [[Lord Phillip]], [[Mungo Craig]], [[Natalia]], [[Olivia]], [[Otto]], [[Paul]], [[Rhodour]], [[Sir Richard]], [[Thomas]]
+> **People:** [[Alastair]], [[Bartholomew]], [[Brother Alfonse]], [[Creeney]], [[Crispin]], [[Emeric]], [[Father Taig]], [[Fredrik]], [[Gerard]], [[Griffen]], [[Gustav]], [[Hotch]], [[Inen]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Jonny Rife]], [[Kieran Craig]], [[Lord Phillip]], [[Mungo Craig]], [[Natalia]], [[Olivia]], [[Otto]], [[Paul]], [[Rhodour]], [[Sir Richard]], [[Thomas]]
 >
 > **Places:** [[Darkstone]], [[Faroli]], [[Jurby]]
 >
@@ -24,9 +24,9 @@ source: https://rpggeek.com/thread/3641047/faroli-book-4-chapter-9-the-accidenta
 
 July 1003
 
-It’s nearing lunchtime. Johnny and Gerard are on watch at Faroli’s gate, bored and not enjoying the heat. They’re startled – Johnny jumps – when the magical bell rings. Has John the ferryman actually used it like he’s supposed to? Johnny and Gerard look at each other in confusion. Gerard tells Johnny to run and fetch Master Hotch or Isolda.
+It’s nearing lunchtime. Jonny and Gerard are on watch at Faroli’s gate, bored and not enjoying the heat. They’re startled – Jonny jumps – when the magical bell rings. Has John the ferryman actually used it like he’s supposed to? Jonny and Gerard look at each other in confusion. Gerard tells Jonny to run and fetch Master Hotch or Isolda.
 
-Johnny thinks it over as he trots across the courtyard and decides Isolda is a good enough excuse to check in the kitchen and see if anything tasty might be within reach. He indeed finds Isolda (and a couple of fresh-baked rolls) and relays news of the bell’s ringing to her.
+Jonny thinks it over as he trots across the courtyard and decides Isolda is a good enough excuse to check in the kitchen and see if anything tasty might be within reach. He indeed finds Isolda (and a couple of fresh-baked rolls) and relays news of the bell’s ringing to her.
 
 Isolda promptly makes her way upstairs (she can – with the Steward’s badge she doesn’t activate the enchanted statue) and knocks at Hotch’s door. He’s Disceptator, so she willingly passes these matters off to him. Within, Hotch jumps a bit at the knock and spills the vial he was carefully pouring from. The puddle on his lab table sizzles for a few heartbeats before Hotch casts a quick perdo aquam spell to remove it. He calls for Isolda to enter.
 
@@ -36,7 +36,7 @@ Isolda promptly makes her way upstairs (she can – with the Steward’s badge s
 
       “Don’t you think they did?” –Isolda, squinting to see the strange discoloration continuing to slowly darken across the table
 
-Downstairs, Johnny heads back toward the courtyard, then thinks better of it and lingers at the end of the hallway by Rupert’s scriptorium, trusting that nobody will notice him there. But Nat, heading out to the courtyard to sit under what she’s come to consider her tree, notices him in passing and mutters.
+Downstairs, Jonny heads back toward the courtyard, then thinks better of it and lingers at the end of the hallway by Rupert’s scriptorium, trusting that nobody will notice him there. But Nat, heading out to the courtyard to sit under what she’s come to consider her tree, notices him in passing and mutters.
 
       “Did not know early lunch today.” –Nat, with heavy eastern accent
 
@@ -50,11 +50,11 @@ Hotch brings the visitors to the great hall, sending for refreshment. They intro
 
       “Only at midsummer.” – Hotch, even more quietly
 
-Johnny, at Isolda’s direction, fetches a jug of wine and tray of fine glasses up from the cellar, taking a quick swig on his way up the stairs where nobody can see.
+Jonny, at Isolda’s direction, fetches a jug of wine and tray of fine glasses up from the cellar, taking a quick swig on his way up the stairs where nobody can see.
 
 Fairly quickly Craig gets to his point, which is that the king asks that “his wizards” investigate two recent deaths up in Jurby. It seems that although many are taking the events to be coincidence, some are concerned. It’s possible for someone to fall and injure himself while walking along a road on level ground, of course, and conceivable that he might snap his neck doing so, but... Hotch readily agrees that they’ll make their way up on the morrow.
 
-Brother Alfonse declares that he’s been directed to extend greetings and well-wishes from Novice Crispin to Sir Rikard. Johnny squints in puzzlement before realizing it’s Sir Richard he must mean. Brother Alfonse stutters on at some length about how well Novice Crispin (Johnny’s not sure what that “Novice” part means, but he keeps saying it, doesn’t he?) is enjoying life at the monastery and in attendance to the Bishop.
+Brother Alfonse declares that he’s been directed to extend greetings and well-wishes from Novice Crispin to Sir Rikard. Jonny squints in puzzlement before realizing it’s Sir Richard he must mean. Brother Alfonse stutters on at some length about how well Novice Crispin (Jonny’s not sure what that “Novice” part means, but he keeps saying it, doesn’t he?) is enjoying life at the monastery and in attendance to the Bishop.
 
 Hotch, in an effort to be courteous, invites the visitors to stay for the night. Craig declines, saying he has many other matters to attend to, but Brother Alfonse goes on at some length about how well he appreciates the invitation to stay for a while. Craig looks more than a little relieved to be rid of Alfonse and mutters something about overstaying one’s welcome.
 

@@ -18,7 +18,7 @@ source: https://rpggeek.com/thread/3762839/faroli-book-4-chapter-27-sgoagh
 > [!info] In this chapter
 > **Seasons:** [[1005-3 SUM]], [[1005-4 AUT]] · **Played:** 8/20/26, 8/27/26, 9/3/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3762839/faroli-book-4-chapter-27-sgoagh)
 >
-> **People:** [[Aed]], [[Alastair]], [[Bjorn]], [[Boyd]], [[Ciaran]], [[Connla]], [[Cormac]], [[Daire]], [[Domnal]], [[Dory]], [[Fotios]], [[Griffen]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Jalen]], [[John]], [[Johnny Rife]], [[Kaithlyn]], [[Laisren]], [[Leofric]], [[Natalia]], [[Orla]], [[Rhodour]], [[Riona ex Diedne]], [[Tyvor]]
+> **People:** [[Aed]], [[Alastair]], [[Bjorn]], [[Boyd]], [[Ciaran]], [[Connla]], [[Cormac]], [[Daire]], [[Domnal]], [[Dory]], [[Fotios]], [[Griffen]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Jalen]], [[John]], [[Jonny Rife]], [[Kaithlyn]], [[Laisren]], [[Leofric]], [[Natalia]], [[Orla]], [[Rhodour]], [[Riona ex Diedne]], [[Tyvor]]
 >
 > **Places:** [[Aedan's Barrow]], [[Calf of Man]], [[Curragh Mooar]], [[Dael Kalash-Ned]], [[Faroli]], [[Isle of Man]], [[Laimbaird]], [[Malew]], [[Marown]], [[Salmon's Eye]], [[South Barrule]], [[Sulby]]
 >
@@ -156,13 +156,13 @@ Quote:
 The Wind Screams of South Barrule
 When the wild autumn gales howl across the stone cairn of South Barrule, the roaring air condenses into a fine, frost-like powder along the lee side of the ancient rocks. Containing three pawns of _Auram vis_, this delicate dust must be gathered using silver scrapers and sealed instantly into airtight glass vials before the first rays of the morning sun melt the frost and scatter the trapped winds
 
-Griffen, the day after Jalen and Ishaq depart, prepares to go harvest the _auram vis_ from the cairn of South Barrule. With so many of the grogs already gone his selection is limited. He selects Bjorn first. His next pick, Laisren, is nowhere to be found. Alastair is nearly apoplectic and soon has some of the farmers combing the island, but there’s no sign of Laisren. John the ferryman insists that he hasn’t seen Laisren in several days, and certainly didn’t row him to the far side of the strait. Griffen shrugs and rounds up Johnny and Ratter (who at first he forgets to call Ilwan).
+Griffen, the day after Jalen and Ishaq depart, prepares to go harvest the _auram vis_ from the cairn of South Barrule. With so many of the grogs already gone his selection is limited. He selects Bjorn first. His next pick, Laisren, is nowhere to be found. Alastair is nearly apoplectic and soon has some of the farmers combing the island, but there’s no sign of Laisren. John the ferryman insists that he hasn’t seen Laisren in several days, and certainly didn’t row him to the far side of the strait. Griffen shrugs and rounds up Jonny and Ratter (who at first he forgets to call Ilwan).
 
 Before leaving, Griffen reads the description of the source again and realizes he’d better do something about the silver scrapers mentioned. He takes some of the silver from Dael Kalash Ned down to Tyvor the smith and explains what he needs. Tyvor nods and gets to work, quickly producing a scraper that fits what Griffen has in mind [and nobody’s aware of the Botch he rolled in the process].
 
 Griffen leads the group, taking the ferry and then heading north on foot. They don’t make great time because of Bjorn’s limp, but nobody minds the gentle pace. It only takes a few hours to reach Malew, and the mountain is easily in sight from there. They set up camp and wait for the winds.
 
-While Johnny and Griffen sleep to be rested for the night ahead (or just to avoid work in Johnny’s case), Ilwan and Bjorn stand watch. A maiden comes up the path carrying a load of laundry and stops to talk, introducing herself as Kaithlyn. She’s heard of these men from Faroli and asks if the stories she’s heard are true and what their quest is now.
+While Jonny and Griffen sleep to be rested for the night ahead (or just to avoid work in Jonny’s case), Ilwan and Bjorn stand watch. A maiden comes up the path carrying a load of laundry and stops to talk, introducing herself as Kaithlyn. She’s heard of these men from Faroli and asks if the stories she’s heard are true and what their quest is now.
 
 “We’re just… somethin’ with rocks?” –Bjorn
 
@@ -172,7 +172,7 @@ Bjorn launches into the story of the fight against the griffon and Kaithlyn is f
 
 Bjorn looks mystified for a moment, then realization shows on his face. He jumps up and hurries down the trail after her.
 
-Half an hour later Bjorn comes back into sight, a broad grin on his face. Ratter does a decent job of making it appear to be an accident when he kicks a pack clattering over, waking Griffen, just in time to see Bjorn returning. But Griffen thinks nothing of it, presuming Bjorn was relieving himself or some such. Ratter mumbles something under his breath to Johnny about how nobody else ever gets in trouble for anything.
+Half an hour later Bjorn comes back into sight, a broad grin on his face. Ratter does a decent job of making it appear to be an accident when he kicks a pack clattering over, waking Griffen, just in time to see Bjorn returning. But Griffen thinks nothing of it, presuming Bjorn was relieving himself or some such. Ratter mumbles something under his breath to Jonny about how nobody else ever gets in trouble for anything.
 
 Night falls and eventually there’s a stiff wind. Griffen sees a bit of frost forming on the cliff, but thinks there must be more to come if he’s to scrape off enough to see. He waits. He waits more. Finally as dawn nears he decides he’d best take what he can get, but as he nears it with the scraper, the first rays of the morning sun appear and the frost disappears.
 
@@ -184,7 +184,7 @@ Everyone sits to wait and see if the wind will return, which seems likely after 
 
 “Ah… help me with… a thing? Over there?” –Kaithlyn
 
-Griffen nods. Bjorn and Kaithlyn head down the trail. Johnny says something about needing to do his business and heads off in the other direction, but once out of sight circles around to spy on Kaithlyn and Bjorn [That was a 4 on his Stealth trying to leave camp unobtrusively, but then a 12 to spy unnoticed]. Bjorn returns shortly before sunset, another stupid grin on his face. [An `Unexpected Consequence` Whimsy Card came out – whatever could that be about?]
+Griffen nods. Bjorn and Kaithlyn head down the trail. Jonny says something about needing to do his business and heads off in the other direction, but once out of sight circles around to spy on Kaithlyn and Bjorn [That was a 4 on his Stealth trying to leave camp unobtrusively, but then a 12 to spy unnoticed]. Bjorn returns shortly before sunset, another stupid grin on his face. [An `Unexpected Consequence` Whimsy Card came out – whatever could that be about?]
 
 They climb the rest of the way up the mountain. At one point Bjorn slips again but Ratter is right there, alert and in position to catch him. Meanwhile Griffen, walking right behind Ratter, also slips and falls, bashing his forehead on a rock and bleeding profusely (as headwounds tend to).
 
@@ -200,7 +200,7 @@ Ratter lapses into his characteristic pessimistic brooding, despairing that he�
 
 By the time they reach the top the howling wind has resumed. It’s now really disturbing how mournful it sounds. Griffen in particular is troubled by it and finds himself jittery [failed to resist the magical effect, so now suffering a -3 penalty on all Dex activities. Not that wizards have that many Dex activities, really, right?].
 
-The frost is forming thickly on the rocks now, and Griffen is eager to collect it, but his shaky hands are a problem. Bjorn offers to help, but Griffen is fairly sure that it requires a wizard’s sensibility to do it properly. Bjorn calls Johnny over to help screen Griffen from the wind. Griffen, carefully doing his best with the silver scraper, gets some frost into a glass vial… but then drops it. He tries again, but the vial jitters just as the frost falls, scattering on the ground. He takes a deep breath and moves over to try the last batch. He ever so carefully draws the scraper across the rock, making sure to get every speck of frost that he can. He gets a large sample onto the scraper.
+The frost is forming thickly on the rocks now, and Griffen is eager to collect it, but his shaky hands are a problem. Bjorn offers to help, but Griffen is fairly sure that it requires a wizard’s sensibility to do it properly. Bjorn calls Jonny over to help screen Griffen from the wind. Griffen, carefully doing his best with the silver scraper, gets some frost into a glass vial… but then drops it. He tries again, but the vial jitters just as the frost falls, scattering on the ground. He takes a deep breath and moves over to try the last batch. He ever so carefully draws the scraper across the rock, making sure to get every speck of frost that he can. He gets a large sample onto the scraper.
 
 And then the scraper catches on the lip of the vial as Griffen tries to deposit it. The scraper and vial both shatter. The frost scatters, the last of it for the year lost. [A `Say What You Mean` MetaWhimsy Card is played and] Griffen curses profusely, earning quite a bit of extra respect from the grogs who didn’t realize his vocabulary included some of those words.
 

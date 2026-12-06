@@ -15,7 +15,7 @@ source: https://rpggeek.com/thread/3648981/faroli-book-4-chapter-12-mist-and-tho
 > [!info] In this chapter
 > **Seasons:** [[1003-4 AUT]] · **Played:** 1/15/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3648981/faroli-book-4-chapter-12-mist-and-thorns)
 >
-> **People:** [[Bollox]], [[Captain Davey]], [[Emeric]], [[Flynn]], [[Fredrik]], [[Griffen]], [[Ishaq bar Ishodahd]], [[Johnny Rife]], [[King of Storms]], [[Natalia]], [[The Lady of Mist and Ice]], [[The Lady of Red Roses]], [[The Lord of Shadows and Thorns]], [[Turnip]]
+> **People:** [[Bollox]], [[Captain Davey]], [[Emeric]], [[Flynn]], [[Fredrik]], [[Griffen]], [[Ishaq bar Ishodahd]], [[Jonny Rife]], [[King of Storms]], [[Natalia]], [[The Lady of Mist and Ice]], [[The Lady of Red Roses]], [[The Lord of Shadows and Thorns]], [[Turnip]]
 >
 > **Places:** [[Calf of Man]], [[Douglas]], [[Faroli]], [[Tower of Cassiris]]
 

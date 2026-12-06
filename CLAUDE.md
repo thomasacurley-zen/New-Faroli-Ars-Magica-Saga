@@ -5,8 +5,12 @@ It is published with Quartz to GitHub Pages on every push to `main` (`.github/wo
 
 ## Golden rule
 
-**Only material from the official, posted chronicles goes here.** No GM notes, secrets, plans or
-speculation. If a fact is not in a posted chapter, leave it out.
+**Material from the official, posted chronicles goes here**, plus limited additions of information the
+players already know that never made it into a post (e.g. the full text of a letter or handout), when Tom
+supplies or approves it. No GM notes, secrets, plans or speculation.
+
+Tom has approved light corrections to chapter text for consistency: the creatures are always `griffon`
+(the magus is `Griffen`); `Jonny Rife` (not Johnny).
 
 ## Layout (everything under `content/`)
 

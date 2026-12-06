@@ -16,7 +16,7 @@ source: https://rpggeek.com/thread/3618855/faroli-book-4-chapter-8-jalen-in-hibe
 > [!info] In this chapter
 > **Seasons:** [[1003-3 SUM]] · **Played:** 11/13/25, 11/20/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3618855/faroli-book-4-chapter-8-jalen-in-hibernia)
 >
-> **People:** [[Aed]], [[Astrid]], [[Bjorn]], [[Bran]], [[Cian ex Flambeau]], [[Crispin]], [[Emeric]], [[Flann Mainistrech]], [[Flynn]], [[Fredrik]], [[Gaius]], [[Gerard]], [[Gram]], [[Hotch]], [[Ilwan]], [[Jalen]], [[Jalen's Gnome]], [[John]], [[Johnny Rife]], [[Keiron]], [[Laisren]], [[Leofric]], [[Maia]], [[Orla]], [[Ranulf]], [[Riona ex Diedne]], [[Sir Richard]], [[The Maid of Withering Winds]], [[Tyvor]], [[Xavier]]
+> **People:** [[Aed]], [[Astrid]], [[Bjorn]], [[Bran]], [[Cian ex Flambeau]], [[Crispin]], [[Emeric]], [[Flann Mainistrech]], [[Flynn]], [[Fredrik]], [[Gaius]], [[Gerard]], [[Gram]], [[Hotch]], [[Ilwan]], [[Jalen]], [[Jalen's Gnome]], [[John]], [[Jonny Rife]], [[Keiron]], [[Laisren]], [[Leofric]], [[Maia]], [[Orla]], [[Ranulf]], [[Riona ex Diedne]], [[Sir Richard]], [[The Maid of Withering Winds]], [[Tyvor]], [[Xavier]]
 >
 > **Places:** [[Aedan's Barrow]], [[Brosia]], [[Calf of Man]], [[Dalkey Port]], [[Darkstone]], [[Dublin]], [[Faroli]], [[Geata na Slighe]], [[Isle of Man]], [[Killgobbin High Cross]], [[Oxen and Hare]], [[Port Erin]], [[Salmon's Eye]]
 >
@@ -152,7 +152,7 @@ But then there was a small noise from down near my feet. I looked down and saw t
 Back on the Calf of Man:
 June 1003, Angus’s Pub-to-Be
 
-Johnny, Tyvor, Fredrik, and John are playing cards and enjoying the outstanding ale brewed by Angus’s wife Maia. Tyvor is losing rather badly, and Fredrik is up the most (despite the fact that Jonny has been cheating quite a bit).
+Jonny, Tyvor, Fredrik, and John are playing cards and enjoying the outstanding ale brewed by Angus’s wife Maia. Tyvor is losing rather badly, and Fredrik is up the most (despite the fact that Jonny has been cheating quite a bit).
 
 Four strangers walk in, which is saying something on the isolated Calf of Man. There’s a tall man with an elaborate mustache, a shorter man with a bright orange beard, a quiet woman with a pair of axes at her belt, and a heavily cloaked man carrying a thick book. Everyone is surprised that anyone could arrive unbeknownst, especially with John the ferryman right here.
 
@@ -168,4 +168,4 @@ Gaius then challenges anyone to guess the number of pages in the book he carries
 
 And finally Xavier challenges anyone to race him out to the sheep pasture, the winner being first to grab a ram by the horns at the edge of the pasture. He bolts the second he’s done issuing the challenge. Ratter and Bjorn (who has a bad limp) immediately jump up to follow. Bjorn ends up winning by whispering to the black ram that he needs a favor, and it bows its head to him. Bjorn tells Xavier that he needs no prize. Xavier declares that it’s a rare honor to have beaten him at a contest of his choosing. Astrid mutters something about “fourteen in a row.”
 
-There’s more card playing, and Johnny {Ledgerdemain 14} manages some remarkable wins. In the morning Fredrik is terribly hungover, so his friend Emeric takes his guard shift for him. Fredrik goes for a walk out around the isle to clear his head. At the docks he spies Astrid pulling a boat seemingly out of thin air and setting it in the water, whereupon the Eventide Company embarks and the boat seems to sail itself away to sea.
+There’s more card playing, and Jonny {Ledgerdemain 14} manages some remarkable wins. In the morning Fredrik is terribly hungover, so his friend Emeric takes his guard shift for him. Fredrik goes for a walk out around the isle to clear his head. At the docks he spies Astrid pulling a boat seemingly out of thin air and setting it in the water, whereupon the Eventide Company embarks and the boat seems to sail itself away to sea.

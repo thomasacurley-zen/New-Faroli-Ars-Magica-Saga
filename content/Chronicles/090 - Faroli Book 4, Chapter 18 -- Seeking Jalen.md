@@ -16,7 +16,7 @@ source: https://rpggeek.com/thread/3697114/faroli-book-4-chapter-18-seeking-jale
 > [!info] In this chapter
 > **Seasons:** [[1004-3 SUM]] · **Played:** 3/26/26, 4/9/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3697114/faroli-book-4-chapter-18-seeking-jalen)
 >
-> **People:** [[Aed]], [[Aemelia]], [[Alastair]], [[Barnabas]], [[Bjorn]], [[Bollox]], [[Crispin]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Jalen's Gnome]], [[Johnny Rife]], [[Laisren]], [[Natalia]], [[Rhyddech]], [[Roland]], [[Sir Richard]], [[The Maid of Withering Winds]], [[William]], [[Zalaf]]
+> **People:** [[Aed]], [[Aemelia]], [[Alastair]], [[Barnabas]], [[Bjorn]], [[Bollox]], [[Crispin]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Jalen's Gnome]], [[Jonny Rife]], [[Laisren]], [[Natalia]], [[Rhyddech]], [[Roland]], [[Sir Richard]], [[The Maid of Withering Winds]], [[William]], [[Zalaf]]
 >
 > **Places:** [[Burroo Ned]], [[Calf of Man]], [[Cregneash]], [[Dael Kalash-Ned]], [[Faroli]], [[Isle of Man]], [[Lezayre]]
 >

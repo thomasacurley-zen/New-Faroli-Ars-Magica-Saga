@@ -14,7 +14,7 @@ Wild-haired hermit living in the ruined hamlet on the [[Calf of Man]], who scare
 
 ## Timeline
 
-- **[[019 - Faroli Chapter 4A|Ch. 19]]** — Shows the apprentices the island, its standing stones and the jetty, and mentions the griffin.
+- **[[019 - Faroli Chapter 4A|Ch. 19]]** — Shows the apprentices the island, its standing stones and the jetty, and mentions the griffon.
 - **[[022 - Faroli Chapter 4D|Ch. 22]]** — Opens the gate, delivers Rhodour's message, and moves into Faroli as Gatekeeper. Has two sons on the Isle of Man, [[Geoffrey]] the smith and [[Allister]] the shepherd.
 
 ## Background

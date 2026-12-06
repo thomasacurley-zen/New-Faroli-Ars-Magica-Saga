@@ -23,7 +23,7 @@ source: https://rpggeek.com/thread/3237030/faroli-chapter-8-scenes-from-a-spring
 Played 01/08/2024
 
 We begin in very early summer of the year 1000 AD.
-At this point, the apprentices have been living at Faroli for nearly two months. A couple of men have brought their families over from the Isle of Man and are starting to get the herd of sheep thinned (with no predators other than the griffin, the herd has grown much larger than it should be). Mutton becomes a staple as they begin to cull the weaker and older animals. A new saying is coined, “Nutten’ but mutton,” in reference to the culinary options.
+At this point, the apprentices have been living at Faroli for nearly two months. A couple of men have brought their families over from the Isle of Man and are starting to get the herd of sheep thinned (with no predators other than the griffon, the herd has grown much larger than it should be). Mutton becomes a staple as they begin to cull the weaker and older animals. A new saying is coined, “Nutten’ but mutton,” in reference to the culinary options.
 
 There are also a couple of farmers that have taken up residence. They are tending to the mysteriously sown fields of beans that followed Flynn’s arrival, as well as clearing some of the other long-fallow fields in preparation of planting something in them as well. Some of the farmer’s wives have agreed to help out at the covenant by cooking for the residents (they LOVE the magic oven in the covenant’s kitchen!)
 

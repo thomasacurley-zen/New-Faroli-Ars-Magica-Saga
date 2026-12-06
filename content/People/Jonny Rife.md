@@ -1,6 +1,7 @@
 ---
-title: "Johnny Rife"
+title: "Jonny Rife"
 aliases:
+  - "Johnny Rife"
   - "Johnny"
   - "Jonny"
 tags:
@@ -9,7 +10,7 @@ tags:
 ---
 
 <!-- portraits -->
-<img src="https://files.d20.io/images/448805852/40Dluyi85-N-SR65KCVswQ/med.png?1752578476" alt="Johnny Rife" width="260">
+<img src="https://files.d20.io/images/448805852/40Dluyi85-N-SR65KCVswQ/med.png?1752578476" alt="Jonny Rife" width="260">
 
 Grog of [[Faroli]]: a dice cheat with keen hearing and a sling, and none too brave.
 
@@ -29,7 +30,7 @@ Grog of [[Faroli]]: a dice cheat with keen hearing and a sling, and none too bra
 [[Griffen]] saved him from serving time in a mine for attempting to rob a tavern.
 
 BACKSTORY:
-Eldest son of the Rife family of [[Darkstone]], Johnny longs for a more interesting life in a larger city. He dreams of adventure, riches, and throngs of adoring women. He has spent his two decades in [[Darkstone]] filled with angst at his pastoral life, drawn with unhealthy curiosity to odd events, and finding small rebellions against the town he sees more as a prison than a home. Now he's left home for good, bound for who-knows-where with too little money in his purse and a sense of self-confidence unearned by any real accomplishments. While he imagines himself the hero, Johnny is ultimately a bit of a coward in the face of physical threats he understands (city guards, the point of a blade, an angry animal), but has boundless courage when faced with something he doesn't fully grasp--a trait that surely will get him into trouble when confronted with the supernatural.
+Eldest son of the Rife family of [[Darkstone]], Jonny longs for a more interesting life in a larger city. He dreams of adventure, riches, and throngs of adoring women. He has spent his two decades in [[Darkstone]] filled with angst at his pastoral life, drawn with unhealthy curiosity to odd events, and finding small rebellions against the town he sees more as a prison than a home. Now he's left home for good, bound for who-knows-where with too little money in his purse and a sense of self-confidence unearned by any real accomplishments. While he imagines himself the hero, Jonny is ultimately a bit of a coward in the face of physical threats he understands (city guards, the point of a blade, an angry animal), but has boundless courage when faced with something he doesn't fully grasp--a trait that surely will get him into trouble when confronted with the supernatural.
 
 ---
 

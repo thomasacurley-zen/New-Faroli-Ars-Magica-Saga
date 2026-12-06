@@ -25,7 +25,7 @@ Magus of [[Faroli]] with a talent for Terram magic. Played by Mike.
 - **[[067 - Faroli Book 3, Chapter 22 -- Bug's Fate|Ch. 67]]** — Had shut Bug in the crypt, from which he vanished.
 - **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — Walls off the catacombs below the crypt.
 - **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Returns to Darkstone for the solstice.
-- **[[073 - Faroli Book 4, Chapter 1|Ch. 73]]** — Wins leniency for Johnny Rife in Carlisle.
+- **[[073 - Faroli Book 4, Chapter 1|Ch. 73]]** — Wins leniency for Jonny Rife in Carlisle.
 - **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Explores the Tower of Cassiris with Ishaq and brings back its mirrors and quicksilver.
 - **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — Becomes Disceptator; opens the box holding Samuel's head.
 - **[[087 - Faroli Book 4, Chapter 15 -- Lezayre|Ch. 87]]** — Investigates Lezayre with Jalen.

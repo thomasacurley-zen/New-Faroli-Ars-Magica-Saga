@@ -16,7 +16,7 @@ source: https://rpggeek.com/thread/3591031/faroli-book-4-chapter-4-inky-blacknes
 > [!info] In this chapter
 > **Seasons:** [[1003-2 SPR]] · **Played:** 9/25/25, 10/2/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3591031/faroli-book-4-chapter-4-inky-blackness)
 >
-> **People:** [[Aed]], [[Alastair]], [[Bjorn]], [[Captain Davey]], [[Emeric]], [[Fedelmid]], [[Gram]], [[Griffen]], [[Hotch]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Johnny Rife]], [[Laisren]], [[Mick]], [[Roland]], [[Sir Richard]]
+> **People:** [[Aed]], [[Alastair]], [[Bjorn]], [[Captain Davey]], [[Emeric]], [[Fedelmid]], [[Gram]], [[Griffen]], [[Hotch]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Jonny Rife]], [[Laisren]], [[Mick]], [[Roland]], [[Sir Richard]]
 >
 > **Places:** [[Faroli]], [[Isle of Man]], [[Rusty Nail]]
 >
@@ -45,13 +45,13 @@ And suddenly there’s something wet everywhere. The sword went straight down th
 
 Sir Richard comes out from his chambers to see what the noise is, and several of the off-duty grogs come rushing out from their barracks too. Aed stands up, dripping, looking around at the black splashes on the surrounding walls.
 
-Meanwhile out at the gate Bjorn and Johnny are on duty. It’s been a boring morning. But then there’s a sound from the courtyard and Bjorn turns just in time to see the second lion leaping toward him. He tumbles backward to the ground under its weight – he can’t breathe and everything goes black as his head smacks into the cobbled floor. Johnny panics, running out the gate, then tries to slam the gate shut behind him.
+Meanwhile out at the gate Bjorn and Jonny are on duty. It’s been a boring morning. But then there’s a sound from the courtyard and Bjorn turns just in time to see the second lion leaping toward him. He tumbles backward to the ground under its weight – he can’t breathe and everything goes black as his head smacks into the cobbled floor. Jonny panics, running out the gate, then tries to slam the gate shut behind him.
 
-The gate wobbles and doesn’t quite latch, and the lion has launched itself, flying through the air toward Johnny, throwing the gate back open as it comes. Johnny nearly faints, but the lion inexplicably smashes up against some invisible barrier inches outside the gate. The gate flies open with a screech, but the lion is picking itself up just inside.
+The gate wobbles and doesn’t quite latch, and the lion has launched itself, flying through the air toward Jonny, throwing the gate back open as it comes. Jonny nearly faints, but the lion inexplicably smashes up against some invisible barrier inches outside the gate. The gate flies open with a screech, but the lion is picking itself up just inside.
 
 Sir Richard runs across the courtyard, Aed trailing along behind, drawn up from the lower level by the sounds. Sir Richard doesn’t hesitate for a second {Reckless} at the sight of the (bizarrely out of place!) lion and charges. He swings his sword and expects it to cut deep, but the lion writhes aside faster than anything so large should {Attack 18 vs. Defense 28}. Aed follows and contacts it with his sword, but that hide is too tough to pierce.
 
-Sir Richard swings again, another stroke that should fell an opponent, but again the lion twists aside {Attack 23 vs. Defense 34!}. Aed again swings ineffectually. From outside, Johnny has pulled himself together enough to let fly a stone from his sling, which just grazes the beast’s shoulder.
+Sir Richard swings again, another stroke that should fell an opponent, but again the lion twists aside {Attack 23 vs. Defense 34!}. Aed again swings ineffectually. From outside, Jonny has pulled himself together enough to let fly a stone from his sling, which just grazes the beast’s shoulder.
 
 The lion spins around and lashes out at Aed, sending him reeling backwards with a Heavy Wound. But while the beast’s attention is on Aed, Sir Richard finally gets a telling blow in. He expects to at least draw blood this time, but there’s a sudden burst of something, and when he can see again everything is covered in a spray of black. Emeric and Laisren finally reach them all, but not soon enough to see quite what happened. What everyone can tell is that the lion is gone. Splatters of black are everywhere.
 
@@ -66,7 +66,7 @@ Jalen – one-handed magus of Faroli specializing in _perdo_, played by Jon
 Sir Richard – dispossessed knight now sworn to Faroli, played by Mike
 Emeric – grog of Faroli, played by Jon
 Roland – grog of Faroli, descended from covenfolk of a century ago, played by Peter
-Johnny – ne’er-do-well whose freedom from a sentence to the bishop’s mines was bought out by Griffen, played by Mike
+Jonny – ne’er-do-well whose freedom from a sentence to the bishop’s mines was bought out by Griffen, played by Mike
 
 Hotch, as Disceptator, has the steward Isolda summon all the magi of Faroli to the great hall. There they find Hotch sitting with a stranger, who Hotch introduces as the redcap Fedelmid.
 
@@ -78,7 +78,7 @@ The irony is that there had been 10 pawns of _mentem vis_ sitting in the store
 
 But it brings the obvious possibility to mind: most of that _mentem vis_ came from the iron mine up on the Isle of Man. They had intended to eventually return for more, but hadn’t gotten to it.
 
-It’s quickly decided that Jalen and Ishaq will head up to the mine to see what they can find. They depart shortly, taking Sir Richard, Emeric, Roland, and Johnny along. All of the grogs but Johnny were along for the previous trip, and Sir Richard thinks Johnny needs a chance to prove himself. It’s only a few hours’ trip, and before dusk they’re at the Rusty Nail, the tavern in town just south of the mine.
+It’s quickly decided that Jalen and Ishaq will head up to the mine to see what they can find. They depart shortly, taking Sir Richard, Emeric, Roland, and Jonny along. All of the grogs but Jonny were along for the previous trip, and Sir Richard thinks Jonny needs a chance to prove himself. It’s only a few hours’ trip, and before dusk they’re at the Rusty Nail, the tavern in town just south of the mine.
 
 At the Rusty Nail Emeric notices Mick, the mine foreman they’d met before. He’s the one who first brought the glowing crystals to the magi, and he’s the one who for a few coins told them where the crystals were found. He also, for a few coins more, told them where to expect guards by night, which had been extremely useful information.
 
@@ -100,7 +100,7 @@ Eventually they reach a somewhat wider chamber that everyone remembers, but it r
 
 They return to the wider chamber and try Sir Richard’s hunch. After some distance along that tunnel they find a shaft leading downward about 20 feet, which roughly matches what they remember, although nobody thinks this is the exact spot they descended before. Ishaq casts another _Rise of the Feathery Body_ on the invisible Jalen, who soon announces that he’s reached the bottom and everything looks clear.
 
-Just as Jalen calls up, something nudges Johnny from behind and he nearly falls down the shaft. Just in time Roland notices {Awareness 13} and grabs Johnny to steady him. Johnny accuses Emeric of pushing him, but Emeric’s surprised denial seems genuine.
+Just as Jalen calls up, something nudges Jonny from behind and he nearly falls down the shaft. Just in time Roland notices {Awareness 13} and grabs Jonny to steady him. Jonny accuses Emeric of pushing him, but Emeric’s surprised denial seems genuine.
 
 Played 10/2/25
 
@@ -108,7 +108,7 @@ Jalen, still cloaked by his _Veil of Invisibility_, peers around by the light o
 
 The group begins to slowly advance in the direction of Jalen’s arrow. Roland’s torch and Jalen’s _Stump of Flame_ give enough light to find their way. The tunnel is low enough that everyone has to duck under support beams occasionally. After a few minutes there’s a commotion and suddenly a swarm of rats has swarmed right up Sir Richard from the tunnel ahead. Jalen quickly casts a spontaneous _Blunt the Viper’s Fangs_ {including investing a long-term fatigue level per our current house rules to get an extra magnitude} to make sure the rats don’t harm Sir Richard, but it turns out that Sir Richard can fend for himself. He knocks almost all of the rats off with a smooth sweep of his shield, and Emeric methodically jabs them with his spear as they land on the floor. In moments the remaining rats scatter in each direction and are gone.
 
-Ishaq and Johnny now hear a knocking sound from the direction the group came. Jalen asks if they should go back, and Ishaq says he’d rather not leave something behind. It’s difficult reversing the order in the narrow tunnel, but after a minute they get reorganized and head back the way they came.
+Ishaq and Jonny now hear a knocking sound from the direction the group came. Jalen asks if they should go back, and Ishaq says he’d rather not leave something behind. It’s difficult reversing the order in the narrow tunnel, but after a minute they get reorganized and head back the way they came.
 
 When they reach the wide part of the passage at the base of the shaft, the knocking sound has receded and nobody is sure which direction it came from. Ishaq wonders {Magic Lore 13} if the sound could be from spirits – in which case the next question would be whether it’s the kind of spirits that knock to warn folks away from danger, or the kind that lure folks into danger. Jalen {Faerie Lore 14} had heard of Knockers, Welsh fae who might do either as well.
 
@@ -118,7 +118,7 @@ Jalen gets one of those smiles and begins casting a spontaneous _PeAq_ spell. 
 
 They reach a point where there’s a side passage that’s been boarded up, and everyone thinks it’s probably the one they reached last time – where they found the crystals. Jalen manages a spell to crumble the planks {_PeTe_ 15.5 spontaneously} and they cautiously enter a larger natural chamber. Ishaq casts his spell to detect raw _vis_ and says there’s something in there.
 
-Then everyone except Ishaq hears a stern “**Leave**!” and panics. Half the group runs each direction, either back or further along the tunnel they entered through. They sprint blindly, most of them in absolute darkness, bumping into walls and timber beams occasionally until each of them stumble to a stop. Most of them have taken at least one Light Wound by the time they regain their senses. It takes several minutes for most of them to reconnect, with the invisible Jalen finding Roland (well, Roland’s torch really) by falling back down the vertical shaft when a ladder rung collapses, and Sir Richard and Emeric eventually locating each other by shouting in the pitch blackness. Johnny isn’t found, but the other two pairs find their way back to the side chamber where Ishaq has been waiting the whole time. It’s agreed that Roland (with his torch) and Emeric should go back further in, the way Emeric and Sir Richard ran, to search more thoroughly for Johnny.
+Then everyone except Ishaq hears a stern “**Leave**!” and panics. Half the group runs each direction, either back or further along the tunnel they entered through. They sprint blindly, most of them in absolute darkness, bumping into walls and timber beams occasionally until each of them stumble to a stop. Most of them have taken at least one Light Wound by the time they regain their senses. It takes several minutes for most of them to reconnect, with the invisible Jalen finding Roland (well, Roland’s torch really) by falling back down the vertical shaft when a ladder rung collapses, and Sir Richard and Emeric eventually locating each other by shouting in the pitch blackness. Jonny isn’t found, but the other two pairs find their way back to the side chamber where Ishaq has been waiting the whole time. It’s agreed that Roland (with his torch) and Emeric should go back further in, the way Emeric and Sir Richard ran, to search more thoroughly for Jonny.
 
 Ishaq was somehow unaffected by the mysterious voice, but in the darkness once both light sources ran off, he had seen something approaching a dozen faintly glowing blue lights scattered around the cavern.[![glowing crystal](https://cf.geekdo-images.com/W0mQ7NHY5VtfQyDr9xCzOg__medium/img/JEApEO75SgQSan0C6walHCJK9Ok=/fit-in/500x500/filters:no_upscale\(\):strip_icc\(\)/pic9155783.png)](https://rpggeek.com/image/9155783)Once Roland sets off again with his torch, Jalen extinguishes his _Flame_ and they gaze around at the faint blue glows, trying to note the locations. Jalen brings back his _Stump of Flame_ and says they should start collecting.
 
@@ -142,6 +142,6 @@ Jalen tries a slightly different approach, casting a _perdo terram_ spell at t
 
 Ishaq and Jalen then coordinate, with Ishaq holding a crystal firmly while Jalen dissolves the stone around it. They manage to free the crystal, but immediately the ceiling above them collapses on them. Ishaq is only grazed by a few falling stones, but Jalen is almost entirely buried under lose rubble {we thought it was a Heavy Wound at first, but realized that with his Form Bonus for terram it was only Medium – you know, often these things look worse at first, right?}.
 
-Jalen is battered {up to -9 in wound penalties now} and twice panicked, clearly in no condition to continue. Roland and Emeric return, having finally found Johnny. Ishaq has the grogs carry Jalen out to safely, but then tries casting _Gather Essence of the Beast_ to transfer the _vis_ from the crystals to other vessels. He’s successful on a couple, but then fails horribly on the next and decides not to push it more for the moment. Everyone returns to Faroli for the night. Ishaq and Jalen are smarting from coming so close to gathering the _vis_ they needed for the trade, but falling short.
+Jalen is battered {up to -9 in wound penalties now} and twice panicked, clearly in no condition to continue. Roland and Emeric return, having finally found Jonny. Ishaq has the grogs carry Jalen out to safely, but then tries casting _Gather Essence of the Beast_ to transfer the _vis_ from the crystals to other vessels. He’s successful on a couple, but then fails horribly on the next and decides not to push it more for the moment. Everyone returns to Faroli for the night. Ishaq and Jalen are smarting from coming so close to gathering the _vis_ they needed for the trade, but falling short.
 
 In the end, Ishaq and Griffen head back up to the mine the next day and collect enough of the _vis_ to complete the trade. They’re entirely unbothered by spirits on this trip.

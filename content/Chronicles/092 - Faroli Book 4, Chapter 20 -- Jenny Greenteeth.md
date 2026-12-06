@@ -16,7 +16,7 @@ source: https://rpggeek.com/thread/3728688/faroli-book-4-chapter-20-jenny-greent
 > [!info] In this chapter
 > **Seasons:** [[1004-4 AUT]] · **Played:** 6/11/26, 6/18/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3728688/faroli-book-4-chapter-20-jenny-greenteeth)
 >
-> **People:** [[Aed]], [[Alexios]], [[Alice]], [[Amergin]], [[Big Will]], [[Bollox]], [[Emeric]], [[Etta]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Gerard]], [[Giles]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[James]], [[Jenny Greenteeth]], [[John]], [[Johnny Rife]], [[Kurt]], [[Laisren]], [[Leofric]], [[Little Will]], [[Merton]], [[Mridul]], [[Natalia]], [[Noctis]], [[Pinker]], [[Rhodour]], [[Roland]], [[Sir Richard]], [[Will]], [[William]], [[Willis]]
+> **People:** [[Aed]], [[Alexios]], [[Alice]], [[Amergin]], [[Big Will]], [[Bollox]], [[Emeric]], [[Etta]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Gerard]], [[Giles]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[James]], [[Jenny Greenteeth]], [[John]], [[Jonny Rife]], [[Kurt]], [[Laisren]], [[Leofric]], [[Little Will]], [[Merton]], [[Mridul]], [[Natalia]], [[Noctis]], [[Pinker]], [[Rhodour]], [[Roland]], [[Sir Richard]], [[Will]], [[William]], [[Willis]]
 >
 > **Places:** [[Castletown]], [[Faroli]], [[Nebdon]], [[Peel]], [[River Neb]]
 >

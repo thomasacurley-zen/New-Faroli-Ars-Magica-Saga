@@ -16,7 +16,7 @@ source: https://rpggeek.com/thread/3734790/faroli-book-4-chapter-21-10041005
 > [!info] In this chapter
 > **Seasons:** [[1004-4 AUT]] · **Played:** 6/25/26, 7/2/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3734790/faroli-book-4-chapter-21-10041005)
 >
-> **People:** [[Alexios]], [[Bellicus ex Tremere]], [[Captain Davey]], [[Ceanna]], [[Emeric]], [[Fotios]], [[Fredrik]], [[Giorstag]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Johnny Rife]], [[Klanah]], [[Leofric]], [[Leser]], [[Murchad]], [[Ragnall mac Gofraid]], [[Sir Richard]], [[Tyvor]]
+> **People:** [[Alexios]], [[Bellicus ex Tremere]], [[Captain Davey]], [[Ceanna]], [[Emeric]], [[Fotios]], [[Fredrik]], [[Giorstag]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Jonny Rife]], [[Klanah]], [[Leofric]], [[Leser]], [[Murchad]], [[Ragnall mac Gofraid]], [[Sir Richard]], [[Tyvor]]
 >
 > **Places:** [[Blackthorn]], [[Calf of Man]], [[Castletown]], [[Dael Kalash-Ned]], [[Faroli]], [[Isle of Man]]
 >

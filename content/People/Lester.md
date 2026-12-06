@@ -19,7 +19,7 @@ tags:
 
 *From the character sheet and the troupe's notes.*
 
-Animal trainer at [[Faroli]].  Hired to train the captured griffin.
+Animal trainer at [[Faroli]].  Hired to train the captured griffon.
 
 BACKSTORY:
 Lester can speak to animals.  As a child, his mother told him it was because she drank from a magical spring while she was pregnant with him.  For the most part, Lester has found that animals have very little to say that is of any interest, however, the ability to give clear instructions to animals has helped immensely when he is training them.

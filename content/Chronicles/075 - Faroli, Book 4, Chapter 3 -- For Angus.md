@@ -15,7 +15,7 @@ played:
 > [!info] In this chapter
 > **Posted:** [RPGGeek](https://rpggeek.com/thread/3589441/faroli-book-4-chapter-3-for-angus) · **Seasons:** [[1003-1 WIN]] · **Played:** 9/18/25
 >
-> **People:** [[Aed]], [[Anghus]], [[Barnabas]], [[Brian Boru]], [[Captain Whithik]], [[Dory]], [[Gram]], [[Griffen]], [[Isolda of Chelsea]], [[John]], [[Johnny Rife]], [[Keelan]], [[Lady Lyla]], [[Laisren]], [[Maia]], [[Nevaeh]], [[Sir Aedan]], [[Sir Richard]]
+> **People:** [[Aed]], [[Anghus]], [[Barnabas]], [[Brian Boru]], [[Captain Whithik]], [[Dory]], [[Gram]], [[Griffen]], [[Isolda of Chelsea]], [[John]], [[Jonny Rife]], [[Keelan]], [[Lady Lyla]], [[Laisren]], [[Maia]], [[Nevaeh]], [[Sir Aedan]], [[Sir Richard]]
 >
 > **Places:** [[Blackthorn]], [[Calf of Man]], [[Dalkey Port]], [[Dublin]], [[Faroli]], [[Kilcullen]], [[Naas]]
 >
@@ -29,7 +29,7 @@ Played 9/18/25
 Dramatis Personae:
 Barnabas – grog with a shady past, played by Jon
 Laisren – naive young grog, too charming with the ladies for his own good, played by Mike
-Johnny Rife – newest recruit at Faroli, bought out of his sentence to the mines for robbery by Magus Griffen, played by Tom
+Jonny Rife – newest recruit at Faroli, bought out of his sentence to the mines for robbery by Magus Griffen, played by Tom
 Aed -- veteran Grog who joined Faroli after leaving service to Blackthorn, NPC
 
 Winter 1003
@@ -72,11 +72,11 @@ So Aed and Laisren was visiting Anghus, who’s been savin’ up to be able to s
 
 So anyway, it was done for a lesson to others about what defiance of the new king would lead to, that’s what the messenger said. Word was that the survivors were taken to the town of Naas as slaves. Anghus was a wreck hearin’ that, but held a bit of hope since his wife, she’s an alewife, should be valuable enough to at least be kept alive. But Anghus knows he can’t possibly raise the coin to get them freed.
 
-Aed and Laisren just looked at each other, they tell Anghus they’ll see what they can do. They only need the few minutes it takes walking from Anghus’s up to the manor house to decide what they’ll do. Laisren heads to find Isolda while Aed goes, he gets me and Johnny. Laisren is the obvious one to talk to Isolda – you know none of the ladies can resist his smile. Well, he gave her some story about finding out that his sister was to be married and how he had to attend. Isolda bought it, so much so that she offers that Laisren should take along a few more of the grogs to make the trip safe.
+Aed and Laisren just looked at each other, they tell Anghus they’ll see what they can do. They only need the few minutes it takes walking from Anghus’s up to the manor house to decide what they’ll do. Laisren heads to find Isolda while Aed goes, he gets me and Jonny. Laisren is the obvious one to talk to Isolda – you know none of the ladies can resist his smile. Well, he gave her some story about finding out that his sister was to be married and how he had to attend. Isolda bought it, so much so that she offers that Laisren should take along a few more of the grogs to make the trip safe.
 
-Yeah, so Aed got me and Johnny Rife. Johnny ain’t no good at farming, and he ain’t no good at soldiering, but he’s sneaky, so Aed figures he seems like a perfect fit now.
+Yeah, so Aed got me and Jonny Rife. Jonny ain’t no good at farming, and he ain’t no good at soldiering, but he’s sneaky, so Aed figures he seems like a perfect fit now.
 
-So Aed, Laisren, me and Johnny rush and take that messenger right back across your ferry afore he can say a word to anyone else about Anghus’s wife. Story is it’s all for the wedding, right? So we got that messenger away, then we worked on getting a ship to Ireland. That wasn’t so easy, but a few bad tries we find a ship, the Bradan Feasa under Captain Whithik, and paid passage to Dalkey Port south of Dublin.
+So Aed, Laisren, me and Jonny rush and take that messenger right back across your ferry afore he can say a word to anyone else about Anghus’s wife. Story is it’s all for the wedding, right? So we got that messenger away, then we worked on getting a ship to Ireland. That wasn’t so easy, but a few bad tries we find a ship, the Bradan Feasa under Captain Whithik, and paid passage to Dalkey Port south of Dublin.
 
 Yeah, so we got quick enough from there to Dublin and we find a room for the night. I took the opportunity to lighten a few purses {Legerdemain 15} along the way.
 
@@ -84,35 +84,35 @@ Yeah, so we got quick enough from there to Dublin and we find a room for the nig
 
 >  “We’re not gettin’ into trouble!” –Barnabas
 
-Later in the evening me and Johnny find a dice game and clean up nicely, including I win a sailor’s knife after getting every coin he had. All the news around town is of Brian Boru, the newly self-proclaimed King of all Ireland. He used to be the well-trusted right-hand man of the previous King of Dublin. Now he’s workin’ hard to get everybody in line, right? So that’s why he razed Kilcullen and all.
+Later in the evening me and Jonny find a dice game and clean up nicely, including I win a sailor’s knife after getting every coin he had. All the news around town is of Brian Boru, the newly self-proclaimed King of all Ireland. He used to be the well-trusted right-hand man of the previous King of Dublin. Now he’s workin’ hard to get everybody in line, right? So that’s why he razed Kilcullen and all.
 
 So next morning we go straight to Naas. Along the road there’s signs of fights not so long ago, but Naas seems to be in fine condition.
 
 ![[Pasted image 20251015201554.png]]
 
-There’s no problem entering the gates, and we find our way to the keep at the far end of town. The guards near the keep, there’s plenty of ‘em, and they’re watchful. Johnny tried listenin’ in to hear when someone went to go into the keep through the front entrance, but {botched Awareness and} got grabbed by a guard. Guard asks why Johnny’s hidin’ in the bushes. Johnny talks his way out of that {Guile 15} easy enough, though. Then we went for a pint and to figure a plan.
+There’s no problem entering the gates, and we find our way to the keep at the far end of town. The guards near the keep, there’s plenty of ‘em, and they’re watchful. Jonny tried listenin’ in to hear when someone went to go into the keep through the front entrance, but {botched Awareness and} got grabbed by a guard. Guard asks why Jonny’s hidin’ in the bushes. Jonny talks his way out of that {Guile 15} easy enough, though. Then we went for a pint and to figure a plan.
 
-Yeah, there was a lot of talk. Everybody has these complicated schemes. Finally I got sick of the talk. I head out of town to fetch a few bags of mostly just grass and such, but I can call it herbs. I head back to the keep. I circle around to the rear entrance. Fancy folk go in the font, but the back is where servants come and go. I talk to the guards there for a minute {Fast Talk 12}, then I’m inside with my herb delivery. I’m headed down, they said the brewers are in the basement. Johnny tags along with me, but Aed and Laisren keep watch from outside, they find good spots to wait {which partly had to do with Mike’s internet connection failing}.
+Yeah, there was a lot of talk. Everybody has these complicated schemes. Finally I got sick of the talk. I head out of town to fetch a few bags of mostly just grass and such, but I can call it herbs. I head back to the keep. I circle around to the rear entrance. Fancy folk go in the font, but the back is where servants come and go. I talk to the guards there for a minute {Fast Talk 12}, then I’m inside with my herb delivery. I’m headed down, they said the brewers are in the basement. Jonny tags along with me, but Aed and Laisren keep watch from outside, they find good spots to wait {which partly had to do with Mike’s internet connection failing}.
 
-Yeah, so we head down the stairs. But that’s when this lady, she’s in a nice dress so she must be important, she grabs Johnny.
+Yeah, so we head down the stairs. But that’s when this lady, she’s in a nice dress so she must be important, she grabs Jonny.
 
 ![[Pasted image 20251015201842.png]]
 
-She says about how she’s glad they’ve finally brought in more help, and how she requires assistance with a problem up in her chambers. It turns out this is Lady Lyla. She’s convinced that one of the other ladies has stolen her jewelry, her silver bracelet. She tells Johnny he should search the other ladies’ chambers. Prob’ly send a fox in to check the henhouse too.
+She says about how she’s glad they’ve finally brought in more help, and how she requires assistance with a problem up in her chambers. It turns out this is Lady Lyla. She’s convinced that one of the other ladies has stolen her jewelry, her silver bracelet. She tells Jonny he should search the other ladies’ chambers. Prob’ly send a fox in to check the henhouse too.
 
-Yeah, so Johnny ain’t so dumb not to go along with that. He goes into one of the other two chambers. In there he finds a couple of the domestics cleaning. Yeah, so he realizes that one of them is Dory, she’s the older daughter of Anghus.
+Yeah, so Jonny ain’t so dumb not to go along with that. He goes into one of the other two chambers. In there he finds a couple of the domestics cleaning. Yeah, so he realizes that one of them is Dory, she’s the older daughter of Anghus.
 
 ![[Pasted image 20251015202832.png]]
 
-And Johnny ain’t so stupid, he also realizes that there’s a silver bracelet mostly hidden in the folds of her dress. But it turns out Johnny is fool enough to just out and accuse her. Dory pulls a little knife on him. Yeah, she’s like that. But before Johnny gets cut up, he manages to get across that we’ve come from her father.
+And Jonny ain’t so stupid, he also realizes that there’s a silver bracelet mostly hidden in the folds of her dress. But it turns out Jonny is fool enough to just out and accuse her. Dory pulls a little knife on him. Yeah, she’s like that. But before Jonny gets cut up, he manages to get across that we’ve come from her father.
 
 Meanwhile I found Anghus’s wife Maia down in the basement.
 
 ![[Pasted image 20251015203149.png]]
 
-But it ain’t just her, she’s got her whole staff of apprentice brewers. Maia is glad to go, but not without her three children. I promise I’ll be back and I run back upstairs. Well, it’s good luck {`Unexplained Event` Whimsy Card} Johnny finds that he can easily unlatch the padlock of the slave collar on Dory’s neck. They head for the quartermaster’s office, Dory says there’s a key for the rest of the collars.
+But it ain’t just her, she’s got her whole staff of apprentice brewers. Maia is glad to go, but not without her three children. I promise I’ll be back and I run back upstairs. Well, it’s good luck {`Unexplained Event` Whimsy Card} Jonny finds that he can easily unlatch the padlock of the slave collar on Dory’s neck. They head for the quartermaster’s office, Dory says there’s a key for the rest of the collars.
 
-They find the quartermaster in there, he’s checkin’ the weapons. Johnny says something to the quartermaster about needing to count the swords, then he trips Dory, he wants a distraction {but botches}, it’s a mess, ends up Dory’s collar got latched again. But so while Johnny’s got all that mess goin’ on, I just lift the keys from that quartermaster’s belt nice as you please {Legerdemain 25}. We scooted right outta there, we lock the quartermaster in {Johnny Stealth 15 to do it without the quartermaster noticing}.
+They find the quartermaster in there, he’s checkin’ the weapons. Jonny says something to the quartermaster about needing to count the swords, then he trips Dory, he wants a distraction {but botches}, it’s a mess, ends up Dory’s collar got latched again. But so while Jonny’s got all that mess goin’ on, I just lift the keys from that quartermaster’s belt nice as you please {Legerdemain 25}. We scooted right outta there, we lock the quartermaster in {Jonny Stealth 15 to do it without the quartermaster noticing}.
 
 So back down the stairs I send Dory into the kitchen, she knows her younger sister Nevaeh is working, she whispers to Nevaeh to pretend she needs to use the privy.
 
@@ -120,15 +120,15 @@ So back down the stairs I send Dory into the kitchen, she knows her younger sist
 
 Same time I rushed back down to the basement to fetch Maia, but Maia’s insistin’ on bringin’ her three assistants along too. They all troop back up the stairs but we find out that Dory, she’s vanished back up to the second floor. So we’re waiting in the hallway, just hoping nobody bothers with us. I see there’s these awful fine goblets sitting on a tray just inside the feasting hall {Whimsy Card about Avarice}. Dory finally gets back down to us. She’s got an armload of fine clothing, she gives it around, soon enough all the womenfolk are disguised, they look like proper folk. Good enough anyway. Yeah, you know I grabbed one of them goblets too.
 
-I figured I could manage the locks on them slave collars, but it took a bit {nearly botching Stealth – it was a night of extreme rolls}. I got ‘em off. We dropped ‘em down the privy. Then we just walk out, nice as you please. Most of us straight out the main east door. Johnny takes the back door since he was noticed earlier by the guards at the front. Then as they get out the front door they spot the last kid, Keelan, he’s lugging loads of goods inside.
+I figured I could manage the locks on them slave collars, but it took a bit {nearly botching Stealth – it was a night of extreme rolls}. I got ‘em off. We dropped ‘em down the privy. Then we just walk out, nice as you please. Most of us straight out the main east door. Jonny takes the back door since he was noticed earlier by the guards at the front. Then as they get out the front door they spot the last kid, Keelan, he’s lugging loads of goods inside.
 
 ![[Pasted image 20251015204520.png]]
 
 Maia announces about how she requires a porter. That Keelan, he answers “Yes mom!” but almost nobody seems to notice. It was only an old codger there, he touches his finger to his nose with a sly smile. Didn’t say a word.
 
-Aed and Laisren, they got the gear from the inn we were to stay at. The whole lot of us head for the gate. At the gate, that Johnny says he can just talk us through. He’s sure he can do it. Yeah, you guessed it, that went bad. That guard was no fool {in addition to Johnny botching his Guile roll} and that guard spots that silver bracelet peeking out of a pouch. You can see it on their faces, those guards are putin’ together who these escaped slaves are. It looks like it’s all up. I’m gettin’ ready to run for it.
+Aed and Laisren, they got the gear from the inn we were to stay at. The whole lot of us head for the gate. At the gate, that Jonny says he can just talk us through. He’s sure he can do it. Yeah, you guessed it, that went bad. That guard was no fool {in addition to Jonny botching his Guile roll} and that guard spots that silver bracelet peeking out of a pouch. You can see it on their faces, those guards are putin’ together who these escaped slaves are. It looks like it’s all up. I’m gettin’ ready to run for it.
 
-But that Johnny, he’ll surprise ya. He works those guards. He tells those guards: They’re Irish! The guards, they take his meanin’, it works a charm. The guards, they flip sides right there {thanks to a `Pivotal Decision` Whimsy Card}.
+But that Jonny, he’ll surprise ya. He works those guards. He tells those guards: They’re Irish! The guards, they take his meanin’, it works a charm. The guards, they flip sides right there {thanks to a `Pivotal Decision` Whimsy Card}.
 
 >  “Right, with us now!” –Gate guard
 

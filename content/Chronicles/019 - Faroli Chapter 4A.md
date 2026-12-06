@@ -58,7 +58,7 @@ On the ground level the walls are pierced by regularly spaced arrow slits, each 
 
 The entrance is a large iron gate (rust free) that leads to a tunnel through the ‘gatehouse’ and another gate. Beyond the inner gate is a large flagstone courtyard with the giant oak growing from the exact center.
 
-On the wall next to the gate is a brass bell with a short chain attached to the clapper. Next to the bell is a metal plate, perhaps a cubit square, with a stylized griffin shown sitting with its head looking back over its shoulder. Below the griffin, engraved in elegant letters, is the word, “Faroli”.
+On the wall next to the gate is a brass bell with a short chain attached to the clapper. Next to the bell is a metal plate, perhaps a cubit square, with a stylized griffon shown sitting with its head looking back over its shoulder. Below the griffon, engraved in elegant letters, is the word, “Faroli”.
 
 **![Faroli Coat of Arms](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdBElBqql2L3FuAmVk3F9Qikg7-aFc5aYTzYdZQVQsyqaZ9dc50_s7slPDH_a6Ro_vRbEOiEHoKZliYwt5KaZxRFYb-GKgG9iX_hCr8WggJp83GStpndfjzUYGahlAbSbsydlnL8g?key=bVmevWuxh0Ug0iLOxVW5oUqL)**
 
@@ -105,13 +105,13 @@ Eventually they learn that Roland “can’t remember” how long he’s lived h
 
 They ask where he lives and Roland offers to show them. He takes them to one of the less collapsed buildings in the ‘hamlet’ and shows them inside. Although there is no roof over the building, Roland has managed to build himself a small shelter inside the shell of the building so that it’s not visible from the outside.
 
-They offer Roland some food which he gladly accepts. Jalen asks what he normally eats and Roland replies (speaking with his mouth full of food), “Wild vegetables, berries, mushrooms. That kind of thing. Meat sometimes, if one of the sheep dies and the Griffin doesn’t get it first.”
+They offer Roland some food which he gladly accepts. Jalen asks what he normally eats and Roland replies (speaking with his mouth full of food), “Wild vegetables, berries, mushrooms. That kind of thing. Meat sometimes, if one of the sheep dies and the Griffen doesn’t get it first.”
 
-“...the griffin?” asks Jalen with a small tremor in his voice.
+“...the griffon?” asks Jalen with a small tremor in his voice.
 
 Roland shrugs. “He won’t bother you much. He mostly hunts the sheep.”
 
-Roland says he doesn’t know where the griffin’s nest is, “...and I don’t much care. I don’t bother him and he don’t bother me. I’d like to keep it that way.”
+Roland says he doesn’t know where the griffon’s nest is, “...and I don’t much care. I don’t bother him and he don’t bother me. I’d like to keep it that way.”
 
 The apprentices shift topics and ask Roland if anyone else ever comes to the island. “Sure,” replies Roland, “they come over from the big isle sometimes to catch fresh breeding stock for their flocks. And sometimes kids from Douglas come over to prove how brave they are by spending the night on ‘The Haunted Wizards’ Isle.’”
 

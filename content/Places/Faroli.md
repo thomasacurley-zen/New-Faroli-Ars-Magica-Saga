@@ -8,7 +8,7 @@ Spring covenant on the [[Calf of Man]], re-formed by the young magi. Its gate be
 
 ## Timeline
 
-- **[[018 - Faroli Chapter 3|Ch. 18]]** — The shipwrecked party first sees the manor with the griffin plaque and the name Faroli.
+- **[[018 - Faroli Chapter 3|Ch. 18]]** — The shipwrecked party first sees the manor with the griffon plaque and the name Faroli.
 - **[[019 - Faroli Chapter 4A|Ch. 19]]** — The apprentices find the covenant intact but locked; its bell is silent and a brownie tells them to go away.
 - **[[020 - Faroli Chapter 4B|Ch. 20]]** — Inside: a great hall, a pink-leaved oak in the courtyard, a stone [[Guardian Statue]] that chases anyone in the upper halls, a self-heating oven and a cistern of vis-rich water that rises up to attack.
 - **[[021 - Faroli Chapter 4C|Ch. 21]]** — The apprentices explore the cellars (barracks, training ring, stores of [[Daylight Lantern|Daylight Lanterns]]) and recover three skeletons, one a maga with an [[Enchanted Staff]].

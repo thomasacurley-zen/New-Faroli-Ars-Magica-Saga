@@ -38,7 +38,7 @@ The walls are covered with what appears to be white plaster. The plaster appears
 
 The group enters the hallway under the stairs beneath the main balcony. Aston sees a door on the right wall and opens it to peek inside. He sees stairs leading down into darkness so he closes the door and hurries to catch up to the others.
 
-Beyond the hall is a 12’ wide corridor leading to the left and right towards the wings of the building. Directly ahead, the wall of the corridor is actually open arches leading into an enormous great hall. The great hall is as wide as the courtyard and extends back over 50’ to where the walls curve in to meet at a giant fireplace. Above the fireplace is a bas-relief of the now familiar Faroli griffin symbol. The rafters of the roof peak 40’ above.
+Beyond the hall is a 12’ wide corridor leading to the left and right towards the wings of the building. Directly ahead, the wall of the corridor is actually open arches leading into an enormous great hall. The great hall is as wide as the courtyard and extends back over 50’ to where the walls curve in to meet at a giant fireplace. Above the fireplace is a bas-relief of the now familiar Faroli griffon symbol. The rafters of the roof peak 40’ above.
 
 **![Faroli view of Foyer and Great Hall](https://lh7-rt.googleusercontent.com/docsz/AD_4nXduspMgzWb9r2buXRuX3PZPtfeR5AsCobWLfZrAELMWTycAUncpRZHgNX1R9Qgcbpmer47uKLeQXfJva9Rbz-edtAa3Rrd6ik3MucpM-Iw4_U0m3tvaEN0Z2zJoCcckVhn8VUv3?key=bVmevWuxh0Ug0iLOxVW5oUqL)**
 
@@ -70,7 +70,7 @@ There are a total of nine volumes. A few of the more interesting ones are:
 
 **Fundamentia Magicae Theoriae (“Fundamentals of Magic Theory”)**
 by Aerigerious
-Scribed on vellum and bound in oak. It’s written in easy to understand Latin and it’s clearly a primer for apprentices. Griffin notes that it must be for young apprentices as he skips to the end and sees that it’s still covering relatively basic topics.
+Scribed on vellum and bound in oak. It’s written in easy to understand Latin and it’s clearly a primer for apprentices. Griffen notes that it must be for young apprentices as he skips to the end and sees that it’s still covering relatively basic topics.
 
 **Historia Ordanis Hermetics (“History of the Order of Hermes”)**
 By Leofre
