@@ -5,7 +5,7 @@ tags:
   - faroli
 ---
 
-Long-serving grog of [[Faroli]] and [[Hotch]]'s shield grog. Lost a foot saving Hotch's life but got it back. Played by Peter.
+Long-serving grog of [[Faroli]] and [[Hotch]]'s shield grog. Lost a foot saving Hotch's life but got it back.
 
 ## Timeline
 

@@ -1,8 +1,8 @@
 ---
 title: "Castle Leòdamas"
 aliases:
-  - "Leòdamas"
   - "Castle Leodamas"
+  - "Leòdamas"
 tags:
   - place
   - the-isles

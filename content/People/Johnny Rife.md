@@ -2,6 +2,7 @@
 title: "Johnny Rife"
 aliases:
   - "Johnny"
+  - "Jonny"
 tags:
   - grog
   - faroli

@@ -3,7 +3,7 @@ title: "John"
 aliases:
   - "John the ferryman"
 tags:
-  - covenfolk
+  - grog
   - faroli
 ---
 

@@ -5,7 +5,7 @@ tags:
   - faroli
 ---
 
-Long-serving grog of [[Faroli]] with a complicated history of drinking and curses; best friend of [[Fredrik]]. Played by Tom.
+Long-serving grog of [[Faroli]] with a complicated history of drinking and curses; best friend of [[Fredrik]].
 
 ## Timeline
 

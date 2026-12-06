@@ -1,6 +1,7 @@
 ---
 title: "Isle of Man"
 aliases:
+  - "Isle of Mann"
   - "Mann"
 tags:
   - place

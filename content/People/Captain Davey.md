@@ -1,6 +1,7 @@
 ---
 title: "Captain Davey"
 aliases:
+  - "Cap'n"
   - "Cap'n Davey"
   - "Davey"
 tags:

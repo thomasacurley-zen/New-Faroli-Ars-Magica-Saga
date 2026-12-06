@@ -2,7 +2,6 @@
 title: "096 - Faroli Book 4, Chapter 24 -- Purple Moths"
 aliases:
   - "Chapter 96"
-  - "Book 4, Chapter 24"
 tags:
   - chronicle
 number: 96
@@ -20,16 +19,16 @@ source: https://rpggeek.com/thread/3745166/faroli-book-4-chapter-24-purple-moths
 >
 > **People:** [[Aemelia]], [[Effie]], [[Lizbet]], [[Logan]], [[Ogowain]], [[Owain]], [[Victor]]
 >
-> **Places:** [[Faroli]], [[Kirkmuirhill]]
+> **Places:** [[Dachaigh Eòlais]], [[Faroli]], [[Kirkmuirhill]]
 >
-> **Groups:** [[Dachaigh Eòlais]]
+> **Groups:** [[Loch Leglan Tribunal]]
 >
 > **Things & creatures:** [[Giant Spiders]]
 
 
 Played 7/23/26
 
-Spring 1005 (1005-2 SPR)
+Spring 1005
 
 Dramatis Personae:
 

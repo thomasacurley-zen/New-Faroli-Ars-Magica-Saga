@@ -5,7 +5,7 @@ tags:
   - faroli
 ---
 
-Long-serving grog of [[Faroli]], best friend of [[Emeric]]; keen-eyed but dull-eared, and a crack shot with the longbow. Played by Mike.
+Long-serving grog of [[Faroli]], best friend of [[Emeric]]; keen-eyed but dull-eared, and a crack shot with the longbow.
 
 ## Timeline
 

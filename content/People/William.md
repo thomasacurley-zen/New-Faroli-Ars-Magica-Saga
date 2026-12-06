@@ -5,7 +5,7 @@ tags:
   - faroli
 ---
 
-One of [[Faroli]]'s longest-serving grogs, and a gambler. Played by Ian.
+One of [[Faroli]]'s longest-serving grogs, and a gambler.
 
 ## Timeline
 

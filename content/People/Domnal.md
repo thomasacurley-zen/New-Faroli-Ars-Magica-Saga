@@ -1,7 +1,7 @@
 ---
 title: "Domnal"
 tags:
-  - companion
+  - grog
 ---
 
 Local of the [[Isle of Man]] who knows its spirit places and can dowse; being sized up by [[Faroli]].

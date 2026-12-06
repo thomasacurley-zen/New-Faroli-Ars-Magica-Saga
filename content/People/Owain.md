@@ -6,7 +6,7 @@ tags:
   - deceased
 ---
 
-Recently joined grog of [[Dachaigh Eòlais]]; left a widow and children. Played by Mike.
+Recently joined grog of [[Dachaigh Eòlais]]; left a widow and children.
 
 ## Timeline
 

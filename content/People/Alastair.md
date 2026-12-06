@@ -1,11 +1,11 @@
 ---
 title: "Alastair"
 tags:
-  - grog
   - faroli
+  - companion
 ---
 
-Senior grog at [[Faroli]] who commands the guard when [[Sir Richard]] is away. Fatherly toward [[Dory]].
+Companion of [[Faroli]] (formerly one of its grogs) who commands the guard when [[Sir Richard]] is away. Fatherly toward [[Dory]]. Played by Jon.
 
 ## Timeline
 

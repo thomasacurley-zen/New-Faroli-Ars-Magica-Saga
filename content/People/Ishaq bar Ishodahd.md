@@ -7,7 +7,7 @@ tags:
   - faroli
 ---
 
-Magus of [[Faroli]]; serves as [[Disceptator]] in 1005. Works in the covenant infirmary.
+Magus of [[Faroli]]; serves as [[Disceptator]] in 1005. Works in the covenant infirmary. Played by Peter.
 
 - Has strong Magic Resistance, especially against Mentem.
 

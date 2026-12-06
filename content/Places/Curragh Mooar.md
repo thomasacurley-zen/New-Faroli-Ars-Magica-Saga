@@ -1,8 +1,8 @@
 ---
 title: "Curragh Mooar"
 aliases:
-  - "Curragh Malau"
   - "Curragh"
+  - "Curragh Malau"
 tags:
   - place
   - isle-of-man

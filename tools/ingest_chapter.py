@@ -9,7 +9,8 @@ What it does:
   * strips every [[wikilink]] from the story text (the text stays as posted)
   * finds which People / Places / Groups / Things pages are mentioned, using each
     page's title and `aliases`, and lists them in an "In this chapter" box
-  * picks up season tags like 1005-3 SUM, "Played" dates and the RPGGeek link
+  * picks up season tags like 1005-3 SUM (or --season), "Played" dates and the RPGGeek link,
+    and removes the season tags from the story text
   * writes content/Chronicles/NNN - TITLE.md
 It prints any capitalised names it could not match, so new pages can be created.
 """
@@ -17,7 +18,7 @@ import argparse, os, re, sys, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content")
-SECTIONS = [("People", "People"), ("Places", "Places"), ("Groups", "Groups"), ("Things", "Things & creatures")]
+SECTIONS = [("People", "People"), ("Places", "Places"), ("Groups", "Groups"), ("Things", "Things & creatures"), ("Events", "Events")]
 SEASON_RE = re.compile(r"\b(\d{4})-([1-4]) (SPR|SUM|AUT|WIN)\b")
 
 
@@ -74,6 +75,7 @@ def main():
     ap.add_argument("--number", required=True)
     ap.add_argument("--title", required=True)
     ap.add_argument("--image", action="append", default=[])
+    ap.add_argument("--season", action="append", default=[], help='e.g. "1005-4 AUT" if the text has no season tag')
     a = ap.parse_args()
 
     raw = open(a.raw, encoding="utf-8").read().replace("\r\n", "\n")
@@ -82,14 +84,18 @@ def main():
     def img(m):
         name = m.group(1).split("|")[0]
         return f"![[{images[name]}]]" if name in images else ""
+    seasons_raw = list(dict.fromkeys(m.group(0) for m in SEASON_RE.finditer(raw)))
     body = re.sub(r"!\[\[([^\]]+)\]\]", img, raw)
+    # season tags are shown in the "In this chapter" box, so drop them from the text
+    body = re.sub(r"\s*\(\s*\[\[\d{4}-[1-4] (?:SPR|SUM|AUT|WIN)\]\]\s*\)", "", body)
+    body = re.sub(r"[ \t]*\[\[\d{4}-[1-4] (?:SPR|SUM|AUT|WIN)\]\][ \t]*", " ", body)
     body = re.sub(r"(?<!!)\[\[([^\]|]+)\|([^\]]+)\]\]", r"\2", body)
     body = re.sub(r"(?<!!)\[\[([^\]]+)\]\]", r"\1", body)
     body = re.sub(r"\n{3,}", "\n\n", body).strip() + "\n"
 
     url = re.search(r"https://rpggeek\.com/thread/\S+?(?=\))", body)
-    seasons = list(dict.fromkeys(m.group(0) for m in SEASON_RE.finditer(body)))
-    played = list(dict.fromkeys(re.findall(r"Played (\d{1,2}/\d{1,2}/\d{2})", body)))
+    seasons = seasons_raw + [s for s in a.season if s not in seasons_raw]
+    played = list(dict.fromkeys(re.findall(r"Played(?: on)? (\d{1,2}/\d{1,2}/\d{2,4})", body)))
 
     idx = entity_index()
     found, leftover = find_mentions(body, idx)

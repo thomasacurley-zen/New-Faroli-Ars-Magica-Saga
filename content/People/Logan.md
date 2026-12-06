@@ -5,7 +5,7 @@ tags:
   - dachaigh-eolais
 ---
 
-Veteran grog of [[Dachaigh Eòlais]], once a herder. Played by Ian.
+Veteran grog of [[Dachaigh Eòlais]], once a herder.
 
 ## Timeline
 

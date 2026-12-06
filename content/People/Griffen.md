@@ -5,7 +5,7 @@ tags:
   - faroli
 ---
 
-Magus of [[Faroli]] with a talent for Terram magic.
+Magus of [[Faroli]] with a talent for Terram magic. Played by Mike.
 
 - Served as [[Disceptator]] in 1004.
 

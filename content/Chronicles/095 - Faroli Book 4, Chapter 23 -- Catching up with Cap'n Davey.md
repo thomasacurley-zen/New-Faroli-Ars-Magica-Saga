@@ -2,7 +2,6 @@
 title: "095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey"
 aliases:
   - "Chapter 95"
-  - "Book 4, Chapter 23"
 tags:
   - chronicle
 number: 95
@@ -33,7 +32,7 @@ Played 7/16/26
 
 Cap'n Davey has been serving the newly re-formed covenant of Faroli as a sort of merchant-agent and messenger, although there have been quite a few clues that there's somehow much more to his background. He's a remarkable seaman revered by most of his crew, but they've been missing for more than two years now, which is especially significant since the covenant had grown reliant on the proceeds of his trading.
 
-Midsummer 1004 (1004-3 SUM)
+Midsummer 1004
 
 Griffen, as Disceptator, follows Hotch’s directions out to harvest the vis sources from the woods on the Calf of Man. He’s checked the records, and sees that two years ago 8 mushrooms were collected and last year only 2 were found. He collects the auram vis first. For a few minutes he feels foolish standing at the top of a stairway that leads up to nowhere holding a glass bottle up into the air… but the wind begins to swirl gently and as soon as he casts a rego auram spell he can easily feel the push of something into the bottle. He plugs it and easily confirms that the bottle now contains vis.
 
@@ -41,7 +40,7 @@ Then he wanders the woods until he finds the landmarks Hotch described. It takes
 
 ***
 
-Spring 1005 (1005-2 SPR)
+Spring 1005
 
 Griffen sets off on his trip to seek Cap’n Davey as his agreed-upon service to the covenant for the year. He takes Sir Richard, Emeric, Fredrik, Aed, and Nat with him and starts in Castle Town. They presume this is where Cap’n Davey sailed from more than two years ago, but don’t know which direction he went from here.
 
@@ -67,7 +66,7 @@ They arrange passage to Bruges, a longer sail than most from Castle Town, but th
 
 ***
 
-Flashback to Autumn 1002  (1002-4 AUT)
+Flashback to Autumn 1002
 
 Cap’n Davey has departed Exeter, one of his favored ports, after making good on a few deals enroute from Castle Town to the continent. Last year he started in Dublin with that batch of wondrous faerie apples and cloth from the Lord of Shadows and Thorns, but this year he’s planning to start with the even larger market represented by his friend Detmar in Bruges. Detmar can move almost any cargo, no matter how large, which has been convenient many times in the past.
 
@@ -93,7 +92,7 @@ The mast is broken not once but twice. Most of the sail is torn away and gone, a
 
       “It’s really not my fault. There’s a time and place… things get lost all the time…” –Cap’n Davey
 
-And then rising from the water is a beautiful woman, although obviously no mortal woman since she’s easily twelve feet tall. Her voice reverberates, felt in the bones as much as heard, rumbling across the now-still water. 
+And then rising from the water is a beautiful woman, although obviously no mortal woman since she’s easily twelve feet tall. Her voice reverberates, felt in the bones as much as heard, rumbling across the now-still water.
 
 ![[nehalennia-rising.png]]
 
@@ -121,7 +120,7 @@ They try again on a grander scale. Even more masons are hired. More months pass.
 
 ***
 
-Spring 1005 (1005-2 SPR)
+Spring 1005
 
 Griffen arrives. Davey is down to only a handful of silver. But Griffen’s magic is exactly what they need. The sculptors can’t put stone back, only remove it. But Griffen can use his terram magic to reassemble pieces with no seam whatsoever. The original shrine and statue, restored to a perfect condition, are soon added to the larger temple that’s been built. Griffen also uses the piles of stone chips that have been produced over the years, and he builds up the rocky outcroppings that conceal the entire site from view on the landward side.
 

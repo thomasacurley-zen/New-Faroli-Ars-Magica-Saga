@@ -1,8 +1,9 @@
 ---
 title: "Ilwan"
 aliases:
-  - "Ratter"
   - "Illwan"
+  - "Ilwann"
+  - "Ratter"
 tags:
   - grog
   - faroli

@@ -1,11 +1,13 @@
 ---
 title: "Jalen"
+aliases:
+  - "Galen"
 tags:
   - magus
   - faroli
 ---
 
-Magus of [[Faroli]] whose strength is Perdo. His Twilight scar is a shadow that shows only while he is invisible.
+Magus of [[Faroli]] whose strength is Perdo. His Twilight scar is a shadow that shows only while he is invisible. Played by Jon.
 
 - Met and helped [[Riona ex Diedne]] while travelling in Eire; is plainly smitten with her.
 

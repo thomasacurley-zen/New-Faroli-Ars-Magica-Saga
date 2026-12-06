@@ -1,6 +1,7 @@
 ---
 title: "Griffons of Faroli"
 aliases:
+  - "Griffin"
   - "griffon"
 tags:
   - creature

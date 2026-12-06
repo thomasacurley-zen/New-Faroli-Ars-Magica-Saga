@@ -1,8 +1,9 @@
 ---
 title: "Giant Spiders"
 aliases:
-  - "purple moths"
+  - "Giant Spider"
   - "giant spider"
+  - "purple moths"
 tags:
   - creature
   - scotland

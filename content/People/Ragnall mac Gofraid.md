@@ -1,7 +1,9 @@
 ---
 title: "Ragnall mac Gofraid"
 aliases:
+  - "King Ragnal"
   - "King Ragnall"
+  - "Ragnal"
   - "Ragnall"
 tags:
   - noble

@@ -5,7 +5,7 @@ tags:
   - dachaigh-eolais
 ---
 
-Third-generation grog of [[Dachaigh Eòlais]]. Played by Jon.
+Third-generation grog of [[Dachaigh Eòlais]].
 
 ## Timeline
 

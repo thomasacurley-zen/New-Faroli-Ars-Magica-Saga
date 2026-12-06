@@ -2,7 +2,6 @@
 title: "097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles"
 aliases:
   - "Chapter 97"
-  - "Book 4, Chapter 25"
 tags:
   - chronicle
 number: 97
@@ -16,14 +15,14 @@ source: https://rpggeek.com/thread/3748787/faroli-book-4-chapter-25-king-of-mann
 > [!info] In this chapter
 > **Seasons:** [[1005-3 SUM]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3748787/faroli-book-4-chapter-25-king-of-mann-and-the-isle)
 >
-> **People:** [[Brian Boru]], [[Crispin]], [[Dory]], [[Earl of Orkney]], [[Emeric]], [[Fredrik]], [[Hotch]], [[Isolda of Chelsea]], [[Jarl Gilli]], [[Ragnall mac Gofraid]], [[Sir Aedan]], [[Sir Eric]], [[Sir Finlo]], [[Sir Richard]], [[Sturri]], [[Sven Forkbeard]], [[William]]
+> **People:** [[Brian Boru]], [[Crispin]], [[Dory]], [[Earl of Orkney]], [[Emeric]], [[Eric]], [[Fredrik]], [[Hotch]], [[Isolda of Chelsea]], [[Jarl Gilli]], [[Ragnall mac Gofraid]], [[Sir Aedan]], [[Sir Eric]], [[Sir Finlo]], [[Sir Richard]], [[Sturri]], [[Sven Forkbeard]], [[William]]
 >
 > **Places:** [[Belfast]], [[Castle Leòdamas]], [[Castletown]], [[Faroli]], [[Isle of Islay]], [[Isle of Man]], [[Isle of Skye]]
 >
 > **Things & creatures:** [[Disceptator]]
 
 
-Summer 1005 (1005-3 SUM)
+Summer 1005
 
 Hotch – young magus from the spring covenant of Faroli, emphasizing aquam, played by Tom
 Sir Richard -- dispossessed knight who has sworn allegiance to Faroli and become Captain of the Guard, played by Mike
@@ -57,7 +56,7 @@ The king’s approach to the campaign isn’t as direct as Hotch would have expe
 
 Aedan, Finlo, and several of their crew also regale the folks from Faroli with tales about Ragnall’s campaign a few years ago to retake his throne from the Danish usurper who had killed Ragnall’s father. It’s impossible to miss how much these men all revere Ragnall. The stories they tell make a drastic contrast with the Ragnall that Hotch has seen, who’s invariably sitting in a throne with advisors whispering in his ears. Aedan tells the tale of the climactic battle in that conflict, describing the way over a thousand men on that battlefield one by one backed away from each other and watched Ragnall and Jarl Gilli face off in single combat. Ragnall triumphed despite Gilli’s might and experience, and the pride Ragnall’s men feel from all that is obvious.
 
-As they arrive at Belfast, which lies up a narrowing channel from the open sea 
+As they arrive at Belfast, which lies up a narrowing channel from the open sea
 (just west of where the monastery of Bangor is shown on the map), they see that there are three longships waiting a distance out from the harbor. The folk from Faroli don’t immediately recognize the significance of this, but it becomes clear once they land. Everybody in the port is aware of the Danes waiting to exact a toll from any departing ships. Emeric wonders why the Irish don’t do anything about it, but is told that Brian Boru, the recently self-declared High King, had all ships belonging to other Irish lords destroyed since Brian himself had no navy and didn’t want that to be a disadvantage. Unfortunately that has now opened this new problem.
 
 And for Aedan and Finlo it’s an especially difficult problem. Having a significant share of their cargo taken would directly undermine their purpose. Furthermore they suspect these Danes are likely at least indirectly associated with the lords of the northern islands, so paying such a toll would amount to aiding their enemies. However, the most important thing is to get at least some provisions to the king, whatever the cost.

@@ -3,7 +3,7 @@ title: "Isolda of Chelsea"
 aliases:
   - "Isolda"
 tags:
-  - covenfolk
+  - companion
   - faroli
 ---
 

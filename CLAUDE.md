@@ -13,7 +13,8 @@ speculation. If a fact is not in a posted chapter, leave it out.
 - `Chronicles/NNN - Faroli Book B, Chapter C -- Title.md`: one page per posted chapter. The story text
   stays exactly as posted, with no inline wikilinks. An "In this chapter" callout under the heading
   links the season(s) and every person, place, group and thing that appears.
-- `People/`, `Places/`, `Groups/`, `Things/`: one page per subject. Frontmatter has `title`,
+- `People/`, `Places/`, `Groups/`, `Things/`, `Events/`: one page per subject. Covenants live in `Places/`
+  (tag `covenant`); `Groups/` is for Hermetic houses, tribunals and factions. Frontmatter has `title`,
   `aliases` (every other name the chronicles use; this is what the mention-matcher uses) and `tags`.
   The body has a short summary, optional fact bullets, and a `## Timeline` with one line per chapter
   where something notable happens: `- **[[<chapter page>|Ch. N]]** — what happened`.
@@ -35,6 +36,18 @@ speculation. If a fact is not in a posted chapter, leave it out.
 7. `npx quartz build` to check for broken links (`grep -r 'internal broken' public`), then commit and push.
 
 ## Conventions
+
+- People pages carry exactly one status tag: `magus`, `apprentice`, `companion`, `grog` or `npc`
+  (plus covenant/other tags). Some grogs have been promoted to companion (e.g. Alastair). If a status
+  is unclear, ask Tom.
+- "Played by" appears only on magi and companions (single-player characters), never on grogs, who
+  are played by different people.
+- Portraits come from Google Drive › Ars Magica › Shared Campaign Documents › Character Art and may be
+  used even if they never appeared in a chronicle. If more than one picture exists for a person, ask Tom.
+- Tom's old Obsidian vault notes can contain details that were never in a chronicle. Don't copy them
+  onto the site without asking Tom.
+- Season tags (e.g. `1005-3 SUM`) are removed from the story text; they live in the chapter's
+  "In this chapter" box and on the season pages.
 
 - Canonical page name = the fullest name the chronicles use (e.g. `Ishaq bar Ishodahd`, `Captain Davey`);
   short names and nicknames go in `aliases`.
