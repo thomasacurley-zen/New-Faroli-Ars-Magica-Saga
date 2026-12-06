@@ -17,7 +17,6 @@ source: https://rpggeek.com/thread/3182076/faroli-chapter-2-book-two-sequel-to-a
 >
 > **Places:** [[Drusenburgh]], [[Faroli]]
 
-#Faroli
 
 
 Played on 10/26/2023

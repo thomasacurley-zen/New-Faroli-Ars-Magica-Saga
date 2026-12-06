@@ -13,9 +13,6 @@ played:
 source: https://rpggeek.com/thread/3485731/faroli-book-3-chapter-8-peregrination
 ---
 
-#Faroli
-
-
 > [!info] In this chapter
 > **Seasons:** [[1001-3 SUM]] · **Played:** 2/20/25, 3/13/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3485731/faroli-book-3-chapter-8-peregrination)
 >

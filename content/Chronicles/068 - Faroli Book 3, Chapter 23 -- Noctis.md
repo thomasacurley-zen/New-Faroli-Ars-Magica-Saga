@@ -21,7 +21,6 @@ source: https://rpggeek.com/thread/3546122/faroli-book-3-chapter-23-noctis
 >
 > **Things & creatures:** [[Disceptator]], [[Undead Spider]]
 
-#Faroli
 
 
 Played 7/17/25

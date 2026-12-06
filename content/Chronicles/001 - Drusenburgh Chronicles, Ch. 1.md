@@ -8,9 +8,6 @@ number: 1
 source: https://rpggeek.com/thread/3015735/drusenburgh-chronicles-ch-1
 ---
 
-#Drusenburgh
-
-
 > [!info] In this chapter
 > **Posted:** [RPGGeek](https://rpggeek.com/thread/3015735/drusenburgh-chronicles-ch-1)
 >

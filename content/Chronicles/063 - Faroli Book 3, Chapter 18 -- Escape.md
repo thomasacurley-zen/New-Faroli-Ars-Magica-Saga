@@ -25,7 +25,6 @@ source: https://rpggeek.com/thread/3525620/faroli-book-3-chapter-18-escape
 >
 > **Events:** [[Beltane]]
 
-#Faroli
 
 
 Played 6/5/25

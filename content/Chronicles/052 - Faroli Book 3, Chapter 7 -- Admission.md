@@ -13,8 +13,6 @@ played:
 source: https://rpggeek.com/thread/3463343/faroli-book-3-chapter-7-admission
 ---
 
-#Faroli
-
 > [!info] In this chapter
 > **Seasons:** [[1001-3 SUM]] · **Played:** 2/6/25, 2/13/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3463343/faroli-book-3-chapter-7-admission)
 >

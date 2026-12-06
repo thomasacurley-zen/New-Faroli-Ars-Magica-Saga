@@ -23,7 +23,6 @@ source: https://rpggeek.com/thread/3535240/faroli-book-3-chapter-20-get-thee-to-
 >
 > **Events:** [[Beltane]]
 
-#Faroli
 
 
 Played 6/26/25

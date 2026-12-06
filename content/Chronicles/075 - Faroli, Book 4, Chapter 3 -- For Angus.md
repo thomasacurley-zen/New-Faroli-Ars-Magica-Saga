@@ -12,9 +12,6 @@ played:
   - "9/18/25"
 ---
 
-#Faroli
-
-
 > [!info] In this chapter
 > **Posted:** [RPGGeek](https://rpggeek.com/thread/3589441/faroli-book-4-chapter-3-for-angus) · **Seasons:** [[1003-1 WIN]] · **Played:** 9/18/25
 >

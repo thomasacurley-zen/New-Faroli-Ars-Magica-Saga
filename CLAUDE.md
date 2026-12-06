@@ -24,6 +24,9 @@ speculation. If a fact is not in a posted chapter, leave it out.
 
 ## Adding a new chapter (Tom pastes the posted text into chat)
 
+0. Before doing anything, make sure you have the chapter's **number** (e.g. 100) and its **RPGGeek
+   link**. If either is missing from what Tom pasted, ask him for it first.
+
 1. Save the pasted text to a scratch file, keeping the RPGGeek link heading if given (the tool uses its
    URL for the "Posted" link, then removes the heading: chapter pages must not repeat the title as a
    linked heading).

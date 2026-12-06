@@ -22,7 +22,6 @@ source: https://rpggeek.com/thread/3494472/faroli-book-3-chapter-9a-and-b-darkst
 >
 > **Things & creatures:** [[Disceptator]]
 
-#Faroli
 
 
 Played 3/27/25

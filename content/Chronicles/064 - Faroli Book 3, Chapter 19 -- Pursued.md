@@ -19,7 +19,6 @@ source: https://rpggeek.com/thread/3528108/faroli-book-3-chapter-19-pursued
 >
 > **Places:** [[Blackthorn]], [[Colby Mountain]], [[Douglas]], [[Faroli]], [[Isle of Man]], [[Rector Novus]], [[St. Runius's Abbey]]
 
-#Faroli
 
 
 Played 6/12/25

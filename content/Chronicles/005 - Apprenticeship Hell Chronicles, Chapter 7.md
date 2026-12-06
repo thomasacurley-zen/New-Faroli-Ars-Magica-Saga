@@ -10,9 +10,6 @@ played:
 source: https://rpggeek.com/thread/3084701/apprenticeship-hell-chronicles-chapter-7
 ---
 
-#Rileh
-
-
 > [!info] In this chapter
 > **Played:** 05/11/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3084701/apprenticeship-hell-chronicles-chapter-7)
 >

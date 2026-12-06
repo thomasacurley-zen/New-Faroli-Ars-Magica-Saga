@@ -8,9 +8,6 @@ number: 2
 source: https://rpggeek.com/thread/3023082/apprenticeship-hell-chronicles-chapters-2-and-3
 ---
 
-#Rileh
-
-
 > [!info] In this chapter
 > **Posted:** [RPGGeek](https://rpggeek.com/thread/3023082/apprenticeship-hell-chronicles-chapters-2-and-3)
 >

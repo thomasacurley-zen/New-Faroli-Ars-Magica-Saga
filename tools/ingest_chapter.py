@@ -78,6 +78,8 @@ def main():
     ap.add_argument("--image", action="append", default=[])
     ap.add_argument("--season", action="append", default=[], help='e.g. "1005-4 AUT" if the text has no season tag')
     a = ap.parse_args()
+    if not re.search(r"https://rpggeek\.com/thread/", open(a.raw, encoding="utf-8").read()):
+        print("WARNING: no RPGGeek link found. Ask Tom for it before publishing.")
 
     raw = open(a.raw, encoding="utf-8").read().replace("\r\n", "\n")
     images = dict(x.split("=", 1) for x in a.image)
@@ -139,6 +141,8 @@ def main():
     lines = [l for l in body.split("\n")
              if not re.fullmatch(r"\s*#\s+\[[^\]]*\]\(https?://rpggeek\.com/thread/[^)]*\)\s*", l)
              and not (url and re.fullmatch(r"\s*\[[^\]]*\]\(" + re.escape(url.group(0)) + r"\)\s*", l))]
+    # stray Obsidian tag lines such as "#Faroli"
+    lines = [l for l in lines if not re.fullmatch(r"[ \t]*(#[A-Za-z][\w\-]*[ \t]*)+", l)]
     while lines and not lines[0].strip():
         lines.pop(0)
     out = box + [""] + lines

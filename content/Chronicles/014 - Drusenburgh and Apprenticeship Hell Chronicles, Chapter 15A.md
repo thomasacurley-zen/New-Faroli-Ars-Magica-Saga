@@ -17,7 +17,6 @@ source: https://rpggeek.com/thread/3171582/drusenburgh-and-apprenticeship-hell-c
 >
 > **Places:** [[Drusenburgh]], [[Queen's Realm]], [[Rileh]]
 
-#Rileh #Drusenburgh
 
 
 Played 09/28/2023

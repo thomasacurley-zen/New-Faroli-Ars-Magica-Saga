@@ -10,9 +10,6 @@ played:
 source: https://rpggeek.com/thread/3307519/faroli-chapter-13-new-grogs
 ---
 
-#Blackthorn
-
-
 > [!info] In this chapter
 > **Played:** 04/04/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3307519/faroli-chapter-13-new-grogs)
 >

@@ -23,7 +23,6 @@ source: https://rpggeek.com/thread/3542477/faroli-book-3-chapter-22-bugs-fate
 >
 > **Events:** [[Beltane]]
 
-#Faroli
 
 
 Played 7/10/25

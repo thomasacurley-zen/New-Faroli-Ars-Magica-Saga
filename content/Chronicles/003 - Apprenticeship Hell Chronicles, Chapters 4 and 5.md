@@ -11,9 +11,6 @@ played:
 source: https://rpggeek.com/thread/3059532/apprenticeship-hell-chronicles-chapters-4-and-5
 ---
 
-#Rileh
-
-
 > [!info] In this chapter
 > **Played:** 3/16/23, 3/23/23 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3059532/apprenticeship-hell-chronicles-chapters-4-and-5)
 >

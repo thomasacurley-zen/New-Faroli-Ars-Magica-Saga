@@ -19,7 +19,6 @@ source: https://rpggeek.com/thread/3526142/faroli-book-3-chapter-16-of-farms-and
 >
 > **Groups:** [[Congress of Autumn]]
 
-#Faroli
 
 
 March 1002

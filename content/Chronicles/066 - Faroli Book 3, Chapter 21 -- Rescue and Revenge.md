@@ -5,6 +5,7 @@ aliases:
 tags:
   - chronicle
 number: 66
+source: https://rpggeek.com/thread/3540258/faroli-book-3-chapter-21-rescue-and-revenge
 seasons:
   - "1002-2 SPR"
 played:
@@ -12,7 +13,7 @@ played:
 ---
 
 > [!info] In this chapter
-> **Seasons:** [[1002-2 SPR]] · **Played:** 7/3/25
+> **Posted:** [RPGGeek](https://rpggeek.com/thread/3540258/faroli-book-3-chapter-21-rescue-and-revenge) · **Seasons:** [[1002-2 SPR]] · **Played:** 7/3/25
 >
 > **People:** [[Alastair]], [[Alexios]], [[Bollox]], [[Brother Cedric]], [[Constantine]], [[Crispin]], [[Emeric]], [[Flann Mainistrech]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Gerard]], [[Graeg family]], [[Griffen]], [[Hotch]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Leofric]], [[Sir Dolrich]], [[Sir Richard]]
 >
@@ -22,7 +23,6 @@ played:
 >
 > **Things & creatures:** [[Cernunnos]]
 
-#Faroli
 
 [Faroli Book 3, Chapter 21 -- Rescue and Revenge](https:Farolieek.com/thread/3540258/faroli-book-3-chapter-21-rescue-and-revenge)
 

@@ -21,7 +21,6 @@ source: https://rpggeek.com/thread/3514598/faroli-book-3-chapter-15-old-faerie-b
 >
 > **Things & creatures:** [[buggane]]
 
-#Faroli
 
 
 Dramatis Personae:

@@ -10,8 +10,6 @@ played:
 source: https://rpggeek.com/thread/3429674/faroli-book-3-chapter-2-the-library
 ---
 
-#Faroli
-
 > [!info] In this chapter
 > **Played:** 12/05/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3429674/faroli-book-3-chapter-2-the-library)
 >

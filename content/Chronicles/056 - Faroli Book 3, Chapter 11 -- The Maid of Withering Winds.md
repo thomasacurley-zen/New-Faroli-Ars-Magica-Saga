@@ -23,7 +23,6 @@ source: https://rpggeek.com/thread/3500355/faroli-book-3-chapter-11-the-maid-of-
 >
 > **Things & creatures:** [[Griffons of Faroli]]
 
-#Faroli
 
 
 Played 4/17/25

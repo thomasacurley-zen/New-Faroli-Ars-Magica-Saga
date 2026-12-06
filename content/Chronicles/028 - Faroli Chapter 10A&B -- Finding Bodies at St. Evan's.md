@@ -11,8 +11,6 @@ played:
   - "03/07/2024"
 ---
 
-#St_Evans
-
 # **Chapter 10a**
 
 > [!info] In this chapter

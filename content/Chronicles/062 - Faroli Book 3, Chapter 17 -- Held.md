@@ -23,7 +23,6 @@ source: https://rpggeek.com/thread/3521689/faroli-book-3-chapter-17-held
 >
 > **Things & creatures:** [[The King's Right]]
 
-#Faroli
 
 
 Played 5/29/25

@@ -12,9 +12,6 @@ played:
 source: https://rpggeek.com/thread/3496440/faroli-book-3-chapter-10-before-the-storm
 ---
 
-#Faroli
-
-
 > [!info] In this chapter
 > **Seasons:** [[1001-3 SUM]] · **Played:** 4/10/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3496440/faroli-book-3-chapter-10-before-the-storm)
 >

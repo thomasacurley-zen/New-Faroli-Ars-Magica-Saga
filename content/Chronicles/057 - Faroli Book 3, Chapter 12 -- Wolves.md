@@ -22,7 +22,6 @@ source: https://rpggeek.com/thread/3500355/faroli-book-3-chapter-11-the-maid-of-
 >
 > **Groups:** [[Hibernian Tribunal]], [[Loch Leglan Tribunal]]
 
-#Faroli
 
 
 Played 4/24/25
