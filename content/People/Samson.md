@@ -11,6 +11,6 @@ Huge wolfhound that adopted [[Albrecht]] at Earl Rodstadt's keep and obeys only 
 
 ## Timeline
 
-- **[[025 - Faroli Chapter 7 -- Meanwhile, at Drusenburgh|Ch. 25]]** — Nedd and Oswald try to take him; Shawley reveals the dog's lineage and asks to return him to Eire.
+- **[[025 - Faroli Chapter 7 -- Meanwhile, at Drusenburgh|Ch. 25]]** — Ned and Oswald try to take him; Shawley reveals the dog's lineage and asks to return him to Eire.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

@@ -1,7 +1,7 @@
 ---
-title: "Pietr Longfellow"
+title: "Peter Longfellow"
 aliases:
-  - "Pietr"
+  - "Peter"
 tags:
   - npc
   - drusenburgh
