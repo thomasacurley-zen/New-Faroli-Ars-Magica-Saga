@@ -8,7 +8,12 @@ aliases:
   - "Uckobach"
 tags:
   - npc
+  - open-thread
 ---
+
+> [!question] Continuity check
+> Tom believes [[Traehern]] and [[UCKOBACH]] may be the same being. Not yet confirmed: in ch. 72 and 79 the chronicles show Traehern as UCKOBACH's servant, guarding his tower.
+
 
 <!-- portraits -->
 ![[portrait-uckobach-1.png|260]]

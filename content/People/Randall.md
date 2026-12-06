@@ -8,7 +8,7 @@ tags:
 
 *Magus (formerly an apprentice).*
 
-A woodcutter's son who was an apprentice at [[Rileh]]. Played by Jon. Later known as Lupus, the name he goes by when the Misthaven magi visit in ch. 58.
+A woodcutter's son who was an apprentice at [[Rileh]]. Played by Jon. Later known as Lupus, the name he goes by when the Misthaven magi visit in ch. 58. As Lupus he leads [[Rileh]], the covenant where he apprenticed, now a prosperous Diedne covenant.
 
 ## Timeline
 

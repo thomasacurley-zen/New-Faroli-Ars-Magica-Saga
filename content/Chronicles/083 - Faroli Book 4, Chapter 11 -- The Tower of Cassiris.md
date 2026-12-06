@@ -15,7 +15,7 @@ source: https://rpggeek.com/thread/3645004/faroli-book-4-chapter-11-the-tower-of
 >
 > **People:** [[Alexios]], [[Ashworth of Kent]], [[Aston]], [[Barnabas]], [[Cassiris the Magus]], [[Cyr]], [[Emeric]], [[Flynn]], [[Fredrik]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Lester]], [[Randall]], [[Natalia]], [[Old Hewitt]], [[Randall]], [[Rhodour]], [[Roland]], [[Salazar Blackthorn]], [[Sir Richard]], [[Talbot]], [[Tavonus]]
 >
-> **Places:** [[Blackthorn]], [[Calf of Man]], [[Chester]], [[Faroli]], [[Tower of Cassiris]]
+> **Places:** [[Blackthorn]], [[Calf of Man]], [[Chester]], [[Faroli]], [[Rileh]], [[Tower of Cassiris]]
 >
 > **Groups:** [[Hibernian Tribunal]], [[Stonehenge Tribunal]]
 

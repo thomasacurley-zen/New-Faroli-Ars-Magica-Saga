@@ -7,6 +7,9 @@ tags:
   - open-thread
 ---
 
+> [!question] Continuity check
+> Tom believes [[Traehern]] and [[UCKOBACH]] may be the same being. Not yet confirmed: in ch. 72 and 79 the chronicles show Traehern as UCKOBACH's servant, guarding his tower.
+
 Druid-like guardian of the tower in the fiery regio beneath the cairn at [[Darkstone]], tall and stretched-looking, with a hole in his chest through which his heart can be seen. He serves [[UCKOBACH]]. The ghost [[Dordalus]] names a Trahern as leader of the flame-bearing raiders of old.
 
 ## Timeline

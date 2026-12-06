@@ -3,7 +3,7 @@ title: "Anghus"
 aliases:
   - "Angus"
 tags:
-  - npc
+  - covenfolk
   - faroli
 ---
 

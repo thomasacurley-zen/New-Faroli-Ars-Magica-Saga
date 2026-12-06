@@ -46,7 +46,7 @@ Tom has approved light corrections to chapter text for consistency: the creature
 
 ## Conventions
 
-- People pages carry exactly one status tag: `magus`, `apprentice`, `companion`, `grog` or `npc`
+- People pages carry exactly one status tag: `magus`, `apprentice`, `companion`, `grog`, `covenfolk` or `npc`
   (plus covenant/other tags). Some grogs have been promoted to companion (e.g. Alastair). If a status
   is unclear, ask Tom.
 - "Played by" appears only on magi and companions (single-player characters), never on grogs, who
@@ -70,6 +70,9 @@ Tom has approved light corrections to chapter text for consistency: the creature
   must stay.
 
 ## Summary progress
+
+Read every chapter in full when writing summaries and timelines. If any chapter is ever only skimmed
+(e.g. to save time), tell Tom which chapters, so nothing in the middle of a post is missed.
 
 Summaries and timelines are written book by book with `tools/apply_notes.py NOTES.json`
 (read the chapters, write one JSON of `{"Page": {"summary"|"add": ..., "timeline": {"N": ...}}}`).

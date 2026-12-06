@@ -18,7 +18,7 @@ source: https://rpggeek.com/thread/3507165/faroli-book-3-chapter-13a-and-b-servi
 >
 > **People:** [[Aston]], [[Captain Davey]], [[Edgar]], [[Elthradur]], [[Finley]], [[Flynn]], [[Gram]], [[Griffen]], [[Hotch]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Randall]], [[Marius]], [[Ogden]], [[Randall]], [[Ranulf]], [[Sir Richard]]
 >
-> **Places:** [[Bruges]], [[Faroli]], [[Isle of Man]], [[Misthaven]]
+> **Places:** [[Bruges]], [[Faroli]], [[Isle of Man]], [[Misthaven]], [[Rileh]]
 >
 > **Groups:** [[Hibernian Tribunal]], [[House Diedne]], [[Loch Leglan Tribunal]]
 >
