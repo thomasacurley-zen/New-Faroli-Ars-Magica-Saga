@@ -14,6 +14,10 @@ tags:
 
 *Grog of [[Faroli]].*
 
+## Timeline
+
+- **[[013 - Drusenburgh Chronicles, Chapter 14B|Ch. 13]]** — Drives Flynn's cart to Drusenburgh and learns cards from Wyclif.
+
 ## Background
 
 *From the character sheet and the troupe's notes.*

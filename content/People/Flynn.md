@@ -11,6 +11,14 @@ tags:
 *Magus of [[Faroli]].*
 Played by Tom.
 
+Tiny, hunchbacked, one-eyed Irish magus with wild red hair and a golden eye, usually drunk. Once [[Quintus]]'s apprentice; carried about by his enormous grog [[Bollox]].
+
+## Timeline
+
+- **[[013 - Drusenburgh Chronicles, Chapter 14B|Ch. 13]]** — Arrives at Drusenburgh looking for Quintus and wine, and suggests fleeing to an abandoned covenant on a western island.
+- **[[014 - Drusenburgh and Apprenticeship Hell Chronicles, Chapter 15A|Ch. 14]]** — Found at the Queen's court; leads the apprentices out of faerie.
+- **[[015 - Drusenburgh and Apprenticeship Hell, Chapter 15B|Ch. 15]]** — Bargains a gnome out of [[Jalen|Galen]] with his pipe.
+
 ## Background
 
 *From the character sheet and the troupe's notes.*

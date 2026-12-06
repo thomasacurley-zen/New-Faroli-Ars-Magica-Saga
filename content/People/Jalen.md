@@ -10,12 +10,13 @@ tags:
 <!-- portraits -->
 ![[portrait-jalen-1.png|260]]
 
-Magus of [[Faroli]] whose strength is Perdo. His Twilight scar is a shadow that shows only while he is invisible. Played by Jon.
+Magus of [[Faroli]] whose strength is Perdo. His Twilight scar is a shadow that shows only while he is invisible. Played by Jon. First found as Galen, an apprentice of [[Rileh]] from long ago who fled his own gauntlet and was held for years by a gnome in faerie; a monstrous white rabbit took his hand and ear.
 
 - Met and helped [[Riona ex Diedne]] while travelling in Eire; is plainly smitten with her.
 
 ## Timeline
 
+- **[[015 - Drusenburgh and Apprenticeship Hell, Chapter 15B|Ch. 15]]** — Freed from the gnome by Flynn and the apprentices.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Describes his service spell, a dispelling spell for the other magi. Against the griffon he goes invisible, then wounds it with a spontaneous _Oblivion of the Magical Creature_ and escapes its charge with _Wizard's Leap_; afterward gathers its vis.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Hunts [[Sgoagh]] with Riona and wounds it with _Beast's Eternal Oblivion_; gives the vis to Riona. Opens [[Cormac]]'s sealed grimoire with his new spell _Touch of Magic's Oblivion_, on the second try.
 

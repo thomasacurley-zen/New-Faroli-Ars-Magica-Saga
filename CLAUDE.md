@@ -62,3 +62,13 @@ speculation. If a fact is not in a posted chapter, leave it out.
 - Tag pages with `open-thread` when the chronicles leave a mystery unresolved.
 - Keep the site out of search engines: the `robots` noindex meta tag in `quartz/components/Head.tsx`
   must stay.
+
+## Summary progress
+
+Summaries and timelines are written book by book with `tools/apply_notes.py NOTES.json`
+(read the chapters, write one JSON of `{"Page": {"summary"|"add": ..., "timeline": {"N": ...}}}`).
+
+- Book 1 (ch. 1–15): done
+- Book 2 (ch. 16–45): to do
+- Book 3 (ch. 46–72): to do
+- Book 4 (ch. 73–94): to do (ch. 95–99 done)

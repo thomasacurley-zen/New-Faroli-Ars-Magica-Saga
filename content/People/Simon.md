@@ -5,4 +5,10 @@ tags:
   - drusenburgh
 ---
 
+Young boy with second sight taken by [[Derlith|Abraxas]] as an apprentice-to-be.
+
+## Timeline
+
+- **[[010 - Drusenburgh Chronicles, Chapters 12A and 12B|Ch. 10]]** — Taken from a cottage at the edge of the [[Wilwood]].
+
 *Every chapter that mentions this page is listed under **Backlinks** below.*

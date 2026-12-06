@@ -14,6 +14,9 @@ Dispossessed knight who has sworn allegiance to [[Faroli]] and is its Captain of
 
 ## Timeline
 
+- **[[010 - Drusenburgh Chronicles, Chapters 12A and 12B|Ch. 10]]** — A dispossessed knight from the north, he meets Abraxas on the road and travels with him to the Earl's.
+- **[[012 - Drusenburgh Chronicles, Chapter 14A|Ch. 12]]** — Learns magic is real and swears allegiance to Drusenburgh for a year.
+- **[[013 - Drusenburgh Chronicles, Chapter 14B|Ch. 13]]** — Made castellan of Drusenburgh.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Clears the grogs with the guard captain of [[Castletown]] (an old acquaintance) and learns of the [[Riverman]].
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Joins [[Hotch]] in the north; gets drunk in [[Belfast]]; covers Hotch with a testudo at [[Castle Leòdamas]].
 

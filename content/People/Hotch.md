@@ -15,6 +15,11 @@ Young magus of [[Faroli]] who emphasizes Aquam. His sigil shows as monochrome fl
 
 ## Timeline
 
+- **[[002 - Apprenticeship Hell Chronicles, Chapters 2 and 3|Ch. 2]]** — Orphaned and taken by [[Master Davon]] to [[Rileh]].
+- **[[003 - Apprenticeship Hell Chronicles, Chapters 4 and 5|Ch. 3]]** — On the trip to gather apprentices he quietly warns the new boys never to run through the gate.
+- **[[004 - Apprenticeship Hell Chronicles, Chapter 6|Ch. 4]]** — Tracks the 'missing days' with Randall; helps loot [[Kennard]]'s lab.
+- **[[005 - Apprenticeship Hell Chronicles, Chapter 7|Ch. 5]]** — With Master Dunrich in the faerie wood he spends a night with a dryad, then is forced to cut down her tree; keeps a twig from it.
+- **[[014 - Drusenburgh and Apprenticeship Hell Chronicles, Chapter 15A|Ch. 14]]** — Drinks from the Queen's cup at his gauntlet; [[Derlith]] is turned to dust when he drinks in turn.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Spends his season of service with [[Ragnall mac Gofraid|King Ragnall]]'s campaign in the northern isles. Speeds their ship past Danish raiders, sets a pursuer's sail alight, rots a rebel's door, exposes a forged royal seal, and turns the keep of [[Castle Leòdamas]] to dust, ending the war.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Proposes repeatedly re-borrowing the silver owed to [[Dael Kalash-Ned]] so repayment always stays years away.
 
