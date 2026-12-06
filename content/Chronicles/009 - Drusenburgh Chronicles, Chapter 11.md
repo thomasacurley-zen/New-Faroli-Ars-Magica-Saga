@@ -12,7 +12,6 @@ source: https://rpggeek.com/thread/3128547/drusenburgh-chronicles-chapter-11
 
 #Drusenburgh
 
-# [Drusenburgh Chronicles, Chapter 11](https://rpggeek.com/thread/3128547/drusenburgh-chronicles-chapter-11)
 
 > [!info] In this chapter
 > **Played:** 07/27/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3128547/drusenburgh-chronicles-chapter-11)

@@ -19,7 +19,6 @@ source: https://rpggeek.com/thread/3269463/faroli-chapter-11-flynns-quest-in-eir
 >
 > **Groups:** [[Hibernian Tribunal]], [[Loch Leglan Tribunal]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3269463/faroli-chapter-11-flynns-quest-in-eire)
 
 Played 03/14/2024
 

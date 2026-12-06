@@ -10,8 +10,6 @@ seasons:
 source: https://rpggeek.com/thread/3680517/faroli-book-4-chapter-17-dig-dig-dig
 ---
 
-# [Faroli Book 4, Chapter 17 -- Dig! Dig! Dig!](https://rpggeek.com/thread/3680517/faroli-book-4-chapter-17-dig-dig-dig)
-
 > [!info] In this chapter
 > **Seasons:** [[1004-3 SUM]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3680517/faroli-book-4-chapter-17-dig-dig-dig)
 >

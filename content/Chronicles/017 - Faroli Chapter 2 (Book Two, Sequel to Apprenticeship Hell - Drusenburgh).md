@@ -19,7 +19,6 @@ source: https://rpggeek.com/thread/3182076/faroli-chapter-2-book-two-sequel-to-a
 
 #Faroli
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3182076/faroli-chapter-2-book-two-sequel-to-apprenticeship)
 
 Played on 10/26/2023
 

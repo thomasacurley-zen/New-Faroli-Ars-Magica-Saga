@@ -17,7 +17,6 @@ source: https://rpggeek.com/thread/3335444/faroli-chapter-18-seen-and-unseen
 >
 > **Places:** [[Calf of Man]], [[Faroli]], [[Isle of Man]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3335444/faroli-chapter-18-seen-and-unseen)
 
 Played on 07/11/2024
 

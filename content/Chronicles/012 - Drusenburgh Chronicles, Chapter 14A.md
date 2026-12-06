@@ -17,7 +17,6 @@ source: https://rpggeek.com/thread/3147456/drusenburgh-chronicles-chapter-14a
 >
 > **Places:** [[Drusenburgh]], [[Rosalba]], [[Southampton]], [[Wexford]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3147456/drusenburgh-chronicles-chapter-14a)
 
 Played on 08/31/2023
 

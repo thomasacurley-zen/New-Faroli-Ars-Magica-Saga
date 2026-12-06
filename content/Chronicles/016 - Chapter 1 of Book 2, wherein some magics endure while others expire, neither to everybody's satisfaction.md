@@ -17,7 +17,6 @@ source: https://rpggeek.com/thread/3177217/chapter-16
 >
 > **Places:** [[Bath]], [[Blue Bull Inn]], [[Faroli]], [[York]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3177217/chapter-16)
 
 Played 10/19/2023
 

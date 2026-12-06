@@ -24,7 +24,9 @@ speculation. If a fact is not in a posted chapter, leave it out.
 
 ## Adding a new chapter (Tom pastes the posted text into chat)
 
-1. Save the pasted text to a scratch file, keeping the RPGGeek link heading if given.
+1. Save the pasted text to a scratch file, keeping the RPGGeek link heading if given (the tool uses its
+   URL for the "Posted" link, then removes the heading: chapter pages must not repeat the title as a
+   linked heading).
 2. Run `python3 tools/ingest_chapter.py RAW.md --number N --title "Faroli Book B, Chapter C -- Title"`
    (add `--image "old name.png=new-name.png"` for any images saved into `content/attachments/`).
 3. Read the "unmatched capitalised words" it prints. For each real new person, place, group or thing,

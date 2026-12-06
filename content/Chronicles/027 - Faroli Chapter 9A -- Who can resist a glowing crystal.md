@@ -21,7 +21,6 @@ source: https://rpggeek.com/thread/3247368/faroli-chapter-9a-who-can-resist-a-gl
 >
 > **Things & creatures:** [[Blue Crystals]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3247368/faroli-chapter-9a-who-can-resist-a-glowing-crystal)
 
 Played on 01/25/2024
 

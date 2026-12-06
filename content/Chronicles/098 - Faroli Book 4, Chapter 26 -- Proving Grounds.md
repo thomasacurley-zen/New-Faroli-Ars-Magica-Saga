@@ -13,8 +13,6 @@ played:
 source: https://rpggeek.com/thread/3756333/faroli-book-4-chapter-26-proving-grounds
 ---
 
-# [Faroli Book 4, Chapter 26 -- Proving Grounds](https://rpggeek.com/thread/3756333/faroli-book-4-chapter-26-proving-grounds)
-
 > [!info] In this chapter
 > **Seasons:** [[1005-3 SUM]] · **Played:** 8/6/26, 8/13/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3756333/faroli-book-4-chapter-26-proving-grounds)
 >

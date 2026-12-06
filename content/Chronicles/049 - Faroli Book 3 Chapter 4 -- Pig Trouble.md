@@ -12,7 +12,6 @@ source: https://rpggeek.com/thread/3446442/faroli-book-3-chapter-4-pig-trouble
 
 #Faroli
 
-# [Faroli Book 3 Chapter 4 -- Pig Trouble](https://rpggeek.com/thread/3446442/faroli-book-3-chapter-4-pig-trouble)
 
 > [!info] In this chapter
 > **Played:** 01/09/2025 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3446442/faroli-book-3-chapter-4-pig-trouble)

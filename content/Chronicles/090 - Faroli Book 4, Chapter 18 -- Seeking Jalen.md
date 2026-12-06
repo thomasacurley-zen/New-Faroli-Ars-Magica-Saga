@@ -13,8 +13,6 @@ played:
 source: https://rpggeek.com/thread/3697114/faroli-book-4-chapter-18-seeking-jalen
 ---
 
-# [Faroli Book 4, Chapter 18 -- Seeking Jalen](https://rpggeek.com/thread/3697114/faroli-book-4-chapter-18-seeking-jalen)
-
 > [!info] In this chapter
 > **Seasons:** [[1004-3 SUM]] · **Played:** 3/26/26, 4/9/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3697114/faroli-book-4-chapter-18-seeking-jalen)
 >

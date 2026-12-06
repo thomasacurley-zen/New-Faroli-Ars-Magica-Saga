@@ -17,7 +17,6 @@ source: https://rpggeek.com/thread/3199779/faroli-chapter-4b
 >
 > **Things & creatures:** [[Griffons of Faroli]]
 
-[RPG Geek Chronicle link](https://rpggeek.com/thread/3199779/faroli-chapter-4b)
 
 Played:  11/21/2023
 

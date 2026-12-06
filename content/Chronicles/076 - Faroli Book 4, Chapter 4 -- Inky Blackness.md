@@ -13,8 +13,6 @@ played:
 source: https://rpggeek.com/thread/3591031/faroli-book-4-chapter-4-inky-blackness
 ---
 
-# [Faroli Book 4, Chapter 4 -- Inky Blackness](https://rpggeek.com/thread/3591031/faroli-book-4-chapter-4-inky-blackness)
-
 > [!info] In this chapter
 > **Seasons:** [[1003-2 SPR]] · **Played:** 9/25/25, 10/2/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3591031/faroli-book-4-chapter-4-inky-blackness)
 >

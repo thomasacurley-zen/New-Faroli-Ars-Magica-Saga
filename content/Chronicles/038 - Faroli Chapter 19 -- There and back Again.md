@@ -17,7 +17,6 @@ source: https://rpggeek.com/thread/3346760/faroli-chapter-19-there-and-back-agai
 >
 > **Places:** [[Faroli]], [[Isle of Man]], [[Rushen]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3346760/faroli-chapter-19-there-and-back-again)
 
 Played on 08/01/2024
 

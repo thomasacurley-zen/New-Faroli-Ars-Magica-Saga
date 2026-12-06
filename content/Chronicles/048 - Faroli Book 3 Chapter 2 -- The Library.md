@@ -11,7 +11,6 @@ source: https://rpggeek.com/thread/3429674/faroli-book-3-chapter-2-the-library
 ---
 
 #Faroli
-# [Faroli Book 3 Chapter 2 -- The Library](https://rpggeek.com/thread/3429674/faroli-book-3-chapter-2-the-library)
 
 > [!info] In this chapter
 > **Played:** 12/05/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3429674/faroli-book-3-chapter-2-the-library)

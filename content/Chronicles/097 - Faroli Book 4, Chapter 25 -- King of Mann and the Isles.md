@@ -10,8 +10,6 @@ seasons:
 source: https://rpggeek.com/thread/3748787/faroli-book-4-chapter-25-king-of-mann-and-the-isle
 ---
 
-# [Faroli Book 4, Chapter 25 -- King of Mann and the Isles](https://rpggeek.com/thread/3748787/faroli-book-4-chapter-25-king-of-mann-and-the-isle)
-
 > [!info] In this chapter
 > **Seasons:** [[1005-3 SUM]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3748787/faroli-book-4-chapter-25-king-of-mann-and-the-isle)
 >

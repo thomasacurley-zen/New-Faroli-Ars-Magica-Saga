@@ -23,7 +23,6 @@ source: https://rpggeek.com/thread/3514598/faroli-book-3-chapter-15-old-faerie-b
 
 #Faroli
 
-[Faroli Book 3 Chapter 15 -- Old Faerie Bridge](https://rpggeek.com/thread/3514598/faroli-book-3-chapter-15-old-faerie-bridge)
 
 Dramatis Personae:
 Hotch – young magus specializing in aquam magic, played by Tom

@@ -15,8 +15,6 @@ played:
 source: https://rpggeek.com/thread/3762839/faroli-book-4-chapter-27-sgoagh
 ---
 
-# [Faroli Book 4, Chapter 27 -- Sgoagh](https://rpggeek.com/thread/3762839/faroli-book-4-chapter-27-sgoagh)
-
 > [!info] In this chapter
 > **Seasons:** [[1005-3 SUM]], [[1005-4 AUT]] · **Played:** 8/20/26, 8/27/26, 9/3/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3762839/faroli-book-4-chapter-27-sgoagh)
 >

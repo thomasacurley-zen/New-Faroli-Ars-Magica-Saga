@@ -17,7 +17,6 @@ source: https://rpggeek.com/thread/3227721/faroli-chapter-7-meanwhile-at-drusenb
 >
 > **Places:** [[Chester]], [[Drusenburgh]], [[Wexford]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3227721/faroli-chapter-7-meanwhile-at-drusenburgh)
 
 Played 01/11/2024
 

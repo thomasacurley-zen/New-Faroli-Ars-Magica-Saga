@@ -12,7 +12,6 @@ source: https://rpggeek.com/thread/3116124/apprenticeship-hell-chronicles-chapte
 
 #Rileh
 
-# [Apprenticeship Hell Chronicles, Chapter 9](https://rpggeek.com/thread/3116124/apprenticeship-hell-chronicles-chapter-9)
 
 > [!info] In this chapter
 > **Played:** 07/13/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3116124/apprenticeship-hell-chronicles-chapter-9)

@@ -11,8 +11,6 @@ seasons:
 source: https://rpggeek.com/thread/3659892/faroli-book-4-chapter-14-council-meeting-1004
 ---
 
-# [Faroli Book 4, Chapter 14 -- Council Meeting 1004](https://rpggeek.com/thread/3659892/faroli-book-4-chapter-14-council-meeting-1004)
-
 > [!info] In this chapter
 > **Seasons:** [[1003-3 SUM]], [[1004-1 WIN]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3659892/faroli-book-4-chapter-14-council-meeting-1004)
 >

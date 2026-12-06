@@ -10,8 +10,6 @@ seasons:
 source: https://rpggeek.com/thread/3668174/faroli-book-4-chapter-15-lezayre
 ---
 
-# [Faroli Book 4, Chapter 15 -- Lezayre](https://rpggeek.com/thread/3668174/faroli-book-4-chapter-15-lezayre)
-
 > [!info] In this chapter
 > **Seasons:** [[1004-1 WIN]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3668174/faroli-book-4-chapter-15-lezayre)
 >

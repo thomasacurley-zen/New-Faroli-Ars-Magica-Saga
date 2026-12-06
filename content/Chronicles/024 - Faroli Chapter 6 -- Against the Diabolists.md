@@ -17,7 +17,6 @@ source: https://rpggeek.com/thread/3222702/faroli-chapter-6-against-the-diabolis
 >
 > **Places:** [[Northumbria]], [[St. Evans]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3222702/faroli-chapter-6-against-the-diabolists)
 
 Played 01/04/2024
 

@@ -13,8 +13,6 @@ played:
 source: https://rpggeek.com/thread/3728688/faroli-book-4-chapter-20-jenny-greenteeth
 ---
 
-# [Faroli Book 4, Chapter 20 -- Jenny Greenteeth](https://rpggeek.com/thread/3728688/faroli-book-4-chapter-20-jenny-greenteeth)
-
 > [!info] In this chapter
 > **Seasons:** [[1004-4 AUT]] · **Played:** 6/11/26, 6/18/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3728688/faroli-book-4-chapter-20-jenny-greenteeth)
 >

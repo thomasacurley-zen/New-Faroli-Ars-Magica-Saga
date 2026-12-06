@@ -10,8 +10,6 @@ seasons:
 source: https://rpggeek.com/thread/3737976/faroli-book-4-chapter-22-bag-o-demon
 ---
 
-# [Faroli Book 4, Chapter 22 -- Bag o' Demon](https://rpggeek.com/thread/3737976/faroli-book-4-chapter-22-bag-o-demon)
-
 > [!info] In this chapter
 > **Seasons:** [[1005-1 WIN]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3737976/faroli-book-4-chapter-22-bag-o-demon)
 >

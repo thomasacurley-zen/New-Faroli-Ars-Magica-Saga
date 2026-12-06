@@ -19,7 +19,6 @@ source: https://rpggeek.com/thread/3135543/drusenburgh-chronicles-chapter-12a
 >
 > **Things & creatures:** [[Codex of Claudius Ptolemy]]
 
-[RPG Geek chronicle link for Chapter 12a](https://rpggeek.com/thread/3135543/drusenburgh-chronicles-chapter-12a)
 Played 08/10/2023
 
 [RPG Geek chronicle link for Chapter 12b](https://rpggeek.com/thread/3139527/drusenburgh-chronicles-chapter-12b)

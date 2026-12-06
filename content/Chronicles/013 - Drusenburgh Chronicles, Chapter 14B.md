@@ -17,7 +17,6 @@ source: https://rpggeek.com/thread/3171579/drusenburgh-chronicles-chapter-14b
 >
 > **Places:** [[Drusenburgh]]
 
-[RPG Geek Chronicle Link](https://rpggeek.com/thread/3171579/drusenburgh-chronicles-chapter-14b)
 
 Played on 09/14/2023
 

@@ -25,7 +25,6 @@ source: https://rpggeek.com/thread/3542477/faroli-book-3-chapter-22-bugs-fate
 
 #Faroli
 
-[Faroli Book 3, Chapter 22 -- Bug's Fate](https://rpggeek.com/thread/3542477/faroli-book-3-chapter-22-bugs-fate)
 
 Played 7/10/25
 

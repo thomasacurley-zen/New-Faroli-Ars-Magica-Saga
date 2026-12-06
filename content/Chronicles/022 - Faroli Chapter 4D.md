@@ -21,7 +21,6 @@ source: https://rpggeek.com/thread/3213221/faroli-chapter-4d
 >
 > **Events:** [[Blue Moon]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3213221/faroli-chapter-4d)
 
 Played on 12/14/2024
 

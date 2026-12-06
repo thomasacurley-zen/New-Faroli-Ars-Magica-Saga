@@ -19,7 +19,6 @@ source: https://rpggeek.com/thread/3214972/faroli-chapter-5-wrath-of-the-lord-of
 >
 > **Things & creatures:** [[Creature of Fire and Might]], [[Creature of Shadow and Cold]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3214972/faroli-chapter-5-wrath-of-the-lord-of-shadows-and)
 
 Played on 12/19/2023
 

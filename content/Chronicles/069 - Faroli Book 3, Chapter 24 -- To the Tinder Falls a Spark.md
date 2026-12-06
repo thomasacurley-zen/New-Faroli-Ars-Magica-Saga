@@ -12,8 +12,6 @@ played:
 source: https://rpggeek.com/thread/3549976/faroli-book-3-chapter-24-to-the-tinder-falls-a-spa
 ---
 
-# [Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark](https://rpggeek.com/thread/3549976/faroli-book-3-chapter-24-to-the-tinder-falls-a-spa)
-
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Played:** 7/24/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3549976/faroli-book-3-chapter-24-to-the-tinder-falls-a-spa)
 >

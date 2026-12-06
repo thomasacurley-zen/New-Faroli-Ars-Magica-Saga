@@ -17,7 +17,6 @@ source: https://rpggeek.com/thread/3364937/faroli-chapter-20b-pestilence-in-ches
 >
 > **Places:** [[Broken Teapot]], [[Chester]], [[Faroli]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3364937/faroli-chapter-20b-pestilence-in-chester)
 
 Played on 08/18/2024
 

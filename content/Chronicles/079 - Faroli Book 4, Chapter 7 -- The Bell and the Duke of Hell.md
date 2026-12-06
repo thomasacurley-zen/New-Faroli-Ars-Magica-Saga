@@ -11,8 +11,6 @@ seasons:
 source: https://rpggeek.com/thread/3608439/faroli-book-4-chapter-7-the-bell-and-the-duke-of-h
 ---
 
-# [Faroli Book 4, Chapter 7 -- The Bell and the Duke of Hell](https://rpggeek.com/thread/3608439/faroli-book-4-chapter-7-the-bell-and-the-duke-of-h)
-
 > [!info] In this chapter
 > **Seasons:** [[1003-2 SPR]], [[1003-3 SUM]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3608439/faroli-book-4-chapter-7-the-bell-and-the-duke-of-h)
 >

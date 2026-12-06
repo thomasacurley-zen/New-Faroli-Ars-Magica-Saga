@@ -12,7 +12,6 @@ source: https://rpggeek.com/thread/3086981/drusenburgh-chronicles-chapter-8
 
 #Drusenburgh
 
-# [Drusenburgh Chronicles, Chapter 8](https://rpggeek.com/thread/3086981/drusenburgh-chronicles-chapter-8)
 
 > [!info] In this chapter
 > **Played:** 05/18/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3086981/drusenburgh-chronicles-chapter-8)

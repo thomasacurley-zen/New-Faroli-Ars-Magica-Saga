@@ -24,7 +24,6 @@ source: https://rpggeek.com/thread/3500355/faroli-book-3-chapter-11-the-maid-of-
 
 #Faroli
 
-[Faroli Book 3, Chapter 11 -- The Maid of Withering Winds](https://rpggeek.com/thread/3500355/faroli-book-3-chapter-11-the-maid-of-withering-win)
 
 Played 4/24/25
 

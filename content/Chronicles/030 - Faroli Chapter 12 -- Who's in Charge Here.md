@@ -19,7 +19,6 @@ source: https://rpggeek.com/thread/3285851/faroli-chapter-12-whos-in-charge-here
 >
 > **Things & creatures:** [[Blue Crystals]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3285851/faroli-chapter-12-whos-in-charge-here)
 
 Played 03/21/2024
 

@@ -10,7 +10,6 @@ source: https://rpggeek.com/thread/3446448/faroli-book-3-chapter-5-caligo-a-salu
 
 #Misthaven
 
-# [Faroli Book 3 Chapter 5 -- Caligo a Salus](https://rpggeek.com/thread/3446448/faroli-book-3-chapter-5-caligo-a-salus)
 
 > [!info] In this chapter
 > **Posted:** [RPGGeek](https://rpggeek.com/thread/3446448/faroli-book-3-chapter-5-caligo-a-salus)

@@ -28,7 +28,6 @@ source: https://rpggeek.com/thread/3507165/faroli-book-3-chapter-13a-and-b-servi
 
 Played 5/1/25
 
-[Faroli Book 3 Chapter 13A&B -- Service](https://rpggeek.com/thread/3507165/faroli-book-3-chapter-13a-and-b-service)
 
 Dramatis Personae:
 

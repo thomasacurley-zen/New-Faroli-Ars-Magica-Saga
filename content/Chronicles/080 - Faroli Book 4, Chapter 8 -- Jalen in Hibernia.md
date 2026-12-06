@@ -13,8 +13,6 @@ played:
 source: https://rpggeek.com/thread/3618855/faroli-book-4-chapter-8-jalen-in-hibernia
 ---
 
-# [Faroli Book 4, Chapter 8 -- Jalen in Hibernia](https://rpggeek.com/thread/3618855/faroli-book-4-chapter-8-jalen-in-hibernia)
-
 > [!info] In this chapter
 > **Seasons:** [[1003-3 SUM]] · **Played:** 11/13/25, 11/20/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3618855/faroli-book-4-chapter-8-jalen-in-hibernia)
 >

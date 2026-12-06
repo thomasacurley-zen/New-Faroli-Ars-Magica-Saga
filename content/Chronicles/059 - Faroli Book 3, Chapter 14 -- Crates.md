@@ -21,7 +21,6 @@ source: https://rpggeek.com/thread/3512045/faroli-book-3-chapter-14-crates
 >
 > **Things & creatures:** [[the Peace Offering]]
 
-[Faroli Book 3, Chapter 14 -- Crates](https://rpggeek.com/thread/3512045/faroli-book-3-chapter-14-crates)
 
 Played 5/9/25
 

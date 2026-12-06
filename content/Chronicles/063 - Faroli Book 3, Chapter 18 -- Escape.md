@@ -27,7 +27,6 @@ source: https://rpggeek.com/thread/3525620/faroli-book-3-chapter-18-escape
 
 #Faroli
 
-[Faroli Book 3, Chapter 18 -- Escape?](https://rpggeek.com/thread/3525620/faroli-book-3-chapter-18-escape)
 
 Played 6/5/25
 

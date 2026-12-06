@@ -21,7 +21,6 @@ source: https://rpggeek.com/thread/3361546/faroli-chapter-21-to-castle-town
 >
 > **Things & creatures:** [[buggane]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3361546/faroli-chapter-21-to-castle-town)
 
 Played on 08/29/2024
 

@@ -17,7 +17,6 @@ source: https://rpggeek.com/thread/3373776/faroli-chapter-22-strangeness-in-exet
 >
 > **Places:** [[Chester]], [[Exeter]], [[Faroli]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3373776/faroli-chapter-22-strangeness-in-exeter)
 
 Played on 09/19/2024
 

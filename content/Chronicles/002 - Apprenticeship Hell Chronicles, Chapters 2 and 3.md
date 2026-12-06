@@ -10,7 +10,6 @@ source: https://rpggeek.com/thread/3023082/apprenticeship-hell-chronicles-chapte
 
 #Rileh
 
-# [Apprenticeship Hell Chronicles, Chapters 2 and 3](https://rpggeek.com/thread/3023082/apprenticeship-hell-chronicles-chapters-2-and-3)
 
 > [!info] In this chapter
 > **Posted:** [RPGGeek](https://rpggeek.com/thread/3023082/apprenticeship-hell-chronicles-chapters-2-and-3)

@@ -14,7 +14,6 @@ source: https://rpggeek.com/thread/3557739/faroli-book-3-chapter-26-resolved
 
 #Faroli
 
-# [Faroli Book 3, Chapter 26 -- Resolved](https://rpggeek.com/thread/3557739/faroli-book-3-chapter-26-resolved)
 
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Played:** 8/7/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3557739/faroli-book-3-chapter-26-resolved)

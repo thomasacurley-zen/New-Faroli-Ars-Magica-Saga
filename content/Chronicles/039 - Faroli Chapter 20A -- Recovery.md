@@ -19,7 +19,6 @@ source: https://rpggeek.com/thread/3349611/faroli-chapter-20a-recovery
 >
 > **Groups:** [[House of the Griffon]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3349611/faroli-chapter-20a-recovery)
 
 Played on 08/10/2024
 

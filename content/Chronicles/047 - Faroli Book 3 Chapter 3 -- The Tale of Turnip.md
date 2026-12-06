@@ -10,8 +10,6 @@ played:
 source: https://rpggeek.com/thread/3427422/faroli-book-3-chapter-3-the-tale-of-turnip
 ---
 
-# [Faroli Book 3 Chapter 3 -- The Tale of Turnip](https://rpggeek.com/thread/3427422/faroli-book-3-chapter-3-the-tale-of-turnip)
-
 > [!info] In this chapter
 > **Played:** 12/19/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3427422/faroli-book-3-chapter-3-the-tale-of-turnip)
 >

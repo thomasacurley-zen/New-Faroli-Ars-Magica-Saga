@@ -19,7 +19,6 @@ source: https://rpggeek.com/thread/3174958/drusenburgh-and-apprenticeship-hell-c
 
 #Rileh
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3174958/drusenburgh-and-apprenticeship-hell-chapter-15b)
 
 Played 10/12/2023
 

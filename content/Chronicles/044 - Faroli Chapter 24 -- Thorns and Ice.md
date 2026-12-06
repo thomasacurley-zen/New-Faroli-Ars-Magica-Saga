@@ -19,7 +19,6 @@ source: https://rpggeek.com/thread/3401511/faroli-chapter-24-thorns-and-ice
 >
 > **Things & creatures:** [[Crifaris' Gem]]
 
-[RPG Geek Chronicle link](https://rpggeek.com/thread/3401511/faroli-chapter-24-thorns-and-ice)
 
 Played on 10/24/2024
 

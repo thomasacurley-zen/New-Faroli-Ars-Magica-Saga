@@ -16,7 +16,6 @@ source: https://rpggeek.com/thread/3570254/faroli-book-3-chapter-27-the-cairn
 
 #Faroli
 
-# [Faroli Book 3, Chapter 27 -- The Cairn](https://rpggeek.com/thread/3570254/faroli-book-3-chapter-27-the-cairn)
 
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]], [[1002-3 SUM]] · **Played:** 8/21/25, 8/28/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3570254/faroli-book-3-chapter-27-the-cairn)

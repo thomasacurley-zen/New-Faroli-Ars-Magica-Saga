@@ -25,7 +25,6 @@ source: https://rpggeek.com/thread/3535240/faroli-book-3-chapter-20-get-thee-to-
 
 #Faroli
 
-[Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!](https://rpggeek.com/thread/3535240/faroli-book-3-chapter-20-get-thee-to-a-nunnery-hot)
 
 Played 6/26/25
 

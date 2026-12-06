@@ -17,7 +17,6 @@ source: https://rpggeek.com/thread/3345144/faroli-chapter-15b-more-oaths
 >
 > **Places:** [[Calf of Man]], [[Faroli]], [[Isle of Man]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3345144/faroli-chapter-15b-more-oaths)
 
 Played 07/18/2024
 

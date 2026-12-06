@@ -13,8 +13,6 @@ played:
 source: https://rpggeek.com/thread/3734790/faroli-book-4-chapter-21-10041005
 ---
 
-# [Faroli Book 4, Chapter 21 \-- 1004/1005](https://rpggeek.com/thread/3734790/faroli-book-4-chapter-21-10041005)
-
 > [!info] In this chapter
 > **Seasons:** [[1004-4 AUT]] · **Played:** 6/25/26, 7/2/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3734790/faroli-book-4-chapter-21-10041005)
 >

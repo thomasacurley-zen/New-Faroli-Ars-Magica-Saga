@@ -12,8 +12,6 @@ played:
 source: https://rpggeek.com/thread/3656472/faroli-book-4-chapter-13-ballaugh
 ---
 
-# [Faroli Book 4, Chapter 13 -- Ballaugh](https://rpggeek.com/thread/3656472/faroli-book-4-chapter-13-ballaugh)
-
 > [!info] In this chapter
 > **Seasons:** [[1003-4 AUT]] · **Played:** 1/22/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3656472/faroli-book-4-chapter-13-ballaugh)
 >

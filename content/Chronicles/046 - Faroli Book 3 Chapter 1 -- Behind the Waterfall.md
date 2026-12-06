@@ -21,7 +21,6 @@ source: https://rpggeek.com/thread/3419482/faroli-book-3-chapter-1-behind-the-wa
 >
 > **Events:** [[Blue Moon]]
 
-[RPG Geek chronicle list](https://rpggeek.com/thread/3419482/faroli-book-3-chapter-1-behind-the-waterfall)
 
 Played on 11/21/2024
 

@@ -10,8 +10,6 @@ played:
 source: https://rpggeek.com/thread/3312654/faroli-chapter-14-sacrifices
 ---
 
-# [Faroli Chapter 14 -- Sacrifices](https://rpggeek.com/thread/3312654/faroli-chapter-14-sacrifices)
-
 > [!info] In this chapter
 > **Played:** 05/09/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3312654/faroli-chapter-14-sacrifices)
 >

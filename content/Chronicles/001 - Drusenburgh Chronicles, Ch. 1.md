@@ -10,7 +10,6 @@ source: https://rpggeek.com/thread/3015735/drusenburgh-chronicles-ch-1
 
 #Drusenburgh
 
-# [Drusenburgh Chronicles, Ch. 1](https://rpggeek.com/thread/3015735/drusenburgh-chronicles-ch-1)
 
 > [!info] In this chapter
 > **Posted:** [RPGGeek](https://rpggeek.com/thread/3015735/drusenburgh-chronicles-ch-1)

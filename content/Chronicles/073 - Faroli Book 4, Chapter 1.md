@@ -15,7 +15,6 @@ source: https://rpggeek.com/thread/3573483/faroli-book-4-chapter-1
 
 #Faroli
 
-# [Faroli Book 4, Chapter 1](https://rpggeek.com/thread/3573483/faroli-book-4-chapter-1)
 
 > [!info] In this chapter
 > **Seasons:** [[1002-3 SUM]], [[1002-4 AUT]] · **Played:** 9/4/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3573483/faroli-book-4-chapter-1)

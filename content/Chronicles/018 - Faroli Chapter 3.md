@@ -17,7 +17,6 @@ source: https://rpggeek.com/thread/3185841/faroli-chapter-3
 >
 > **Places:** [[Axebridge]], [[Chester]], [[Douglas]], [[Faroli]], [[Greenwood]], [[Isle of Man]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3185841/faroli-chapter-3)
 
 Played 11/09/2023
 

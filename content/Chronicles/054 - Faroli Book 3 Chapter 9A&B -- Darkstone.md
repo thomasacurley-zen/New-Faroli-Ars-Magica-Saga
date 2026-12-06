@@ -24,7 +24,6 @@ source: https://rpggeek.com/thread/3494472/faroli-book-3-chapter-9a-and-b-darkst
 
 #Faroli
 
-[Faroli Book 3 Chapter 9A&B -- Darkstone](https://rpggeek.com/thread/3494472/faroli-book-3-chapter-9a-and-b-darkstone)
 
 Played 3/27/25
 

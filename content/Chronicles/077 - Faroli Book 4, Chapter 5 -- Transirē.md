@@ -12,8 +12,6 @@ played:
 source: https://rpggeek.com/thread/3640463/faroli-book-4-chapter-5-transire
 ---
 
-# [Faroli Book 4, Chapter 5 -- Transirē](https://rpggeek.com/thread/3640463/faroli-book-4-chapter-5-transire)
-
 > [!info] In this chapter
 > **Seasons:** [[1003-3 SUM]] · **Played:** 10/16/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3640463/faroli-book-4-chapter-5-transire)
 >

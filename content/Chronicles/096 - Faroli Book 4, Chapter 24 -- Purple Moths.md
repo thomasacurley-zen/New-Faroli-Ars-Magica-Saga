@@ -12,8 +12,6 @@ played:
 source: https://rpggeek.com/thread/3745166/faroli-book-4-chapter-24-purple-moths
 ---
 
-# [Faroli Book 4, Chapter 24 -- Purple Moths](https://rpggeek.com/thread/3745166/faroli-book-4-chapter-24-purple-moths)
-
 > [!info] In this chapter
 > **Seasons:** [[1005-2 SPR]] · **Played:** 7/23/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3745166/faroli-book-4-chapter-24-purple-moths)
 >

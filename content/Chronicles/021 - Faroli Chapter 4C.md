@@ -19,7 +19,6 @@ source: https://rpggeek.com/thread/3207487/faroli-chapter-4c
 >
 > **Things & creatures:** [[Daylight Lantern]], [[Enchanted Staff]], [[Griffons of Faroli]], [[Guardian Statue]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3207487/faroli-chapter-4c)
 
 Played on 11/30/2023
 

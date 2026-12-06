@@ -10,8 +10,6 @@ played:
 source: https://rpggeek.com/thread/3327222/faroli-chapter-17-the-code-enforced
 ---
 
-# [Faroli Chapter 17 -- The Code Enforced](https://rpggeek.com/thread/3327222/faroli-chapter-17-the-code-enforced)
-
 > [!info] In this chapter
 > **Played:** 06/26/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3327222/faroli-chapter-17-the-code-enforced)
 >

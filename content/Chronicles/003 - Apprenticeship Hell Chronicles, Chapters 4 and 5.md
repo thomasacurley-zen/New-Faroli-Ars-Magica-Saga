@@ -13,7 +13,6 @@ source: https://rpggeek.com/thread/3059532/apprenticeship-hell-chronicles-chapte
 
 #Rileh
 
-# [Apprenticeship Hell Chronicles, Chapters 4 and 5](https://rpggeek.com/thread/3059532/apprenticeship-hell-chronicles-chapters-4-and-5)
 
 > [!info] In this chapter
 > **Played:** 3/16/23, 3/23/23 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3059532/apprenticeship-hell-chronicles-chapters-4-and-5)

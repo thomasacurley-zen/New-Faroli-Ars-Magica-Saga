@@ -16,8 +16,6 @@ played:
 source: https://rpggeek.com/thread/3718984/faroli-book-4-chapter-19-dael-kalash-ned
 ---
 
-# [Faroli Book 4, Chapter 19 -- Dael Kalash Ned](https://rpggeek.com/thread/3718984/faroli-book-4-chapter-19-dael-kalash-ned)
-
 > [!info] In this chapter
 > **Seasons:** [[1004-3 SUM]] · **Played:** 4/30/26, 5/7/26, 5/14/26, 5/21/26, 5/28/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3718984/faroli-book-4-chapter-19-dael-kalash-ned)
 >

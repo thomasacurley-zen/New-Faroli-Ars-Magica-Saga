@@ -10,8 +10,6 @@ seasons:
 source: https://rpggeek.com/thread/3679719/faroli-book-4-chapter-16-fur-flies
 ---
 
-# [Faroli Book 4, Chapter 16 -- Fur Flies](https://rpggeek.com/thread/3679719/faroli-book-4-chapter-16-fur-flies)
-
 > [!info] In this chapter
 > **Seasons:** [[1004-2 SPR]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3679719/faroli-book-4-chapter-16-fur-flies)
 >

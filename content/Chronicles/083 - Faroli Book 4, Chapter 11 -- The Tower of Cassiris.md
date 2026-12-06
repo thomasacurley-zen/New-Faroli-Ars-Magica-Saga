@@ -10,8 +10,6 @@ seasons:
 source: https://rpggeek.com/thread/3645004/faroli-book-4-chapter-11-the-tower-of-cassiris
 ---
 
-# [Faroli Book 4, Chapter 11 -- The Tower of Cassiris](https://rpggeek.com/thread/3645004/faroli-book-4-chapter-11-the-tower-of-cassiris)
-
 > [!info] In this chapter
 > **Seasons:** [[1003-3 SUM]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3645004/faroli-book-4-chapter-11-the-tower-of-cassiris)
 >

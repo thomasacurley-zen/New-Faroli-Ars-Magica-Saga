@@ -12,7 +12,6 @@ source: https://rpggeek.com/thread/3323486/faroli-chapter-16-oaths-violated
 
 #Blackthorn
 
-# [Faroli Chapter 16 -- Oaths Violated](https://rpggeek.com/thread/3323486/faroli-chapter-16-oaths-violated)
 
 > [!info] In this chapter
 > **Played:** 06/20/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3323486/faroli-chapter-16-oaths-violated)

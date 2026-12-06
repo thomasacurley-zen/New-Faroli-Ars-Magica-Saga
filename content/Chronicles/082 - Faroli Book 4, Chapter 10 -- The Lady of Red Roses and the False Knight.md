@@ -10,8 +10,6 @@ seasons:
 source: https://rpggeek.com/thread/3633412/faroli-book-4-chapter-10-the-lady-of-red-roses-and
 ---
 
-# [Faroli Book 4, Chapter 10 -- The Lady of Red Roses and the False Knight](https://rpggeek.com/thread/3633412/faroli-book-4-chapter-10-the-lady-of-red-roses-and)
-
 > [!info] In this chapter
 > **Seasons:** [[1003-3 SUM]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3633412/faroli-book-4-chapter-10-the-lady-of-red-roses-and)
 >

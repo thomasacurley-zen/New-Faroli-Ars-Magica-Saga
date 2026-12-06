@@ -19,7 +19,6 @@ source: https://rpggeek.com/thread/3320142/faroli-chapter-15-oaths
 >
 > **Things & creatures:** [[Griffons of Faroli]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3320142/faroli-chapter-15-oaths)
 
 Played on 06/13/2024
 

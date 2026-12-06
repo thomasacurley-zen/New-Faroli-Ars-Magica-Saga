@@ -21,7 +21,6 @@ source: https://rpggeek.com/thread/3526142/faroli-book-3-chapter-16-of-farms-and
 
 #Faroli
 
-[Faroli Book 3, Chapter 16 -- Of Farms and Felines](https://rpggeek.com/thread/3526142/faroli-book-3-chapter-16-of-farms-and-felines)
 
 March 1002
 

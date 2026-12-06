@@ -21,7 +21,6 @@ source: https://rpggeek.com/thread/3528108/faroli-book-3-chapter-19-pursued
 
 #Faroli
 
-[Faroli Book 3, Chapter 19 -- Pursued](https://rpggeek.com/thread/3528108/faroli-book-3-chapter-19-pursued)
 
 Played 6/12/25
 

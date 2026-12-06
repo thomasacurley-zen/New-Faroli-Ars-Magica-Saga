@@ -12,8 +12,6 @@ played:
 source: https://rpggeek.com/thread/3601012/faroli-book-4-chapter-6-ferrymanherald
 ---
 
-# [Faroli Book 4, Chapter 6 -- Ferryman/Herald](https://rpggeek.com/thread/3601012/faroli-book-4-chapter-6-ferrymanherald)
-
 > [!info] In this chapter
 > **Seasons:** [[1003-2 SPR]] · **Played:** 10/23/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3601012/faroli-book-4-chapter-6-ferrymanherald)
 >

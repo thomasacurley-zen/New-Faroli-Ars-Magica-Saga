@@ -14,8 +14,6 @@ played:
 source: https://rpggeek.com/thread/3741575/faroli-book-4-chapter-23-catching-up-with-capn-dav
 ---
 
-# [Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey](https://rpggeek.com/thread/3741575/faroli-book-4-chapter-23-catching-up-with-capn-dav)
-
 > [!info] In this chapter
 > **Seasons:** [[1004-3 SUM]], [[1005-2 SPR]], [[1002-4 AUT]] · **Played:** 7/16/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3741575/faroli-book-4-chapter-23-catching-up-with-capn-dav)
 >

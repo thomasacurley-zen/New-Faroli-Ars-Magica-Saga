@@ -25,7 +25,6 @@ source: https://rpggeek.com/thread/3521689/faroli-book-3-chapter-17-held
 
 #Faroli
 
-[Faroli Book 3, Chapter 17 -- Held](https://rpggeek.com/thread/3521689/faroli-book-3-chapter-17-held)
 
 Played 5/29/25
 

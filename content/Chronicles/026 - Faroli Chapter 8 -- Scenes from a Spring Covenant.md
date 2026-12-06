@@ -19,7 +19,6 @@ source: https://rpggeek.com/thread/3237030/faroli-chapter-8-scenes-from-a-spring
 >
 > **Things & creatures:** [[Gatekeeper's Badge]], [[Griffons of Faroli]], [[Guardian Statue]], [[Make Planks from Logs (ReHe10)]], [[Vis Mushroom]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3237030/faroli-chapter-8-scenes-from-a-spring-covenant)
 
 Played 01/08/2024
 

@@ -14,7 +14,6 @@ source: https://rpggeek.com/thread/3588937/faroli-book-4-chapter-2-winter-solsti
 
 #Faroli
 
-# [Faroli Book 4, Chapter 2 -- Winter Solstice 1003](https://rpggeek.com/thread/3588937/faroli-book-4-chapter-2-winter-solstice-1003)
 
 > [!info] In this chapter
 > **Seasons:** [[1002-4 AUT]] · **Played:** 9/11/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3588937/faroli-book-4-chapter-2-winter-solstice-1003)

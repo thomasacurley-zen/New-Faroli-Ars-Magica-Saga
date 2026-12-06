@@ -12,8 +12,6 @@ played:
 source: https://rpggeek.com/thread/3648981/faroli-book-4-chapter-12-mist-and-thorns
 ---
 
-# [Faroli Book 4, Chapter 12 -- Mist and Thorns](https://rpggeek.com/thread/3648981/faroli-book-4-chapter-12-mist-and-thorns)
-
 > [!info] In this chapter
 > **Seasons:** [[1003-4 AUT]] · **Played:** 1/15/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3648981/faroli-book-4-chapter-12-mist-and-thorns)
 >

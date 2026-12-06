@@ -21,7 +21,6 @@ source: https://rpggeek.com/thread/3390749/faroli-chapter-23-wheres-flynn-been-a
 >
 > **Things & creatures:** [[Crifaris' Gem]], [[Faerie Knight's Sword]]
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3390749/faroli-chapter-23-wheres-flynn-been-all-this-time)
 
 Played on 10/17/2024
 

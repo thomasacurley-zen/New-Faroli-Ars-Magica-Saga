@@ -5,6 +5,7 @@ aliases:
 tags:
   - chronicle
 number: 75
+source: https://rpggeek.com/thread/3589441/faroli-book-4-chapter-3-for-angus
 seasons:
   - "1003-1 WIN"
 played:
@@ -13,10 +14,9 @@ played:
 
 #Faroli
 
-# [Faroli, Book 4, Chapter 3 -- Dublinghus](https://rpggeeFarolithread/3589441/faroli-book-4-chapter-3-for-Anghus)
 
 > [!info] In this chapter
-> **Seasons:** [[1003-1 WIN]] · **Played:** 9/18/25
+> **Posted:** [RPGGeek](https://rpggeek.com/thread/3589441/faroli-book-4-chapter-3-for-angus) · **Seasons:** [[1003-1 WIN]] · **Played:** 9/18/25
 >
 > **People:** [[Aed]], [[Anghus]], [[Barnabas]], [[Brian Boru]], [[Captain Whithik]], [[Dory]], [[Gram]], [[Griffen]], [[Isolda of Chelsea]], [[John]], [[Johnny Rife]], [[Keelan]], [[Lady Lyla]], [[Laisren]], [[Maia]], [[Nevaeh]], [[Sir Aedan]], [[Sir Richard]]
 >

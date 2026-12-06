@@ -12,7 +12,6 @@ source: https://rpggeek.com/thread/3456847/faroli-book-3-chapter-6-old-grogs
 
 #Blackthorn
 
-# [Faroli Book 3 Chapter 6 -- Old Grogs](https://rpggeek.com/thread/3456847/faroli-book-3-chapter-6-old-grogs)
 
 > [!info] In this chapter
 > **Played:** 1/30/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3456847/faroli-book-3-chapter-6-old-grogs)

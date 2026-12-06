@@ -21,7 +21,6 @@ source: https://rpggeek.com/thread/3147413/apprenticeship-hell-chronicles-chapte
 
 #Rileh
 
-[RPG Geek chronicle link](https://rpggeek.com/thread/3147413/apprenticeship-hell-chronicles-chapter-13)
 
 Played 08/24/2023
 

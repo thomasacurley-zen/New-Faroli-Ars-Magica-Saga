@@ -7,6 +7,7 @@ Usage:
 
 What it does:
   * strips every [[wikilink]] from the story text (the text stays as posted)
+  * drops the "# [Title](RPGGeek link)" heading, which duplicates the page title and the box
   * finds which People / Places / Groups / Things pages are mentioned, using each
     page's title and `aliases`, and lists them in an "In this chapter" box
   * picks up season tags like 1005-3 SUM (or --season), "Played" dates and the RPGGeek link,
@@ -133,9 +134,14 @@ def main():
             box.append(">")
             box.append(f"> **{label}:** " + ", ".join(f"[[{p}]]" for p in sorted(pages, key=str.lower)))
 
-    lines = body.split("\n")
-    h = next((i for i, l in enumerate(lines) if l.startswith("# ")), -1)
-    out = lines[: h + 1] + [""] + box + [""] + lines[h + 1 :] if h >= 0 else box + [""] + lines
+    # drop the title-link heading / bare link to the RPGGeek post: the page title and the
+    # "In this chapter" box already show them
+    lines = [l for l in body.split("\n")
+             if not re.fullmatch(r"\s*#\s+\[[^\]]*\]\(https?://rpggeek\.com/thread/[^)]*\)\s*", l)
+             and not (url and re.fullmatch(r"\s*\[[^\]]*\]\(" + re.escape(url.group(0)) + r"\)\s*", l))]
+    while lines and not lines[0].strip():
+        lines.pop(0)
+    out = box + [""] + lines
     os.makedirs(os.path.join(CONTENT, "Chronicles"), exist_ok=True)
     dest = os.path.join(CONTENT, "Chronicles", page + ".md")
     open(dest, "w", encoding="utf-8").write("\n".join(fm) + "\n\n" + "\n".join(out))

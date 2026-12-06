@@ -23,7 +23,6 @@ source: https://rpggeek.com/thread/3546122/faroli-book-3-chapter-23-noctis
 
 #Faroli
 
-[Faroli Book 3, Chapter 23 -- Noctis](https://rpggeek.com/thread/3546122/faroli-book-3-chapter-23-noctis)
 
 Played 7/17/25
 
