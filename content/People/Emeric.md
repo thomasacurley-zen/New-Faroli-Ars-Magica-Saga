@@ -5,11 +5,26 @@ tags:
   - faroli
 ---
 
+<!-- portraits -->
+![[portrait-emeric-1.png|260]] ![[portrait-emeric-2.png|260]]
+
 Long-serving grog of [[Faroli]] with a complicated history of drinking and curses; best friend of [[Fredrik]].
 
 ## Timeline
 
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Works the taverns of [[Castletown]] and helps trail the Riverman's courier.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Keeps the [[Belfast]] tavern friendly and nurses one cup all night; sees the black mist leave [[Sir Eric]].
+
+## Background
+
+*From the character sheet and the troupe's notes.*
+
+[[Fredrik]]'s good friend.
+
+Emeric has been cursed by a fairy queen. He made an ass of himself while drinking in her presence so she cursed him so that when he drinks, his voice turns into the braying of a donkey until the following dawn. The hard part is that Emeric likes to drink. He likes it a lot.
+
+Worked as a teamster and is good with draft animals and wagons.
+
+First exposed to magic when hired by [[Ashworth of Kent]].
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

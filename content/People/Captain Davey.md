@@ -9,12 +9,30 @@ tags:
   - faroli
 ---
 
-Remarkable sea captain and merchant-agent for [[Faroli]]; there is clearly more to his background. [[Nehalennia]] calls him 'little nephew'.
+<!-- portraits -->
+<img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXe145KKglS86APjccauE-7yJYi_vRRmASIfhcrpH_G2GSrYhk45SkSX1MqvWQayOfZmFd1V4LE3oGetQ5MzRXi-pDCXo3cymg0DLo8CBHHm5MzZ1E_CBdrwk7rM-Oknm1C-EGWa6w?key=bVmevWuxh0Ug0iLOxVW5oUqL" alt="Captain Davey" width="260">
+
+Remarkable sea captain and merchant-agent for [[Faroli]]; there is clearly more to his background. [[Nehalennia]] calls him 'little nephew'. Played by Chris.
 
 - Sold the faerie apples and cloth from [[The Lord of Shadows and Thorns]] in [[Dublin]] (1001) and [[Bruges]] (1002).
 
 ## Timeline
 
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Missing since late autumn 1002: a storm and Nehalennia's summons bound him to restore her defaced shrine at Bruges, which consumed his profits. [[Griffen]] finds him in spring 1005 and helps finish the temple.
+
+## Background
+
+*From the character sheet and the troupe's notes.*
+
+A merchant sea captain.
+
+Shipwrecked with the pcs on the [[Calf of Man]] and has joined [[Faroli]] as a companion.
+
+His crew consists of:
+[[Nelson]]
+[[Sven]]
+[[Jenson]]
+Thurson
+[[Sigurd]]
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

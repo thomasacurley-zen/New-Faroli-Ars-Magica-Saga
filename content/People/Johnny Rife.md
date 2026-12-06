@@ -8,11 +8,29 @@ tags:
   - faroli
 ---
 
+<!-- portraits -->
+<img src="https://files.d20.io/images/448805852/40Dluyi85-N-SR65KCVswQ/med.png?1752578476" alt="Johnny Rife" width="260">
+
 Grog of [[Faroli]]: a dice cheat with keen hearing and a sling, and none too brave.
 
 ## Timeline
 
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Fleeces [[Harrel]] at dice; helps lift a sailor's money box; lures the bandits with their own horn.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Spies on [[Bjorn]] and [[Kaithlyn]].
+
+## Background
+
+*From the character sheet and the troupe's notes.*
+
+[[Griffen]] saved him from serving time in a mine for attempting to rob a tavern.
+
+BACKSTORY:
+Eldest son of the Rife family of [[Darkstone]], Johnny longs for a more interesting life in a larger city. He dreams of adventure, riches, and throngs of adoring women. He has spent his two decades in [[Darkstone]] filled with angst at his pastoral life, drawn with unhealthy curiosity to odd events, and finding small rebellions against the town he sees more as a prison than a home. Now he's left home for good, bound for who-knows-where with too little money in his purse and a sense of self-confidence unearned by any real accomplishments. While he imagines himself the hero, Johnny is ultimately a bit of a coward in the face of physical threats he understands (city guards, the point of a blade, an angry animal), but has boundless courage when faced with something he doesn't fully grasp--a trait that surely will get him into trouble when confronted with the supernatural.
+
+---
+
+**GM Notes (Only visible to GM)**
+
+Add roll to macro quick bar.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

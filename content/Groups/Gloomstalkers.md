@@ -1,5 +1,7 @@
 ---
 title: "Gloomstalkers"
+aliases:
+  - "Circle of Gloomstalkers"
 tags:
   - group
 ---

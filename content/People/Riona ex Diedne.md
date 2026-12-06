@@ -7,6 +7,9 @@ tags:
   - diedne
 ---
 
+<!-- portraits -->
+![[portrait-riona-ex-diedne-1.jpeg|260]] ![[portrait-riona-ex-diedne-2.png|260]]
+
 Maga of [[House Diedne]], formerly of [[Aedan's Barrow]], now at [[Salmon's Eye]]. [[Jalen]] helped her in Eire. Her parens [[Cormac]] died in unusual circumstances.
 
 ## Timeline

@@ -15,7 +15,7 @@ source: https://rpggeek.com/thread/3535240/faroli-book-3-chapter-20-get-thee-to-
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Played:** 6/26/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3535240/faroli-book-3-chapter-20-get-thee-to-a-nunnery-hot)
 >
-> **People:** [[Bishop Stilbjorn]], [[Brother Cedric]], [[Crispin]], [[Emeric]], [[Flann Mainistrech]], [[Fredrik]], [[Gerard]], [[Graeg family]], [[Hotch]], [[Leofric]], [[Maughold]], [[Mother Superior Helena]], [[Ragnall mac Gofraid]], [[Roland]], [[Sir Dolyn]], [[Sister Cristory]], [[Sister Ealisaid]], [[Sister Isot]]
+> **People:** [[Bishop Stirbjorn]], [[Brother Cedric]], [[Crispin]], [[Emeric]], [[Flann Mainistrech]], [[Fredrik]], [[Gerard]], [[Graeg family]], [[Hotch]], [[Leofric]], [[Maughold]], [[Mother Superior Helena]], [[Ragnall mac Gofraid]], [[Roland]], [[Sir Dolyn]], [[Sister Cristory]], [[Sister Ealisaid]], [[Sister Isot]]
 >
 > **Places:** [[Blackthorn]], [[Douglas]], [[Faroli]], [[Isle of Man]], [[St. Runius's Abbey]]
 >

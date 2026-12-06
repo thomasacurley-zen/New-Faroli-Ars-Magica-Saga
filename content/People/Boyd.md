@@ -4,10 +4,18 @@ tags:
   - companion
 ---
 
-Local of the [[Isle of Man]] who knows its roads and tales; being sized up by [[Faroli]].
+Local of the [[Isle of Man]] who knows its roads and tales; being sized up by [[Faroli]]. Played by Tom.
 
 ## Timeline
 
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Tells what he knows of [[Sgoagh]]; gets mired in the Curragh.
+
+## Background
+
+*From the character sheet and the troupe's notes.*
+
+Hotheaded and sometimes outspoken refugee from his own past, devoted the [[Domnal]] for setting his broken leg some time ago.
+
+Eventually decides to stay on the Calf of Man.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

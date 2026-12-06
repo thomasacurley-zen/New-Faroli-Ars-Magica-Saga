@@ -7,5 +7,7 @@ tags:
   - faroli
 ---
 
+<!-- portraits -->
+![[portrait-the-maid-of-withering-winds-1.png|260]]
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

@@ -7,6 +7,9 @@ tags:
   - faroli
 ---
 
+<!-- portraits -->
+![[portrait-ishaq-bar-ishodahd-1.png|260]] <img src="https://files.d20.io/images/439298180/MDMjxU1EttFqf01cC-eyAg/med.png?1746194756" alt="Ishaq bar Ishodahd" width="260">
+
 Magus of [[Faroli]]; serves as [[Disceptator]] in 1005. Works in the covenant infirmary. Played by Peter.
 
 - Has strong Magic Resistance, especially against Mentem.
@@ -15,5 +18,20 @@ Magus of [[Faroli]]; serves as [[Disceptator]] in 1005. Works in the covenant in
 
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Asks the magi to report on their studies; grants [[John]] the ferryman a bigger boat and [[Keelan]] as an apprentice. Uses _Creeping Oil_ against the griffon, which only enrages it.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Leads the party that harvests the Corpus vis of the [[Vis Sources|Corpse Candles of Curragh]], gathering it alone while the marsh spirits overwhelm the others.
+
+## Background
+
+*From the character sheet and the troupe's notes.*
+
+BACKSTORY:
+A traveler from afar here in the British Isles, Ishaq is a driven and questing magus from the far end of Syria.
+
+Ishaq's lineage traces back just over a century to the legendary Saint Yoreth, a holy man whose clarion call voice drove a dragon from a mountain and ensured a monastery would be built there instead. Yoreth's sole son was Ishaq's great-grandfather, and through that line of priests and scholars the fingerbone of their patron has been passed down as a relic of importance. Normally a father gives it upon his death to his son, but Ishaq's father sent it with the young boy when he was discovered to have The Gift so that the power of God and their saintly blood would protect the boy from the dangers of magic and devilish temptation.
+
+On the slopes of the Mt. Izla ridge, Ishaq grew up since he could remember. Among theological and medical schools, monasteries, and the villages that supplied them, he learned from fine teachers and lived a monastic discipline under the tutelage of the monk Babai until the magus Thoma confirmed the subtle oddities around the boy were a gentle form of the Gift. From the monastery to the covenant, Ishaq's direction of study changed but his day-to-day was not markedly different. Thoma himself was an isolated magus, serving as one of only a handful of Tremere magi maintaining the exarchate for the entire region of the Levant. The other magi were usually traveling while Thoma trained Ishaq and maintained correspondence with their western brethren.
+
+As Ishaq finished his apprenticeship, he learned from Thoma that House Tremere was aware of a potential threat; decades ago Thoma and an uncle of Ishaq's had journeyed with support from a local sultan to confront a dark power in the desert. They had managed to bind it, but not defeat it. While Ishaq's uncle had died in the conflict, Thoma believed that the blood of Ishaq's family had played an important role in the binding. Now only a spare few know about [[Cyr|the Slumbering Scourge]] of Damascus. Abba Thoma believed that Ishaq, as a magus and bearer of Yoreth's blood, would be vital in the defeat of this potentially apocalyptic power. Once gauntleted, Thoma sent Ishaq with a caravan away from Mt. Izla to a prepared ship to take him to Greece. Thoma had sent letters explaining the importance of Ishaq's trip, and securing him a translator and some guards. The investigation into [[Cyr|the Slumbering Scourge]] had produced a word that Thoma could not translate and that he dared not commit to writing just yet: [[Faroli]].
+
+Newly gauntleted, Ishaq must still defeat his parens to earn his voting sigil from Thoma. Entrusted with this quest, Ishaq now travels on a pilgrimage to locations unknown. He aims to study magics unknown to the Levant to gain the upper hand in the Certamen for his sigil while seeking what sparse clues about the mystery of [[Faroli]] and its link to [[Cyr|the Slumbering Scourge]] he can dredge up from the silent, cold forests of Europe.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

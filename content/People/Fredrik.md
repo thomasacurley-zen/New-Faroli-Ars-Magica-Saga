@@ -5,6 +5,9 @@ tags:
   - faroli
 ---
 
+<!-- portraits -->
+<img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXdjgj8JjNsJhpu24bNLArHVbWWvVcz7bPEC0sz7A89GQgK4VTefdinnqIOQFUPkxVXSJC8ZM14lyzinGNHRVePXrMIjJR41_xAh7MIhOC0DSKv-zq6tKJQKCTlladGyu2G7lBiq?key=bVmevWuxh0Ug0iLOxVW5oUqL" alt="Fredrik" width="260">
+
 Long-serving grog of [[Faroli]], best friend of [[Emeric]]; keen-eyed but dull-eared, and a crack shot with the longbow.
 
 ## Timeline
@@ -12,5 +15,22 @@ Long-serving grog of [[Faroli]], best friend of [[Emeric]]; keen-eyed but dull-e
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Finds a former crewman of [[Captain Davey]] in [[Castletown]] and helps trace Davey to [[Bruges]].
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Prepares fire arrows against the Danes; shoots defenders at [[Castle Leòdamas]].
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Lands two arrows on the griffon.
+
+## Background
+
+*From the character sheet and the troupe's notes.*
+
+Very hard of hearing.
+Good with a bow.
+
+Fredrik was born and grew up near [[Bath]] in Wales.  He's a bit hard of hearing which causes him to sometimes pretend to be listening when really he has no idea what someone is saying to him.  As a result, people often think he's a bit slow.
+
+He's always been good with a bow and for several years served as a huntsman for a minor lord in Wales.  During one hunt, Frederik shot one of the lord's prize hounds due to not hearing a warning that was being shouted to him.   Although it was understood to be an accident, the lord still removed Fredrik from his retinue.
+
+Fredrik made his way to [[York]] where he met [[Emeric]] and they had a crazy adventure together (https://boardgamegeek.com/thread/3177217/chapter-16).   They became close friends and have traveled together for about a year now, most recently working as guards for a minor merchant ([[Renald]]) in [[Douglas]] on the [[Isle of Man]].
+
+Then, about a week ago, [[Emeric]] heard a rumor about some wizards living in some old castle on the [[Calf of Man]].  [[Emeric]] has decided to seek out the wizards and offer his services, hoping to find a way to get his curse removed.  Fredrik, being a good friend, is tagging along.  
+
+The truth is, both men have rather bored with life since their experiences with Ashford of Kent.  They've seen a little bit of the wonders that exist in the world, and are curious to see more.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

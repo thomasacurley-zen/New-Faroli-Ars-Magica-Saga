@@ -4,6 +4,9 @@ tags:
   - divinity
 ---
 
+<!-- portraits -->
+![[portrait-nehalennia-1.png|260]]
+
 Goddess of the North Sea; a twelve-foot woman rising from the water. Calls [[Captain Davey]] 'little nephew'.
 
 ## Timeline

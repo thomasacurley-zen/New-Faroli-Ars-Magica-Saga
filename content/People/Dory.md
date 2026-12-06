@@ -5,6 +5,9 @@ tags:
   - faroli
 ---
 
+<!-- portraits -->
+![[portrait-dory-1.png|260]]
+
 Young, fiery Irish grog of [[Faroli]]; daughter of [[Angus]] and [[Maia]], sister of [[Keelan]]. Her family was rescued in Eire by Faroli grogs.
 
 ## Timeline

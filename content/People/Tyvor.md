@@ -5,6 +5,9 @@ tags:
   - faroli
 ---
 
+<!-- portraits -->
+![[portrait-tyvor-1.webp|260]]
+
 Smith at [[Faroli]].
 
 ## Timeline

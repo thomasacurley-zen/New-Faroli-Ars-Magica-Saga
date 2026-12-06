@@ -7,6 +7,9 @@ tags:
   - dachaigh-eolais
 ---
 
+<!-- portraits -->
+![[portrait-aemelia-1.png|260]]
+
 Senior apprentice of [[Dachaigh Eòlais]]; unnaturally resistant to harm from iron. Sketches standing stones and copies cave inscriptions.
 
 ## Timeline

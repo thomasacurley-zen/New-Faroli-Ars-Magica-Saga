@@ -5,6 +5,9 @@ tags:
   - faroli
 ---
 
+<!-- portraits -->
+![[portrait-keelan-1.png|260]]
+
 Son of [[Angus]], brother of [[Dory]]; apprentice ferryman to [[John]] from summer 1005.
 
 ## Timeline

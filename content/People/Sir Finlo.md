@@ -7,6 +7,9 @@ tags:
   - isle-of-man
 ---
 
+<!-- portraits -->
+![[portrait-sir-finlo-1.png|260]]
+
 Close associate of the king; open-minded and good-humoured. Was in the party that first met the magi at [[Faroli]].
 
 ## Timeline

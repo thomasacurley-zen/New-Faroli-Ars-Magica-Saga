@@ -7,11 +7,28 @@ tags:
   - faroli
 ---
 
+<!-- portraits -->
+![[portrait-john-1.png|260]]
+
 Ferryman between the [[Isle of Man]] and [[Faroli]] on the [[Calf of Man]].
 
 ## Timeline
 
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Asks for a bigger boat and help; gets [[Keelan]] as apprentice. The overloaded ferry runs aground.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Says he has not seen [[Laisren]].
+
+## Background
+
+*From the character sheet and the troupe's notes.*
+
+One of [[Captain Davey]]'s sailors that survived the shipwreck on the [[Calf of Man]].
+
+[[William]]'s brother.
+
+Briefly served as a grog for pcs but due to a lack of martial abilities he became the ferryman between the [[Calf of Man]] and the [[Isle of Man]].
+
+John has worked most of his adult life on a boat, one way or another; either fishing, or sailing.
+
+Recently, his brother [[William]] was kicked out of the town guard and needed employment.  Although John is older, [[William]] has always been the leader.  Against his better judgement, John managed to get [[William]] a spot on the fishing boat...A situation that makes neither brother happy.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

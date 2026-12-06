@@ -7,6 +7,9 @@ tags:
   - isle-of-man
 ---
 
+<!-- portraits -->
+![[portrait-sir-aedan-1.png|260]]
+
 Close associate of the king who first visited [[Faroli]] in Summer 1000, initially hostile. Speaks Manx Gaelic and English.
 
 ## Timeline

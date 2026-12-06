@@ -5,11 +5,35 @@ tags:
   - companion
 ---
 
+<!-- portraits -->
+<img src="https://files.d20.io/images/426817252/GT9-df8GzdiNBh-BAOrDhw/med.png?1738205588" alt="Alastair" width="260">
+
 Companion of [[Faroli]] (formerly one of its grogs) who commands the guard when [[Sir Richard]] is away. Fatherly toward [[Dory]]. Played by Jon.
 
 ## Timeline
 
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Furious when four grogs slip off to [[Onchan]]; hands out punishment duties. Commands the spear line against the griffon.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Has farmers search for the missing [[Laisren]].
+
+## Background
+
+*From the character sheet and the troupe's notes.*
+
+Formerly a grog of [[Blackthorn]].  Now a member of the [[Faroli]] turb, and the Master of Arms in charge of weapons training.
+
+BACKSTORY:
+You were born a prominent son of a minor clan lord in Scotland.   Your clan was poor, but your upbringing was privileged compared to most around you and you were taught how to fight in a shield wall from a young age.
+
+When you were a teen your clan was wiped out during a raid by a neighboring clan.  You were badly wounded and left for dead, but ended up surviving.  As far as you know you are the only survivor.
+
+You joined a group of bandits (where you met your current best friend, [[Leofric]]) and spent a couple of years traveling around England.    Your group made the mistake of trying to rob a magi and their shield grogs.  Everyone in the band besides [[Leofric]] and yourself were killed, but the leader of the grogs was impressed by by the way the two of your fought together as a team, and asked you both to swear allegiance to [[Blackthorn]] and become a grog there.  [[Leofric]] agreed so you did, too.  After all, you've always been more of a follower than a leader, and even then you trusted [[Leofric]] to make the right decision.
+
+You learned English at the covenant and your skill with weapons was put to use training new grogs, which you've done for many years now.  You were taught to fight in a shield wall and that is how you teach the [[Blackthorn]] grogs to fight -- teamwork is the most critical advantage in any fight.
+
+You began teaching [[Leofric]] your native language, Scots Gaelic, while you were both still bandits partly as joke and partly as a way to pass the time.  As grogs, you and [[Leofric]] would speak Gaelic with each other often, and eventually other grogs asked to learn as well.  It's evolved into somewhat of a 'secret language' amongst the grogs of [[Blackthorn]] at this point..  
+
+For the most part your life at [[Blackthorn]] has been good.  Certainly better than being a bandit!  Over the years, however, [[Leofric]] and you have both noticed that the covenant goes through a LOT of grogs, and the magi don't seem to be concerned.  They treat grogs like tools -- when one breaks you fix it if you can, otherwise you discard it and get a new one.  Lately you've realized that as much as you appreciate the life you have at [[Blackthorn]], it not so much the magi or covenant that you are loyal to, but rather the fellowship of the turb that has become your family.
+
+You love to hear and pass on gossip about others which can sometimes get you in trouble.  On the other hand, the fact that you often hear interesting news before anyone else, and you are always willing to share it with others, is much appreciated.  Your generally optimistic outlook helps as well.  Nobody likes a mean gossip, and you certainly aren't that!
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

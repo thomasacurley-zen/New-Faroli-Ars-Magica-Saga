@@ -5,6 +5,9 @@ tags:
   - faroli
 ---
 
+<!-- portraits -->
+![[portrait-sir-richard-1.png|260]]
+
 Dispossessed knight who has sworn allegiance to [[Faroli]] and is its Captain of the Guard. Played by Mike.
 
 - Has drilled the grogs in shield-wall (testudo) tactics.
@@ -13,5 +16,27 @@ Dispossessed knight who has sworn allegiance to [[Faroli]] and is its Captain of
 
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Clears the grogs with the guard captain of [[Castletown]] (an old acquaintance) and learns of the [[Riverman]].
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Joins [[Hotch]] in the north; gets drunk in [[Belfast]]; covers Hotch with a testudo at [[Castle Leòdamas]].
+
+## Background
+
+*From the character sheet and the troupe's notes.*
+
+From lands far to the north of [[Drusenburgh]].  His lands were razed by Danes.
+
+Likes to tell off color jokes.
+
+Dane raiders destroyed his holdings and killed his family, leaving him with a strong hatred of all Danes (major personality flaw).  He won't (quite) attack any Dane on sight, but it will be a near thing.
+
+Richard is a very presentable, and likable young man.  Even after the tragedies that have befallen him he maintains an upbeat attitude, often joking and laughing about difficulties and hardships.
+
+He is an excellent fighter and an experienced leader, having led men in several raids and skirmishes (he was not home when the Danes attacked his manor).  In general, soldiers respond well to his combination of strong leadership skills and jovial nature.  He is regarded as "firm but fair" and by no means a tyrant.  He is more likely to solve a discipline problem with a well-timed joke and disappointment than intimidation and yelling, but he is not afraid to use more typical punishments if the offense is suitably grievous.
+
+The one thing about Sir Richard that gives men serving under him pause is his recklessness (minor personality flaw).  He is often described as "not so much brave as oblivious to danger."  
+
+Although he has never mentioned them to anyone else, Sir Richard has been prone to visions his whole life (minor story flaw).  Normally his visions are vague and confusing...only after the events have taken place is he able to understand the vision he had about them.  It was easy to dismiss them as coincidence or an overly active imagination.  Recently, however, he had two very clear visions that appear to have come true.  The first one came to him while he was at a tournament.  He saw his manor house burning and his family and retainers dead in the courtyard.  He returned home so quickly that he killed his horse, only to find his home and the lands held by his liege overrun by Danes.
+
+With nowhere else to go he headed south with the plan to offer his sword to another lord with the hope of one day getting revenge on the Danes.  The second vision came to him after his services were declined by the new [[Earl Dunstan]].  It it, he appeared to be leading a small number of fighters against some kind of ogre-like creature.  They were protecting several children and and a man wearing strangely cut robes.  Throughout the fight, the man was calling out nonsense words and making odd gestures that seemed to cause strange winds to blow dust in the eyes of the ogre and other strange things.  Each time, the man would break down into a coughing fit afterward which Richard found particularly puzzling.  As strange as the vision was, Richard was left with the distinct feeling that his part in it was just and noble.
+
+Upon further reflection, the children and the man in his vision somewhat resembled the odd group he had met on the road to see [[Earl Dunstan]].  And that man _had_ mentioned being interested in the services of a fighting man...
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

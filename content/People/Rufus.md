@@ -1,11 +1,11 @@
 ---
 title: "Rufus"
 tags:
-  - companion
+  - npc
   - drusenburgh
   - deceased
 ---
 
-*Companion (deceased).*
+*Deceased.*
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

@@ -5,6 +5,9 @@ tags:
   - faroli
 ---
 
+<!-- portraits -->
+<img src="https://files.d20.io/images/426817907/VdjC9VSOesO_5bHyDiUS2w/med.png?1738205998" alt="Aed" width="260">
+
 Grog of [[Faroli]], often on the gate.
 
 ## Timeline
@@ -12,5 +15,24 @@ Grog of [[Faroli]], often on the gate.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Poses as a debtor of [[Captain Davey]] to ask around [[Castletown]].
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Lets the runaway grogs out and is punished alongside them for laughing.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Goes with [[Ishaq bar Ishodahd|Ishaq]] into the [[Curragh Mooar]].
+
+## Background
+
+*From the character sheet and the troupe's notes.*
+
+Blood comes from his ears when he is in a strong magical aura.
+
+BACKSTORY:
+You were born in Athlone in Ireland as the son of a farmer.  With no interest in farming, you ran away at a young age and survived by taking odd jobs doing whatever needed to be done.  
+
+About five years ago you were in between jobs when you heard some kind of rich scholar and and a group of his bodyguards were asking about some nearby faerie rings in the forest.  Having grown up listening to your parents drone on and on about faeries, you figured you could make something up and possibly earn a few coins from them.
+
+Much to your surprise, the scholar was a magus.  Much to the magus' surprise your advice actually worked.  [[Leofric]] and [[Alastair]] sat down with you afterward and ended up recruiting you into the turb at [[Blackthorn]].
+
+You've been learning English since joining the covenant, but most of the grogs actually speak a barbaric version of your native Gaelic (albeit with a horrible accent).
+
+You've lost track of the number of times you've nearly died in the short time you've been at [[Blackthorn]].  You've fought everything from imps straight out of hell, to flowers as tall as a man whose pedals burned your skin.  You are brave to a fault, but recently you've started to think about how often grogs die protecting the magi of [[Blackthorn]].  Especially since your best friend, [[Joe]], was recently smashed to a pulp by a giant and the maga, [[Lady Aalin]], and the commander of the grogs, [[Sir Pheric]], never even acknowledged his death.  The work is interesting, sure, but you can see the writing on the wall in regards to your own mortality if you stay at [[Blackthorn]] (even if you can't actually _read_ that writing).
+
+Several times, while traveling in service of the various magi of [[Blackthorn]], you've started to bleed from your ears for no reason.  It's only happened a few times and so far you have been able to downplay it as something that just 'happens sometimes'.  You have no idea why it happens.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*
