@@ -17,7 +17,7 @@ source: https://rpggeek.com/thread/3680517/faroli-book-4-chapter-17-dig-dig-dig
 >
 > **Places:** [[Arbory]], [[Burroo Ned]], [[Faroli]], [[Peel]], [[Port Erin]], [[Rusty Nail]]
 >
-> **Things & creatures:** [[Disceptator]]
+> **Things & creatures:** [[Digging Goblins]], [[Disceptator]]
 
 
 June 1004

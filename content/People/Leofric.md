@@ -19,6 +19,14 @@ Grog in charge of the [[Faroli]] grogs on the Sgoagh hunt; [[Jalen]]'s shield gr
 - **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Comes to St. Runius's to guard Hotch.
 - **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Reads the keep's rubble-filled walls and forces the doorway open with Emeric.
 - **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Grapples the wild griffon and ties its legs with maypole ribbons.
+- **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — Misreads Nat's 'Bare! You get beast man!' as a warning of savages.
+- **[[077 - Faroli Book 4, Chapter 5 -- Transirē|Ch. 77]]** — Tells of his drinking contest in faerie; finds the zig-zag stepping-stone path to Maughold's sandbar.
+- **[[079 - Faroli Book 4, Chapter 7 -- The Bell and the Duke of Hell|Ch. 79]]** — Pulls Crispin from the well's pool; strikes Traehern in the regio.
+- **[[080 - Faroli Book 4, Chapter 8 -- Jalen in Hibernia|Ch. 80]]** — Blocks a shadow's blade aimed at Riona.
+- **[[082 - Faroli Book 4, Chapter 10 -- The Lady of Red Roses and the False Knight|Ch. 82]]** — Builds a travois for the sleeping Jalen and avoids the faerie food.
+- **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — Lands a light wound on the buggane.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Struck from behind by the unseen hag in the mist.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Joins the night search, audibly relieved when it ends at the woods.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Spots [[Sgoagh]]'s trail, clashes with [[Connla]], and hits the wyrm with a thrown axe and his sword.
 
 ## Background

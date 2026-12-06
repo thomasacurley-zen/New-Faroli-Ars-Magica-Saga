@@ -15,6 +15,9 @@ tags:
 - **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Animal trainer who speaks of himself in the third person; walks up to the griffon and scratches its head, then charms Aston's kitten for him.
 - **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — Speaks with beasts in the faerie realm: frees a giant snake from its old skin and pulls a thorned spear from a giant wolverine he names Cheese; his dog Talbot helps kill a smoking black wolf.
 - **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Rides the tamed griffon himself; it balks at the May Day crowd, and his whistle halts it but also calls down its wild sister.
+- **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — Whispers the hibernating bear awake and lures her with meat into the old griffon watchroom by the gate, where she settles for the winter.
+- **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Whispers the griffon Theia into obeying Sir Richard.
+- **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — His hound Talbot tracks the fled farmfolk near the Tower of Cassiris.
 
 ## Background
 

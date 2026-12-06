@@ -33,10 +33,16 @@ Tiny, hunchbacked, one-eyed Irish magus with wild red hair and a golden eye, usu
 - **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Unusually serious, leads the rescue of Crispin at dawn: dances a jig at the Graeg gate as a jester, rots it away, finds the maimed Crispin, collapses the stair behind them, and brings down the gateway as the keep burns.
 - **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Out-lifts the youths at rock-lifting; badly wounded by the wild griffon, he pins it with Hands of the Grasping Earth.
 - **[[071 - Faroli Book 3, Chapter 26 -- Resolved|Ch. 71]]** — Catches a little stone imp luring the Guardian Statue around the upper floor, commands the statue to seize it, and takes it to his lab, evidently to bind it as a faerie familiar.
-- **[[084 - Faroli Book 4, Chapter 12 -- Mist and Thorns|Ch. 84]]** — Ends the dancing-men bargain and gets the jug destroyed.
-- **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — Takes vis from the slain buggane.
-- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Explores Burroo Ned.
-- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Opens Dael Kalash-Ned's iron door and speaks with its ghosts.
+- **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — Nominates Jalen again, then Hotch; will extract vis for the next Aegis.
+- **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Feeds the hungry mermen with conjured fish and parts the sea into an air tunnel down to an underwater cave, holding it open while Nat brings John back.
+- **[[084 - Faroli Book 4, Chapter 12 -- Mist and Thorns|Ch. 84]]** — Short of coin after Davey's disappearance, he funds the year's trade by selling a silver mirror. In the faerie court he outwits the Lady of Mist and Ice: he only promised to bring the dancing men, not leave them, so he takes all four home, restoring the Lord a little. He agrees to ten more years of cloth and apples with no more dancers, and the Lord shatters the jug that could choke him.
+- **[[085 - Faroli Book 4, Chapter 13 -- Ballaugh|Ch. 85]]** — Jalen learns that his parens at Warbler's Way has died.
+- **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — Will extract vim vis for the Aegis; thought Ishaq was already a member.
+- **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — On the second buggane hunt, keeps torches lit with Palm of Flame, tracks the vanished creature with Intellego Vim and, using his green gem from Hibernia, summons it back to be killed; collects 3 pawns of animal vis.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Botches his Second Sight in faerie; the Maid says she has enjoyed his company before and he dimly recalls a party; warns Griffen against her bargain; leads the exploration of the covenant's lower level, opening doors and the chest of books by magic.
+- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Sees the ghosts of four men in the lower covenant; takes the iron door off its hinges, fights the crate crabs with multicast Earth's Carbuncle and harvests 14 pawns of terram vis from the giant one; opens the dragon door with Creo Aquam; finds a Tytalus ring with perdo vis and reads Gerrylt's farewell; uses the ring's vis against the ghost of Gerrylt's scribe and holds the closing doors so all escape.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Leads the rescue to Nebdon, protecting everyone with Doublet of Impenetrable Silk and Wrappings of Metaphysical Iron; finds the regio by Second Sight, gives Jenny a rose, and with the green gem and Dreadful Bane of the Fae breaks her resistance.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Tells Tyvor his half-faerie child won't be normal and is asked to be godfather; at council refuses ever to take an apprentice and volunteers to visit Hibernia to strengthen ties.
 
 ## Background
 

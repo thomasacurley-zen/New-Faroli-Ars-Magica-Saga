@@ -22,7 +22,7 @@ source: https://rpggeek.com/thread/3728688/faroli-book-4-chapter-20-jenny-greent
 >
 > **Groups:** [[Hibernian Tribunal]]
 >
-> **Things & creatures:** [[Disceptator]], [[Jenny]]
+> **Things & creatures:** [[Disceptator]]
 
 
 October 1004

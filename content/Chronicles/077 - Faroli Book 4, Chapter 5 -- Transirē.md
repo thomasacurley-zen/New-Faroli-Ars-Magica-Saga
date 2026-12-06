@@ -15,9 +15,9 @@ source: https://rpggeek.com/thread/3640463/faroli-book-4-chapter-5-transire
 > [!info] In this chapter
 > **Seasons:** [[1003-3 SUM]] · **Played:** 10/16/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3640463/faroli-book-4-chapter-5-transire)
 >
-> **People:** [[Andre the Smith]], [[Ashworth of Kent]], [[Bishop Stirbjorn]], [[Brother Cedric]], [[Brother Sylvanus]], [[Conner]], [[Emeric]], [[Father Tibble]], [[Fredrik]], [[Griffen]], [[Hotch]], [[Jalen]], [[Leofric]], [[Maughold]], [[Rhyddech]], [[Sanctan]], [[Tyvor]], [[William]]
+> **People:** [[Andre the Smith]], [[Ashworth of Kent]], [[Bishop Stirbjorn]], [[Brother Cedric]], [[Brother Sylvanus]], [[Conner]], [[Emeric]], [[Father Tibble]], [[Fredrik]], [[Griffen]], [[Hotch]], [[Jalen]], [[Leofric]], [[Maughold]], [[Rhyddech]], [[Sanctan Abbey]], [[Tyvor]], [[William]]
 >
-> **Places:** [[Calf of Man]], [[Carlisle]], [[Castletown]], [[Darkstone]], [[Faroli]], [[Isle of Man]], [[St. Runius's Abbey]]
+> **Places:** [[Calf of Man]], [[Carlisle]], [[Castletown]], [[Darkstone]], [[Faroli]], [[Isle of Man]], [[Saint Maughold's Abbey]], [[St. Runius's Abbey]]
 >
 > **Things & creatures:** [[Disceptator]], [[Jenny]], [[the Peace Offering]]
 

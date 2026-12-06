@@ -19,13 +19,13 @@ source: https://rpggeek.com/thread/3718984/faroli-book-4-chapter-19-dael-kalash-
 > [!info] In this chapter
 > **Seasons:** [[1004-3 SUM]] · **Played:** 4/30/26, 5/7/26, 5/14/26, 5/21/26, 5/28/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3718984/faroli-book-4-chapter-19-dael-kalash-ned)
 >
-> **People:** [[Aed]], [[Aemelia]], [[Alexios]], [[Alilainia]], [[Aston]], [[Bjorn]], [[Bollox]], [[Brother Cedric]], [[Callychrowney]], [[Captain Davey]], [[Crispin]], [[Emeric]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Gerard]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Jalen]], [[Jalen's Gnome]], [[John]], [[Jonny Rife]], [[Leofric]], [[Maldouen]], [[Marin]], [[Master Gerrylt]], [[Natalia]], [[Nollick]], [[Praelix]], [[Reynylt]], [[Shailyn]], [[Sir Richard]], [[Tyvor]]
+> **People:** [[Aed]], [[Aemelia]], [[Alexios]], [[Alilainia]], [[Aston]], [[Bjorn]], [[Bollox]], [[Brother Cedric]], [[Callychrowney]], [[Captain Davey]], [[Crispin]], [[Emeric]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Gerard]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Jalen]], [[Jalen's Gnome]], [[John]], [[Jonny Rife]], [[Leofric]], [[Maldouen]], [[Marin]], [[Master Gerrylt]], [[Natalia]], [[Nollick]], [[Praelix]], [[Ragnall mac Gofraid]], [[Reynylt]], [[Shailyn]], [[Sir Richard]], [[Tyvor]]
 >
 > **Places:** [[Blackthorn]], [[Burroo Ned]], [[Calf of Man]], [[Castletown]], [[Dael Kalash-Ned]], [[Faroli]], [[Isle of Man]], [[Lezayre]]
 >
 > **Groups:** [[Loch Leglan Tribunal]]
 >
-> **Things & creatures:** [[Crate Crab]], [[Disceptator]], [[Gnomes]]
+> **Things & creatures:** [[Crate Crab]], [[Debt to Dael Kalash-Ned]], [[Disceptator]], [[Gnomes]]
 >
 > **Events:** [[Samhain]]
 

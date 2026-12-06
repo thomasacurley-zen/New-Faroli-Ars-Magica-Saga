@@ -12,5 +12,6 @@ tags:
 ## Timeline
 
 - **[[059 - Faroli Book 3, Chapter 14 -- Crates|Ch. 59]]** — Notorious Manx smuggler who hires Faroli's grogs in Port Soderick to get three sealed crates out of a warehouse onto his ship, the Peace Offering, and carries them to Wales for a lady of Blackthorn.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Seen in Griffen's vision supervising prisoners landed at a hidden Welsh port and locked behind iron.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

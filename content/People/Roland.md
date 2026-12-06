@@ -22,6 +22,14 @@ Wild-haired hermit living in the ruined hamlet on the [[Calf of Man]], who scare
 - **[[046 - Faroli Book 3 Chapter 1 -- Behind the Waterfall|Ch. 46]]** — Guides the magi up the Claimew and opens the vault's first door with the Gatekeeper's and Captain's badges.
 - **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Arrives with Leofric, Emeric and Fredrik in answer to Hotch's call and cows the abbey's guards.
 - **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Hits the wild griffon with a thrown knife and grabs a foreleg.
+- **[[073 - Faroli Book 4, Chapter 1|Ch. 73]]** — Leads the bean errand toward Peel; turned into a fox, he eats a shrew and keeps the others moving home.
+- **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — Catches Jonny before he falls down a shaft and goes back to find him in the dark.
+- **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Seeks news from sea captains he knows at Port Erin.
+- **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Reads the abandoned barracks bunks at Cassiris.
+- **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — As Gatekeeper, is to stay near the covenant; each badge holder gets a second to keep the badge at Faroli during travels.
+- **[[087 - Faroli Book 4, Chapter 15 -- Lezayre|Ch. 87]]** — Knows the best route north across the Isle of Man.
+- **[[089 - Faroli Book 4, Chapter 17 -- Dig! Dig! Dig!|Ch. 89]]** — Guides the party around Arbory; lightly wounded by rock shards at the shaft.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Spots Pinker's cottage and remembers the children's song of Jenny Greenteeth; reckons the robed stranger can't have been Rhodour himself.
 
 ## Background
 

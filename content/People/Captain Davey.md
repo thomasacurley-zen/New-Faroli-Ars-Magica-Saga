@@ -26,6 +26,11 @@ Remarkable sea captain and merchant-agent for [[Faroli]]; there is clearly more 
 - **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Sells Flynn's salt in Exeter and London to pay for the grain; hires Bernice and Helen as dancing girls; argues the Lord into keeping the portal still, soothes the Lady, and takes on the kicked lackey Turnip.
 - **[[047 - Faroli Book 3 Chapter 3 -- The Tale of Turnip|Ch. 47]]** — Sells the faerie apples and cloth in Dublin, including a cider deal with a brewer; the Lord's gremlins, disguised as children, shrink him with every touch. He runs pirates onto hidden rocks and beaches the ship in a creek mud-bed to escape a sea monster.
 - **[[055 - Faroli Book 3, Chapter 10 -- Before the Storm|Ch. 55]]** — Visits a hidden place on a fog-bound Welsh lake where he once served Ilbert; settles his old obligations with Ilbert's successor Alwin, trades news of Faroli for word of the new covenant at St. Evans, and arranges for a Faroli magus to work in its library. Outruns two unnatural storms, trades in Bruges for Baltic goods, and hires the scribe Ranulf.
+- **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — Traded much of last year's faerie cloth and apples for copying privileges at Cad Gadu, leaving funds short.
+- **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — Has not been seen since leaving after the winter council with Faroli's 10 pawns of mentem vis to trade for vim.
+- **[[084 - Faroli Book 4, Chapter 12 -- Mist and Thorns|Ch. 84]]** — Never returned with the proceeds of last year's trade; Flynn recalls Davey asking last year whether the dancing men would return, and their choosing to stay with the Lady.
+- **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — Still missing, so the faerie goods sale falls to Gerard and funds are desperately short.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Still missing; Griffen is asked to find out what became of him.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Missing since late autumn 1002: a storm and Nehalennia's summons bound him to restore her defaced shrine at Bruges, which consumed his profits. [[Griffen]] finds him in spring 1005 and helps finish the temple.
 
 ## Background

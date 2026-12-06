@@ -10,6 +10,6 @@ tags:
 
 ## Timeline
 
-- **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Griffen and Ishaq find it abandoned and take its log book, mirrors and quicksilver.
+- **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Owed Blackthorn vis under a disputed tribunal ruling; abandoned after a dawn summoning (a door left open for whatever came through) drove everyone to flee in panic. Griffen and Ishaq take vis, books, silver mirrors, the log book, and an ancient bowl of quicksilver from the Cult of Mercury.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

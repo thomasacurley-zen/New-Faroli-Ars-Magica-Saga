@@ -22,8 +22,13 @@ Grog of [[Faroli]] formerly called Ratter, a nickname he has asked people to dro
 - **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — Injured by the griffon while the others are away, convinced he could now train it.
 - **[[059 - Faroli Book 3, Chapter 14 -- Crates|Ch. 59]]** — Fakes a fire alarm so convincingly that all the guards run to the shore, falling into the sea himself; hides from the crates' buyers, then tells the others how Lady Aalin and Sir Pheric were thrown from the cliffs.
 - **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Drunk and jealous of Lester, he abandons the gate to show off the griffon, which bolts.
-- **[[073 - Faroli Book 4, Chapter 1|Ch. 73]]** — Returns to Faroli with Hilda.
-- **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Leaves the gate to report Old Hewitt's arrival.
+- **[[073 - Faroli Book 4, Chapter 1|Ch. 73]]** — Turned into a rat; signalling a hawk like a falconer, he is kissed by it as it becomes the girl Hilda, breaking both their enchantments.
+- **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Left alone on gate watch when the bell rings, he dithers until Sir Richard arrives.
+- **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — Brings the magi a box that suddenly appeared at the gate.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — On gate duty with Bjorn, frets about reporting Zalaf's departure.
+- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Plays dice with Jonny Rife in Castletown, then bows out nervously.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Struck by 'the bog' in the regio; glimpses Jenny's face trying to re-form as the party flees.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Asks to be called by his real name, Ilwann; on night watch sees a short, stout figure with glinting eyes fall outside the gate and flee, babbling something like 'Zgygylmrph', and tracks it to the woods.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Joins the trip to [[Onchan]] and patches up the others; tries to tend the dying griffon.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Catches [[Bjorn]] on the climb to [[South Barrule]].
 

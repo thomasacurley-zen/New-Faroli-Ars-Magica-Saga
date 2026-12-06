@@ -7,6 +7,7 @@ tags:
 number: 93
 seasons:
   - "1004-4 AUT"
+  - "1005-1 WIN"
 played:
   - "6/25/26"
   - "7/2/26"
@@ -14,15 +15,17 @@ source: https://rpggeek.com/thread/3734790/faroli-book-4-chapter-21-10041005
 ---
 
 > [!info] In this chapter
-> **Seasons:** [[1004-4 AUT]] · **Played:** 6/25/26, 7/2/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3734790/faroli-book-4-chapter-21-10041005)
+> **Seasons:** [[1004-4 AUT]], [[1005-1 WIN]] · **Played:** 6/25/26, 7/2/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3734790/faroli-book-4-chapter-21-10041005)
 >
-> **People:** [[Alexios]], [[Bellicus ex Tremere]], [[Captain Davey]], [[Ceanna]], [[Emeric]], [[Fotios]], [[Fredrik]], [[Giorstag]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Jonny Rife]], [[Klanah]], [[Leofric]], [[Leser]], [[Murchad]], [[Ragnall mac Gofraid]], [[Sir Richard]], [[Tyvor]]
+> **People:** [[Aed]], [[Alastair]], [[Alexios]], [[Aston]], [[Bellicus ex Tremere]], [[Bug]], [[Captain Davey]], [[Ceanna]], [[Dory]], [[Emeric]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Gerard]], [[Giorstag]], [[Gram]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Jonny Rife]], [[Klanah]], [[Leofric]], [[Leser]], [[Murchad]], [[Natalia]], [[Ragnall mac Gofraid]], [[Shailyn]], [[Sir Richard]], [[Tyvor]]
 >
-> **Places:** [[Blackthorn]], [[Calf of Man]], [[Castletown]], [[Dael Kalash-Ned]], [[Faroli]], [[Isle of Man]]
+> **Places:** [[Blackthorn]], [[Calf of Man]], [[Castletown]], [[Chester]], [[Dael Kalash-Ned]], [[Faroli]], [[Isle of Man]], [[Peel]]
 >
 > **Groups:** [[Hibernian Tribunal]]
 >
-> **Things & creatures:** [[buggane]], [[Disceptator]]
+> **Things & creatures:** [[buggane]], [[Debt to Dael Kalash-Ned]], [[Disceptator]]
+>
+> **Events:** [[Council Meeting 05 - 1005]]
 
 
 &nbsp;
@@ -45,11 +48,9 @@ November 1004
 
 Isolda has brought Alastair, Gerard, and Dory along on one of her regular trips to Castle Town. She introduces Gerard to some of her contacts there with the intention that in the future he be able to conduct more of the covenant’s business there. When she introduces him to Murchad (pronounced Mur-taw) his manner is more telling than it’s been in the past, but consistent with what she’s been growing to suspect – he’s smitten with her.
 
-```
   “I just thought you might want to know: there’s been a man asking around town about Faroli. Foreigner.” –Murchad
-```
 
-Isolda tries to identify what sort of foreign accent Murchad is talking about. He objects to her suggestion that it might be French – he does business with contacts from Normandy regularly (and hopes Isolda will realize he’s more than worldly enough to recognize that\!). She attempts to capture the sound of the Greek that Ishaq and Alexios speak to each other, and he thinks that sounds much more like it. The foreigner had come on a ship that normally runs from the Isle of Man to Chester (rumors of the destruction of Chester turned out to be greatly exaggerated), which is the nearest port, so that tells them very little.
+Isolda tries to identify what sort of foreign accent Murchad is talking about. He objects to her suggestion that it might be French – he does business with contacts from Normandy regularly (and hopes Isolda will realize he’s more than worldly enough to recognize that!). She attempts to capture the sound of the Greek that Ishaq and Alexios speak to each other, and he thinks that sounds much more like it. The foreigner had come on a ship that normally runs from the Isle of Man to Chester (rumors of the destruction of Chester turned out to be greatly exaggerated), which is the nearest port, so that tells them very little.
 
 Isolda stows this information for reporting to the magi and is careful with her words lest she lead Murchad on. She goes on to explain that Gerard will be making some of the deliveries and pickups in the future. Murchad doesn’t much hide his disappointment that Isolda won’t be coming herself so often.
 
@@ -61,17 +62,13 @@ November 1004
 
 There’s a knocking at Flynn’s sanctum door. It’s Isolda, explaining that Tyvor, the smith, has requested assistance.
 
-```
   “Is it his fokkin’ wife? I knew that was a bad idea.” –Flynn
-```
 
 Isolda explains that Tyvor’s wife (a faerie lady brought back from a recent trip ) is already pregnant, and Tyvor is concerned about what special preparations might need to be made given her exceptional ancestry. Flynn {Faerie Lore 13} declares that the mother will certainly be fine, it being her nature to bear children. The child, on the other hand… Tyvor isn’t sure what to make of the way Flynn trails off and presses for more explanation.
 
-```
   “Well, probably won’t be normal, that’s fer sure. I myself am a product of faerie blood!” –Flynn, the midget, hunchbacked, Second-Sighted magus
-```
 
-There’s a moment when Isolda thinks Tyvor will be horrified by this, but instead his inherent optimism quickly wins out. An exceptional child\! Tyvor shakes Flynn’s hand enthusiastically, asking if he’ll do the honor of being the child’s godfather. Before Flynn figures out how to respond to that, Tyvor is walking happily away, whistling a merry tune.
+There’s a moment when Isolda thinks Tyvor will be horrified by this, but instead his inherent optimism quickly wins out. An exceptional child! Tyvor shakes Flynn’s hand enthusiastically, asking if he’ll do the honor of being the child’s godfather. Before Flynn figures out how to respond to that, Tyvor is walking happily away, whistling a merry tune.
 
 ---
 
@@ -79,33 +76,25 @@ December 1004
 
 Gerard, Fredrik, and Emeric are on a quick errand to Castle Town. Halfway there Fredrik points out a bird overhead acting strangely. It’s been circling them. It lands on a treebranch along the path ahead and Fredrik confirms what he had suspected: It’s not from around here. He hesitates to say it out loud, but thinks it looks like the kind they saw before on their trip up to Peel with beans . Emeric stops in his tracks.
 
-```
   “Does that bird look…” –Emeric
 
   “Third? Nah, it’s just the second one we’ve seen like that.” –Fredrik
-```
 
 Fredrik quickly draws an arrow, but before anyone can do anything else the bird drops from the branch and suddenly there’s a beautiful lady standing there wearing a marvelous gossamer gown.
 
-```
   “I come bearing a gift from an old acquaintance of yours!” –Lady
 
   “A lift?” –Fredrik
-```
 
 The lady gestures toward Emeric, and somehow she’s now holding a wand of some sort. She declares that Emeric now will be granted the “gift” of being incapacitated with retching anytime he takes strong drink. Furthermore, if he should ever rid himself of this gift, he’ll immediately suffer those same consequences perpetually. She disappears.
 
-```
   “No short mink?” –Fredrik
-```
 
 Emeric shakes his head and sighs, but honestly he’s been expecting something like this ever since Jalen cured him of his previous curse.
 
-```
   “You ever notice that crow and crone sound alike? You s’pose that’s why it turns into a lady?” –Fredrik
-```
 
-In Castle Town Emeric experiments, hoping that “strong drink” leaves some room for at least small beer. It does\! He finds that two beers at a sitting seems to stay short of activating the curse.
+In Castle Town Emeric experiments, hoping that “strong drink” leaves some room for at least small beer. It does! He finds that two beers at a sitting seems to stay short of activating the curse.
 
 ---
 
@@ -113,15 +102,13 @@ Late December 1004
 
 Dory, Ratter, and Jonny Rife are drilling in the pasture outside Faroli’s gate. They’ve all been working very hard at their training, and each is sure they’ve improved enough to finally deserve some credit from Sir Richard. But Sir Richard only seems to see the oh-so-slight imperfections, never the hard work and progress. He’s dismissive after only a few minutes.
 
-```
   “I don’t know what it’ll take for that old man to realize what I can do!” –Ratter
-```
 
 Alastair reassures them. He says it’ll just take time for Sir Richard to recognize it, but he’ll surely come around soon. Alastair has been working hard training Dory – she reminds him of his little sister and he took it hard when she was so badly injured by the buggane . He insists that their skill will show to everyone in good time.
 
-Later at dinner Jonny is still complaining about it. Ratter (who has declared that he wants to be known by his real name, Ilwann, in hopes of getting more respect) agrees emphatically. Dory knows she’s gotten much better, and can’t stand not having it recognized. Eventually they hatch a plan, or at least a compact: In the new year they’ll find a way to prove themselves\!
+Later at dinner Jonny is still complaining about it. Ratter (who has declared that he wants to be known by his real name, Ilwann, in hopes of getting more respect) agrees emphatically. Dory knows she’s gotten much better, and can’t stand not having it recognized. Eventually they hatch a plan, or at least a compact: In the new year they’ll find a way to prove themselves!
 
-They move to clink their glasses in a toast to seal their deal. Emeric is suddenly there to clink glasses with them – whatever’s being celebrated, he’s in\!
+They move to clink their glasses in a toast to seal their deal. Emeric is suddenly there to clink glasses with them – whatever’s being celebrated, he’s in!
 
 Emeric’s first sip turns out to be just what it takes to exceed the faerie’s limit, and he spends the next hour heaving his guts out.
 
@@ -141,17 +128,13 @@ Sir Richard shakes Alastair awake to bring more men and rushes up with Ratter to
 
 They follow the trail across the pastures and to the edge of the woods. They can see that the trail leads into the woods, but it stops abruptly several paces in. Sir Richard, remembering past troubles in the woods here , calls a halt to the search for now – morning will be soon enough. Leofric’s gasp of relief is louder than anything else has been all night.
 
-```
   “Child ran away from you at night, you wake many people for child?” –Nat
-```
 
 Back inside Faroli, Griffen hears the story and recalls the incident of Bug found dangling by his toes outside the gate … Hm… And each magus in turn, hearing the story, thinks about the fact that the Aegis is at its weakest just before the solstice…
 
-```
   “Flynn, do you have a twin?” –Ishaq
 
   “Not that I know, course my ma wasn’t always honest. She called me her beautiful boy!” –Flynn
-```
 
 ---
 
@@ -159,7 +142,6 @@ Council Meeting 05 \- 1005
 
 At dawn the next morning the magi perform the ritual casting of the Aegis of the Hearth and sit down for the annual council meeting. Griffen calls the meeting to order and announces that the first order of business is electing a new Disceptator for the coming year. Flynn is conspicuously looking everywhere except at anyone else as Ishaq mumbles some things about seniority. After a few moments Hotch suggests that even though he hasn’t been a member for long, Ishaq would make a great Disceptator. Jalen quickly supports the proposal.
 
-```
   “He’d be good at it!” –Jalen
 
   “Better than me!” –Flynn
@@ -169,13 +151,12 @@ At dawn the next morning the magi perform the ritual casting of the Aegis of the
   “No offense!” –Hotch
 
   “None taken!” –Flynn
-```
 
 {That exchange is a lot funnier if you realize Hotch and Flynn are both Tom's characters.}
 
 Ishaq’s nomination is accepted by acclamation. Ishaq takes the spot at the head of the table, immediately moving with something of a stately air. He gives a brief declaration of how honored he is to be selected, and how much he respects and values the efforts of those who have served as Disceptator before him. Jalen looks pleased at the honor. Hotch rolls his eyes at it.
 
-\!Pasted image 20260809193334.png
+![[Pasted image 20260809193334.png]]
 
 Ishaq calls upon Sir Richard to tell them the state of the grogs. Sir Richard describes training as going very well, and equipment as better than it had been, but concedes that some of the older men are perhaps getting beyond their prime. Something will need to be arranged before long as policy on retirement.
 
@@ -183,9 +164,7 @@ Isolda is next as Steward. She acknowledges that operations are much smoother no
 
 Hotch proposes fixing the strongroom door, which everyone seems broadly in favor of but nobody’s sure how to approach. Ishaq mentions the possibility of children born nearby being gifted, and suggests that each magus should consider study that brings their arts up to a level sufficient for taking an apprentice should the need arise. Flynn snorts and objects that he’s certainly never taking an apprentice – he only accepted this lot as a formality, after all. Ishaq nods, but says a few indirect things about seniority and obligation. Ishaq also suggests that everyone would do well to learn the Ogham script now that a teacher is available, and says something about a coordinated effort to teach several of the grogs to read in order to meet the covenant’s needs. Isolda agrees and enthusiastically suggests that Dory would be an excellent candidate. Ishaq’s delivery of all these pronouncements is getting increasing notice from several of the other magi.
 
-```
   “Next we’ll be teaching the grogs spells!” –Flynn
-```
 
 Hotch says he has a few questions for the new Disceptator “if he’s allowed to speak”. Ishaq graciously grants that of course he’ll always allow Hotch to speak. Hotch asks about the whereabouts of Cap’n Davey. And efforts to locate Cap’n Davey. And the security arrangements at the front gate. It seems that the list might go on for quite some time, but Hotch pauses the litany to reveal his point: for the sake of stability and long-term coordination, shouldn’t the Disceptator term be lengthened to seven years now that they’re past the initial startup?
 
@@ -193,9 +172,7 @@ Ishaq (perhaps with a glimmer in his eye?) asks if others agree. There’s a bri
 
 Hotch launches back on his list of unresolved matters that need sustained attention, in particular the delivery of Gram’s decapitated head most of a year ago. Jalen says he thought the matter was being directed to the Quaesitors, but it seems nobody really followed up on that. There’s an awkward moment as everyone looks expectantly at Griffen, who was Disceptator at the time. Hotch resumes ticking off concerns.
 
-```
   “Griffen, didn’t you have a whole list?” –Hotch
-```
 
 Eventually things turn to the question of service to the covenant for the year. Again Ishaq’s manner in taking charge of granting or negotiating terms sets a marked contrast to the previous disceptators’ approach, but nobody says anything out loud about it. Aston, who didn’t even come to the meeting this year (nobody really even saw when he left after casting of the Aegis), left a note suggesting that he could distill vis for next year’s Aegis. Ishaq grants this, provided Aston brings his relevant arts up to a suitable level for the general good.
 

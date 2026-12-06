@@ -13,9 +13,9 @@ source: https://rpggeek.com/thread/3737976/faroli-book-4-chapter-22-bag-o-demon
 > [!info] In this chapter
 > **Seasons:** [[1005-1 WIN]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3737976/faroli-book-4-chapter-22-bag-o-demon)
 >
-> **People:** [[Boyd]], [[Brother Cedric]], [[Brother Sylvanus]], [[Domnal]], [[Hector]], [[Hotch]], [[Isolda of Chelsea]], [[John]], [[Maughold]], [[Sorenn]]
+> **People:** [[Anghus]], [[Boyd]], [[Brother Cedric]], [[Brother Sylvanus]], [[Domnal]], [[Hector]], [[Hotch]], [[Isolda of Chelsea]], [[John]], [[Shailyn]], [[Sorenn]], [[Tyvor]]
 >
-> **Places:** [[Balhare]], [[Ballaugh]], [[Bishopscourt]], [[Calf of Man]], [[Faroli]], [[Sulby]]
+> **Places:** [[Balhare]], [[Ballaugh]], [[Bishopscourt]], [[Calf of Man]], [[Faroli]], [[Saint Maughold's Abbey]], [[Sulby]]
 >
 > **Things & creatures:** [[Griffons of Faroli]]
 

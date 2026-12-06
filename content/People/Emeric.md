@@ -23,6 +23,14 @@ Long-serving grog of [[Faroli]] with a complicated history of drinking and curse
 - **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Spears the doorway's defender past Leofric and gets the horses for Crispin.
 - **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — Spears the undead spider; the magical lantern he carried vanishes.
 - **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Breaks his usual abstinence to drink at Darkstone.
+- **[[073 - Faroli Book 4, Chapter 1|Ch. 73]]** — Jalen lifted his donkey-braying curse at Darkstone; on the bean errand a crow turns into a lady, kin to the faerie queen who cursed him, and turns the grogs into animals — Emeric into a mouse.
+- **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — Buys Mick a drink for news of the mine; spears the rats that swarm Sir Richard.
+- **[[077 - Faroli Book 4, Chapter 5 -- Transirē|Ch. 77]]** — Bonds with the cart horse Jenny; at Sanctan tells the story of his curses and is remembered for the 'HEE-HAW!'
+- **[[080 - Faroli Book 4, Chapter 8 -- Jalen in Hibernia|Ch. 80]]** — Out-drinks Astrid for three fine pelts, then passes out.
+- **[[081 - Faroli Book 4, Chapter 9 -- The Accidentally Murderous Minstrel|Ch. 81]]** — Finds Horace's tracks from the shed; grabs for the pipe.
+- **[[087 - Faroli Book 4, Chapter 15 -- Lezayre|Ch. 87]]** — Asks around Laxey without luck; notes the villagers show no surprise when one turns into a cat.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Keeps calm when Jenny Greenteeth appears to him, but is taken and held in her cottage until rescued.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — A faerie lady in the shape of a strange bird 'gifts' him with retching whenever he takes strong drink, and worse if he is ever rid of it; two small beers are his limit, as he discovers at the grogs' toast.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Works the taverns of [[Castletown]] and helps trail the Riverman's courier.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Keeps the [[Belfast]] tavern friendly and nurses one cup all night; sees the black mist leave [[Sir Eric]].
 

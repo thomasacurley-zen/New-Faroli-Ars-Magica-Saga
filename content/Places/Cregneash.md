@@ -7,5 +7,8 @@ tags:
   - isle-of-man
 ---
 
+## Timeline
+
+- **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — Shuttered at dusk for fear of the buggane; the Faroli party kills it there on the second night and are remembered as the buggane slayers.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

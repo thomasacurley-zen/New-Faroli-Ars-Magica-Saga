@@ -30,6 +30,16 @@ Dispossessed knight who has sworn allegiance to [[Faroli]] and is its Captain of
 - **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — Pinned by the giant spider's web, he hacks it apart twice with Emeric's help and Ishaq's flaming blade.
 - **[[069 - Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark|Ch. 69]]** — Wears his new surcoat with the Faroli griffon and talks the bishop's guards into letting the magi see Jonny.
 - **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Follows Jalen into the cairn's regio — 'it's basically our job'.
+- **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — Asks at council for better arms and armour for the poorly equipped turb, and for a smith.
+- **[[075 - Faroli, Book 4, Chapter 3 -- For Angus|Ch. 75]]** — Refuses Dory's demand to be trained as a warrior, but looks thoughtful afterwards.
+- **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — Finally strikes the second lion, which bursts into black spray; in the mine he resists the ghost's command and stops the panicked Jalen.
+- **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Rides the griffon Theia over the Isle to search for John and tows his capsized boat home.
+- **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — Reports the grogs' training is going well and that he has let Dory try out.
+- **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — Beats Alexios in sparring; on the buggane hunt drives his sword into it twice, sharing the kill with Alexios.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Goes to the Maid's realm and down into Dael Kalash-Ned; tries to explain opposed powers to Alastair.
+- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Guards the magi through the lower covenant, helps kill the crabs and the bone construct, and accompanies Griffen to free the faerie maidens.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Vanishes into Jenny Greenteeth's regio after rebuffing her advances; held bound in her cottage until rescued.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Dismissive of the young grogs' drilling; leads the night search after Ilwan's alarm, calling it off at the woods; at council raises retirement for older grogs.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Clears the grogs with the guard captain of [[Castletown]] (an old acquaintance) and learns of the [[Riverman]].
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Joins [[Hotch]] in the north; gets drunk in [[Belfast]]; covers Hotch with a testudo at [[Castle Leòdamas]].
 

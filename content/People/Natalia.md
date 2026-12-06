@@ -16,8 +16,16 @@ Archer of [[Faroli]], abandoned as a young orphan and raised by faerie powers. S
 
 - **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Shoots a huge bat that dissolves into mist and burns her arrow; senses malevolence from the great fir at Durenmar that vanishes when she gets close.
 - **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — Zalaf, a tiny faerie, gives her a sliver that lets her understand others and invites her to the Maid of Withering Winds, who once sent her the yew longbow she grew up with. She leads Lester and Aed through the cliff into the Maid's realm and shoots dead the werewolf hunter Malachi as he goes for the giant geese's golden eggs.
-- **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — Finds a bear asleep beneath the courtyard oak.
-- **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Bargains with the sea queen for John's life and takes a trident from the rocks.
+- **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — Finds a bear asleep in her favourite spot under the courtyard oak a week before the solstice.
+- **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Finds John's hat, speaks with the mermen, goes down to Esmarina's hall, and talks her into letting John go as her herald; takes a trident from the rocks, leaving her hatchet. One merman gazes longingly after her.
+- **[[081 - Faroli Book 4, Chapter 9 -- The Accidentally Murderous Minstrel|Ch. 81]]** — Tracks the missing Olivia to a hermit's hut and brings her back; spots where Horace smashed his head on the church arch.
+- **[[084 - Faroli Book 4, Chapter 12 -- Mist and Thorns|Ch. 84]]** — Warns that the faerie soldiers fear iron; has Turnip guide her through the palace to a guarded armory and a garden where she feels at home.
+- **[[085 - Faroli Book 4, Chapter 13 -- Ballaugh|Ch. 85]]** — Dives to free Soren's father from a capsized fishing boat; shields Heidi from the wolf; carries little Fib home and brings back books, a crystal ball and a gown from the manor.
+- **[[089 - Faroli Book 4, Chapter 17 -- Dig! Dig! Dig!|Ch. 89]]** — Tracks Jakon to the shaft and later the tiny footprints to the Burroo Ned; warns against digging in a faerie hill and suggests the iron is a barrier against fair folk; lightly wounded by rock shards.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Climbs the pink-leaved oak for an acorn to call Zalaf; leads the way to the Maid, who grants her access to her realm whenever she wishes; dodges a torrent of water in the covenant below.
+- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Spots the crates moving; shoots the giant crab; finds the seneschal's keys and a note to Lady Pralix; fetches grogs to carry the wolf-cursed Bol out.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Tracks the faerie wind; taken by Jenny Greenteeth, who is unsure whether she is ally or enemy, and sees the mutilated children in her cottage before rescue.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Scoffs at waking everyone over a 'child' running away at night.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Spots the [[Riverman]] watching from a back booth in [[Castletown]].
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — First to see [[Sgoagh]] and wounds it behind the eye; briefly follows the will-o'-the-wisps.
 

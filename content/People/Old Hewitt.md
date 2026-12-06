@@ -14,6 +14,6 @@ tags:
 
 - **[[034 - Faroli Chapter 16 -- Oaths Violated|Ch. 34]]** — Guides Constantine to the Parrett marshes and finds the hidden water path to Misthaven.
 - **[[035 - Faroli Chapter 17 -- The Code Enforced|Ch. 35]]** — Guides the hunt for Elthradur, ready to declare a Wizard's March if needed.
-- **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Arrives at Faroli's gate and recognizes Ratter.
+- **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Recognizes Ratter at the gate and remembers visiting Faroli in Rhodour's day. He reports that the Tower of Cassiris was found abandoned, its people dead in flight, and that Ashworth investigated nothing there, so Faroli should look before Blackthorn seizes it. He tells Hotch that his old covenant is now led by Lupus, once called Randall.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

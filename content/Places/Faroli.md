@@ -24,9 +24,10 @@ Spring covenant on the [[Calf of Man]], re-formed by the young magi. Its gate be
 - **[[067 - Faroli Book 3, Chapter 22 -- Bug's Fate|Ch. 67]]** — The 'moaning' near the lower quarters turns out to be wind rising from tunnels below the crypt.
 - **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — The catacombs below the crypt hold Noctis's sanctum and lead to a hidden sea cave on the south shore; Griffen walls them off.
 - **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Beltane celebrations; the fields are tended by unseen hands; the captured wild griffon and two broken knights arrive; the Aegis briefly resists carrying the dead wolves inside.
-- **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — A bear turns up sleeping in the courtyard.
-- **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — A huge lion stalks the halls.
-- **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — Griffen becomes Disceptator; Samuel's head arrives in a box.
-- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — The magi split up tasks for the year.
+- **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — A hibernating bear appears in the courtyard and is denned in the gate watchroom. At the solstice council, vis for the Aegis is hard to come by, Hotch becomes Disceptator, and funds are short.
+- **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — Two huge lions appear inside the Aegis, are slain, and dissolve into black ink; nobody can tell where they came from.
+- **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — At the 1004 council Ishaq joins, Griffen becomes Disceptator, sergeants and badge seconds are named, and the magi resolve to write to allies; Gram's head arrives in a box.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Repaid two pawns of vim by Blackthorn; a strange short figure is seen outside the gate at year's end; at the 1005 council Ishaq becomes Disceptator, the term becomes three years from next year, and the magi take on duties for defence, Hibernia, Davey and the king's court.
+- **[[094 - Faroli Book 4, Chapter 22 -- Bag o' Demon|Ch. 94]]** — Domnal and his companions arrive and are taken in; the village prepares for a second griffon festival.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

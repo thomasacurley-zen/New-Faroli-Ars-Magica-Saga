@@ -16,6 +16,8 @@ One of [[Faroli]]'s longest-serving grogs, and a gambler.
 - **[[020 - Faroli Chapter 4B|Ch. 20]]** — Picks the lock to the seneschal's office.
 - **[[054 - Faroli Book 3 Chapter 9A&B -- Darkstone|Ch. 54]]** — Asks dice players in Carlisle about Darkstone; tests the threshold with a candle.
 - **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — On patrol, fights three black wolves whose wounds hiss from his spearpoint while griffon vultures harry them.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Jalen's guard on the expedition, at a loss to guard an invisible wizard.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Joins the rescue at Nebdon.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Wins, then loses, at dice in [[Belfast]] and storms off after a sore-loser outburst.
 
 ## Background

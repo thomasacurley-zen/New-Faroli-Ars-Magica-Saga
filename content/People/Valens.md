@@ -10,4 +10,8 @@ tags:
 
 *Grog.*
 
+## Timeline
+
+- **[[087 - Faroli Book 4, Chapter 15 -- Lezayre|Ch. 87]]** — Bellicus's scribe, present at Lezayre.
+
 *Every chapter that mentions this page is listed under **Backlinks** below.*

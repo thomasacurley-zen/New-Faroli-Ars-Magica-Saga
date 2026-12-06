@@ -5,4 +5,8 @@ tags:
   - isle-of-man
 ---
 
+## Timeline
+
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — A Castletown contact smitten with Isolda; warns her that a foreigner, Greek by the sound, has been asking about Faroli.
+
 *Every chapter that mentions this page is listed under **Backlinks** below.*

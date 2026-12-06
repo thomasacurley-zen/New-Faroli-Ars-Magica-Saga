@@ -16,8 +16,13 @@ tags:
 - **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Ignites the oil under the lead wolf with his flaming poleaxe, turning it into a fireball.
 - **[[059 - Faroli Book 3, Chapter 14 -- Crates|Ch. 59]]** — Takes the smuggler's job in Port Soderick.
 - **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — First through the breach in the Graeg wall; storms the defenders with Flynn.
-- **[[087 - Faroli Book 4, Chapter 15 -- Lezayre|Ch. 87]]** — Raised to sergeant; kills black dogs at Lezayre.
-- **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — Slays the Cregneash buggane with his poleaxe.
+- **[[079 - Faroli Book 4, Chapter 7 -- The Bell and the Duke of Hell|Ch. 79]]** — Carries the bell into the regio and lands a terrible poleaxe blow on Traehern.
+- **[[085 - Faroli Book 4, Chapter 13 -- Ballaugh|Ch. 85]]** — Shoots the wolf at Ballaugh; takes buckets and a nail in the trapped manor; wants to beat the children.
+- **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — Appointed a second sergeant.
+- **[[087 - Faroli Book 4, Chapter 15 -- Lezayre|Ch. 87]]** — Leads the grogs to Lezayre, picking Fredrik and Emeric; clashes with Emrys; catches the enchanted child, who becomes a kitten and leaps onto his shoulder; kills a guard dog with his poleaxe.
+- **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — Drops Laisren twice in sparring but falls to Sir Richard; refuses Old Nan's warning and confronts the buggane at Cregneash, wounding it twice and finally killing it with a blow to the neck on the second night.
+- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Smashes animated skeletons, is taken for a new recruit by a ghostly guard, and crawls into the treasure room.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Scares the village children and would rather abandon the missing bullies; taunts Jenny Greenteeth and is clawed nearly to death, recovering in Ishaq's ring of healing.
 
 ## Background
 

@@ -25,5 +25,7 @@ Apprentice at [[Rileh]] with a gift for Creo Herbam; later a magus of [[Faroli]]
 - **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — Steps through an arch in the vault library and is lost among its rooms; finds his way out at the June full moon, thinking he has learned the library's trick, and asks how long it was this time.
 - **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — His kitten flees him until Lester calms it and hands it back purring.
 - **[[058 - Faroli Book 3 Chapter 13A&B -- Service|Ch. 58]]** — Complains about John bringing visitors over unannounced; takes on making a warning bell as his service.
+- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Grudgingly leaves his lab to open the last quarter of the treasure door, which recognises him as Gerrylt's own.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Skips the council but offers by note to distill vis for next year's Aegis.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

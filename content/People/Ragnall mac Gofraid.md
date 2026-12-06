@@ -26,7 +26,9 @@ King of Mann and the Isles. Retook his father's throne by beating [[Jarl Gilli]]
 - **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Questions the Faroli party and two garrison survivors separately, and accepts Constable Craig's verdict that Faroli is innocent.
 - **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — His high priest serves Odin; the Graegs are among his closest supporters.
 - **[[067 - Faroli Book 3, Chapter 22 -- Bug's Fate|Ch. 67]]** — Receives Hotch's letter asking him to restrain Sir Dolyn's family.
-- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Sets aside his barren wife and marries Marin.
+- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Sends scouts who find the Welsh sea cave from Griffen's vision; enraptured by Marin, sets aside his barren wife with the blessing of Wodin's high priest and marries her.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Away when his steward's message orders his wizards to investigate trouble at Nebdon.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — His ships carry the Lezayre survivors home from Blackthorn.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Campaigns against the rebel lords of the northern isles; survives [[Sir Eric]]'s attack; wins when [[Castle Leòdamas]] falls and [[Sturri]] surrenders.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

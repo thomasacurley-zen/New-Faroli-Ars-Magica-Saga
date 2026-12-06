@@ -13,7 +13,7 @@ source: https://rpggeek.com/thread/3526142/faroli-book-3-chapter-16-of-farms-and
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3526142/faroli-book-3-chapter-16-of-farms-and-felines)
 >
-> **People:** [[Brigid Cintyre]], [[Brother Cedric]], [[Brother Sylvanus]], [[Calypatric Cintyre]], [[Crispin]], [[Ealish Cintyre]], [[Flann Mainistrech]], [[Flynn]], [[Gerard]], [[Hotch]], [[Lugh Cintyre]], [[Mael Sechnail MacDomnail]], [[Sanctan]], [[Seamus Cintyre]], [[Sorley Cintyre]], [[The Phynnodderee]]
+> **People:** [[Brigid Cintyre]], [[Brother Cedric]], [[Brother Sylvanus]], [[Calypatric Cintyre]], [[Crispin]], [[Ealish Cintyre]], [[Flann Mainistrech]], [[Flynn]], [[Gerard]], [[Hotch]], [[Lugh Cintyre]], [[Mael Sechnail MacDomnail]], [[Sanctan Abbey]], [[Seamus Cintyre]], [[Sorley Cintyre]], [[The Phynnodderee]]
 >
 > **Places:** [[Calf of Man]], [[Curragh Mooar]], [[Douglas]], [[Faroli]], [[Old Faerie Bridge]], [[Port Soderick]], [[Rushen]], [[Rushen Abbey]], [[Silverburn river]], [[St. Ninian's Braid]], [[St. Runius's Abbey]], [[Whitestone Circle]]
 >

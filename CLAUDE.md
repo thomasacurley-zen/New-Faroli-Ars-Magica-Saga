@@ -62,7 +62,7 @@ Tom has approved light corrections to chapter text for consistency: the creature
 
 - Canonical page name = the fullest name the chronicles use (e.g. `Ishaq bar Ishodahd`, `Captain Davey`);
   short names and nicknames go in `aliases`.
-- Watch for name clashes (e.g. `Sven` of Davey's crew vs `Sven Forkbeard`; `Aedan`'s Barrow vs Sir Aedan).
+- Watch for name clashes (e.g. `Sven` of Davey's crew vs `Sven Forkbeard`; `Aedan`'s Barrow vs Sir Aedan; the faerie giant `Sanctan` vs the place `Sanctan Abbey`; Saint `Maughold` vs `Saint Maughold's Abbey`; the horse `Jenny` vs `Jenny Greenteeth`).
 - When the chronicles contradict themselves, keep one page and flag it with a `> [!question] Continuity check`
   callout stating the facts from each chapter (no guesses), plus the `open-thread` tag. Tell Tom.
 - Tag pages with `open-thread` when the chronicles leave a mystery unresolved.

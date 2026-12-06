@@ -23,7 +23,12 @@ tags:
 - **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Pricked by the thorny vines covering Caer Lewellyn.
 - **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Carries the maimed Crispin out of the burning keep, enlarged to ten feet.
 - **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Shields Flynn from the wild griffon and clubs it with a log.
-- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Slips down the worn stairs at Burroo Ned.
+- **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Drops his end of Nat's rope to scramble down after Flynn.
+- **[[084 - Faroli Book 4, Chapter 12 -- Mist and Thorns|Ch. 84]]** — Eloquent again in faerie, he compares the endless battle to a stage play and beats Jonny at chess.
+- **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — Takes the buggane's blows and shields Flynn from it, smacking it with his buckler.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Carries Flynn; collects the talking cat, sheep and weasel statues in his bag; slips on the worn stairs and is stopped by Griffen's barrier.
+- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Pulls off the iron door; smashes the giant crab; is caught, happily, in Gerrylt's mirror maze; later engulfed by an animated wolf pelt and turned into a red wolf until Hotch frees him.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Trips into the fireplace in Jenny's cottage, then drags her down and shatters her skull with his mace.
 
 ## Background
 

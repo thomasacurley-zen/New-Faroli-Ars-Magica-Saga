@@ -18,5 +18,6 @@ A woodcutter's son who was an apprentice at [[Rileh]]. Played by Jon. Later know
 - **[[007 - Apprenticeship Hell Chronicles, Chapter 9|Ch. 7]]** — In the ruined keep he is forced to cast a powerful spell to free his friends, and collapses sobbing as [[Master Dunrich]] gloats.
 - **[[011 - Apprenticeship Hell Chronicles, Chapter 13|Ch. 11]]** — Barred from the gauntlet 'because of what I did' at the keep.
 - **[[058 - Faroli Book 3 Chapter 13A&B -- Service|Ch. 58]]** — As Lupus, a magus of a prosperous, nameless Diedne covenant in the north that guards another bound entity, he welcomes Marius warmly and lets Ogden and Edgar stay to extract vis; Marius calls him Randall.
+- **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Old Hewitt says the covenant where the Faroli magi apprenticed is now prosperous, with vineyards, and led by Lupus, 'originally known as Randall'.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

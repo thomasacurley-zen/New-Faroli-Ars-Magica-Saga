@@ -17,6 +17,11 @@ Companion of [[Faroli]] (formerly one of its grogs) who commands the guard when 
 - **[[054 - Faroli Book 3 Chapter 9A&B -- Darkstone|Ch. 54]]** — Now Faroli's trainer of the guard; gathers news in Carlisle's dialect.
 - **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Climbs the stair to nowhere to check for a door and is mobbed by ravens.
 - **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Greets Aemelia's red-haired shield grog in highland fashion.
+- **[[081 - Faroli Book 4, Chapter 9 -- The Accidentally Murderous Minstrel|Ch. 81]]** — Upsets Paul's widow with clumsy questions; bloodies Bartholomew's nose when he punches Hotch.
+- **[[085 - Faroli Book 4, Chapter 13 -- Ballaugh|Ch. 85]]** — Leads the grogs on loan at Ballaugh: recovers Gus's donkeys from two children (insisting punishment isn't theirs to give), kills a red-eyed wolf in the village, and catches the orphans haunting old Somnal's trap-filled manor.
+- **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — Officially made sergeant of the grogs.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Asks Sir Richard what 'diametrically opposed' powers have to do with diamonds.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Trains Dory, who reminds him of his little sister, and encourages the frustrated young grogs; musters men when Ilwan raises the alarm.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Furious when four grogs slip off to [[Onchan]]; hands out punishment duties. Commands the spear line against the griffon.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Has farmers search for the missing [[Laisren]].
 

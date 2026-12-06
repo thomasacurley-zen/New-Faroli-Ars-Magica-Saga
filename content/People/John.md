@@ -21,7 +21,13 @@ Ferryman between the [[Isle of Man]] and [[Faroli]] on the [[Calf of Man]]. A sa
 - **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Runs ahead to warn of Sir Aedan's troop.
 - **[[036 - Faroli Chapter 18 -- Seen and Unseen|Ch. 36]]** — Sees the king's ship held back in the sound; throws back fish with his grandmother's charm and a mermaid surfaces.
 - **[[049 - Faroli Book 3 Chapter 4 -- Pig Trouble|Ch. 49]]** — Fails to warn of visitors, then leaves Crispin waiting four hours for the ferry.
-- **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Taken by the sea folk and returned through Nat's bargain.
+- **[[075 - Faroli, Book 4, Chapter 3 -- For Angus|Ch. 75]]** — Failed to ring the new warning bell when he ferried the messenger from Ireland.
+- **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Vanishes with his ferry; taken by vengeful shark-toothed mermen on the north side of the Isle and saved by the sea lady Esmarina, who claims his forfeit life. Freed when Nat bargains for him to serve as Esmarina's herald, he realizes he only ever made offerings to the Calf-side sea folk.
+- **[[080 - Faroli Book 4, Chapter 8 -- Jalen in Hibernia|Ch. 80]]** — Spots Bran's lie and wins a fine longbow, which he gives to Fredrik.
+- **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — Ferries the wounded Dory and the grogs back across the strait.
+- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Ferries Jalen, Crispin and Aed back to the Calf.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Forgets, as usual, to ring the bell for the king's messenger.
+- **[[094 - Faroli Book 4, Chapter 22 -- Bag o' Demon|Ch. 94]]** — Ferries the seasick Balhare men across, and lets Domnal discover that the bell barely rings however hard you pull.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Asks for a bigger boat and help; gets [[Keelan]] as apprentice. The overloaded ferry runs aground.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Says he has not seen [[Laisren]].
 

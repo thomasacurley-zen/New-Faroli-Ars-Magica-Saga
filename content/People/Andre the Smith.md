@@ -10,6 +10,6 @@ tags:
 
 ## Timeline
 
-- **[[077 - Faroli Book 4, Chapter 5 -- Transirē|Ch. 77]]** — Declares Tyvor's apprenticeship complete.
+- **[[077 - Faroli Book 4, Chapter 5 -- Transirē|Ch. 77]]** — Pious smith of Sanctan; finds the bell stays cool in his forge, then reforges it in the sea cave; declares Tyvor's apprenticeship complete.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

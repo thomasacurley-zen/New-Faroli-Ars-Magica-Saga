@@ -15,7 +15,9 @@ Grog of [[Faroli]] with a limp; tells a good story about the griffon fight.
 - **[[062 - Faroli Book 3, Chapter 17 -- Held|Ch. 62]]** — Lame grog who makes friends in Castletown's taverns and limps back to Faroli before nightfall with news of Sir Richard's detention.
 - **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Brings the news of Sir Richard's arrest to Isolda, who rouses the magi.
 - **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Spots collared griffon vultures fighting black wolves on the Calf and limps for help.
-- **[[080 - Faroli Book 4, Chapter 8 -- Jalen in Hibernia|Ch. 80]]** — Wins Xavier's ram contest by asking the ram a favor.
+- **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — Knocked senseless at the gate by a second lion.
+- **[[080 - Faroli Book 4, Chapter 8 -- Jalen in Hibernia|Ch. 80]]** — Wins Xavier's ram race by asking the black ram for a favour; it bows its head to him.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — On gate duty, argues that things leaving don't need reporting.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Goes with [[Griffen]] to [[South Barrule]], where [[Kaithlyn]] takes a liking to him.
 
 ## Background

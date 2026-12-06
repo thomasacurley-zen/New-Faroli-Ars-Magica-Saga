@@ -16,6 +16,8 @@ tags:
 - **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Was at the Graeg estate only to help Hotch; reports that Crispin was recaptured, mauled, and is being held to be sacrificed at Beltane.
 - **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — His reports on the Graeg keep shape the rescue plan.
 - **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Arrives at Faroli with Murdoch for May Day; convinces Hotch he truly meant to help, brings a letter from Father Cedric, and entertains while very drunk.
+- **[[080 - Faroli Book 4, Chapter 8 -- Jalen in Hibernia|Ch. 80]]** — Guides Jalen in Hibernia, calms Cian, and suggests putting out the fire to stop the shadow-creatures.
+- **[[082 - Faroli Book 4, Chapter 10 -- The Lady of Red Roses and the False Knight|Ch. 82]]** — Takes a cutting from the faerie rose, flatters the Lady of Red Roses, and words the bargain so that everyone holding a rose petal goes free.
 
 ## Background
 

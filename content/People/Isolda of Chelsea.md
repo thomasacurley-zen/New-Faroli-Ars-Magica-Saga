@@ -23,7 +23,15 @@ Member of the [[Faroli]] household who understands polite society. Carries the e
 - **[[067 - Faroli Book 3, Chapter 22 -- Bug's Fate|Ch. 67]]** — Wants to hire live-in staff; learns from the cook Deirdriu of moaning near the lower quarters and tells Jalen; copies Hotch's letter to the king.
 - **[[069 - Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark|Ch. 69]]** — Has a ship, rations and coin ready for the sudden trip to Carlisle.
 - **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Stays out of the Beltane festivities but sends food to the farmers.
-- **[[085 - Faroli Book 4, Chapter 13 -- Ballaugh|Ch. 85]]** — Takes in the orphans Agnes, Wally and Fib.
+- **[[073 - Faroli Book 4, Chapter 1|Ch. 73]]** — Sends beans from Faroli's third crop as a return gift to a noble near Peel, and asks whether they were delivered.
+- **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — Indignant at the bear disrupting the courtyard. At the solstice council she lists the covenant's needs (staff, uniforms, steady trade), with funds short because Davey traded faerie goods for copying rights at Cad Gadu.
+- **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Notices Ranulf's mysterious wine supply and investigates with Hotch, then hands the matter to the Disceptator.
+- **[[081 - Faroli Book 4, Chapter 9 -- The Accidentally Murderous Minstrel|Ch. 81]]** — Climbs past the statue with the Steward's badge to tell Hotch of visitors.
+- **[[085 - Faroli Book 4, Chapter 13 -- Ballaugh|Ch. 85]]** — Loans three grogs to Lord Phillip at Ballaugh for coin and goodwill, sending beans and green faerie cloth; takes in the orphans Agnes, Wally and Fib.
+- **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — Reports at council that Davey's disappearance with last year's faerie goods has left the covenant deep in debt.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Brings Griffen pressing Disceptator business about the commoners on the Calf.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Introduces Gerard to her Castletown contacts; hears from Murchad of a Greek-sounding foreigner asking about Faroli; brings Tyvor to Flynn; at council reports smoother finances but worries about repaying the treasure, and plans leave for Tyvor's family; notes Hotch's irritation.
+- **[[094 - Faroli Book 4, Chapter 22 -- Bag o' Demon|Ch. 94]]** — Irked that Hotch never actually asked her to host the Balhare men, nevertheless puts them up.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Sets out with [[Hotch]] but returns to Faroli from [[Castletown]].
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Refers the Onchan request to [[Alastair]] and the griffon alarm to [[Ishaq bar Ishodahd|Ishaq]].
 

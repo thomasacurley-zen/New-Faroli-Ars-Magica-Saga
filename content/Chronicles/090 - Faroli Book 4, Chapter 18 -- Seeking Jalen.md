@@ -22,7 +22,7 @@ source: https://rpggeek.com/thread/3697114/faroli-book-4-chapter-18-seeking-jale
 >
 > **Groups:** [[Gloomstalkers]]
 >
-> **Things & creatures:** [[Digging Goblins]], [[Disceptator]], [[Gnomes]], [[Ouzo]]
+> **Things & creatures:** [[Digging Goblins]], [[Disceptator]], [[Gnomes]], [[Guardian Statue]], [[Ouzo]]
 >
 > **Events:** [[Samhain]]
 

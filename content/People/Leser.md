@@ -13,6 +13,7 @@ tags:
 ## Timeline
 
 - **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Jewish translator from Damascus travelling with Ishaq; convinces the caravan of Seros's guilt and charms a gate guard.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Isolda plans to tell him herself about the foreigner asking after Faroli.
 
 ## Background
 

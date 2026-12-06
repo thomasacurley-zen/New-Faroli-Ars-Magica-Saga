@@ -8,6 +8,7 @@ Local of the [[Isle of Man]] who knows its roads and tales; being sized up by [[
 
 ## Timeline
 
+- **[[094 - Faroli Book 4, Chapter 22 -- Bag o' Demon|Ch. 94]]** — Smashes most of the strange pods with his axe; trades his name for food; flirts with the Sulby woman; attacks the robbers near Ballaugh and warns Sorenn never to cross him again.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Tells what he knows of [[Sgoagh]]; gets mired in the Curragh.
 
 ## Background

@@ -14,9 +14,9 @@ source: https://rpggeek.com/thread/3608439/faroli-book-4-chapter-7-the-bell-and-
 > [!info] In this chapter
 > **Seasons:** [[1003-2 SPR]], [[1003-3 SUM]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3608439/faroli-book-4-chapter-7-the-bell-and-the-duke-of-h)
 >
-> **People:** [[Alexios]], [[Bishop Stirbjorn]], [[Brother Cedric]], [[Crispin]], [[Emeric]], [[Father Dougal]], [[Father Gallant]], [[Fotios]], [[Fredrik]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[John]], [[Leofric]], [[Maughold]], [[UCKOBACH]], [[William]]
+> **People:** [[Alexios]], [[Bishop Stirbjorn]], [[Brother Cedric]], [[Crispin]], [[Emeric]], [[Father Dougal]], [[Father Gallant]], [[Fotios]], [[Fredrik]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[John]], [[Leofric]], [[Maughold]], [[Traehern]], [[UCKOBACH]], [[William]]
 >
-> **Places:** [[Blackthorn]], [[Carlisle]], [[Castletown]], [[Darkstone]], [[Faroli]], [[Isle of Man]]
+> **Places:** [[Blackthorn]], [[Carlisle]], [[Castletown]], [[Darkstone]], [[Faroli]], [[Isle of Man]], [[Saint Maughold's Abbey]]
 >
 > **Things & creatures:** [[Disceptator]]
 

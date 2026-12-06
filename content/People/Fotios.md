@@ -15,6 +15,10 @@ Grog of [[Faroli]], enormously strong; shield grog to [[Ishaq bar Ishodahd|Ishaq
 - **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Macedonian freedman escorting Ishaq; catches the thief Seros in the caravan.
 - **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Strikes a raven on the stair, making the whole flock vanish, then lands an impossibly graceful fall.
 - **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Wields Ishaq's flaming mace in the keep.
+- **[[079 - Faroli Book 4, Chapter 7 -- The Bell and the Duke of Hell|Ch. 79]]** — Helps carry the bell and holds it as UCKOBACH reaches for it.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Grumbles at not being asked, then joins the expedition and forces the armoury door.
+- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Forms the grogs into a spear line and strikes the bone construct.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Bursts open Jenny Greenteeth's door with a flaming mace and strikes her head.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Kills the charging griffon on his set spear.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Drags the others out of the clinging muck of the Curragh.
 

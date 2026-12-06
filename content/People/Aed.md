@@ -15,8 +15,15 @@ Grog of [[Faroli]], often on the gate.
 - **[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Ch. 51]]** — Tries to catch fish swimming up a waterfall; his ears bleed in otherworldly places.
 - **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Resistant to mentem magic, he remembers the forgotten 998 raid on Caer Lewellyn, in which he secretly freed the captives; spots the missing stone; is badly burned by the fire elemental, and Flynn eases his pain.
 - **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — Goes with Nat and Lester into the Maid's realm; stumbles in the fight with the black wolf.
-- **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — Kills a huge lion inside Faroli by driving his sword down its throat.
-- **[[082 - Faroli Book 4, Chapter 10 -- The Lady of Red Roses and the False Knight|Ch. 82]]** — Travels with Jalen into the faerie realm.
+- **[[075 - Faroli, Book 4, Chapter 3 -- For Angus|Ch. 75]]** — Organizes the secret rescue of Anghus's family, under cover of Laisren's 'sister's wedding'.
+- **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — Kills a huge lion in Faroli's lower hall by driving his sword down its throat; it bursts into inky black fluid. Badly hurt by a second lion in the courtyard.
+- **[[080 - Faroli Book 4, Chapter 8 -- Jalen in Hibernia|Ch. 80]]** — Distracted by roasted turnips in Dalkey, wins over the serving girl at Geata na Slighe ahead of Laisren, and keeps watch when the shadows attack.
+- **[[082 - Faroli Book 4, Chapter 10 -- The Lady of Red Roses and the False Knight|Ch. 82]]** — Guts a fearsome green boar-beast with one stroke; eats only his own bread in the faerie tower, adds 'and awake!' to the bargain, and slips a petal to the other sleeping wizard.
+- **[[087 - Faroli Book 4, Chapter 15 -- Lezayre|Ch. 87]]** — The Lezayre dogs match the hound he described from the Maid of Withering Winds' realm.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Stands watch with Laisren at the barrow during the gnome–goblin battle.
+- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Badly wounded by the bone construct; with Crispin, escorts the returned Jalen home and lights the signal fire.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — His padlocked footlocker hides dozens of golden eggshell fragments, which Jonny Rife pilfers from.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Mustered for the night search.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Poses as a debtor of [[Captain Davey]] to ask around [[Castletown]].
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Lets the runaway grogs out and is punished alongside them for laughing.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Goes with [[Ishaq bar Ishodahd|Ishaq]] into the [[Curragh Mooar]].

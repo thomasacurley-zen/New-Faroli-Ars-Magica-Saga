@@ -10,6 +10,6 @@ tags:
 
 ## Timeline
 
-- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Nearly takes the Faroli party in the mist near Nebdon.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Lures the children with whistling; takes Sir Richard, Emeric and Nat into her bog regio and tortures the three bullies; claws Alexios nearly to death; softened by gifts of flowers, returns the Faroli captives but refuses to give up the children, and is destroyed in her cottage, killing the children in the blast; her face tries to re-form in the mist as the party flees.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

@@ -22,6 +22,15 @@ Long-serving grog of [[Faroli]], best friend of [[Emeric]]; keen-eyed but dull-e
 - **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Spots the guards leaving the cellar door so Hotch can slip in to see the bell.
 - **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Snipes from the Graeg wall, felling more defenders than he can count.
 - **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Spots Jonny's charred cask and melted knife at the cairn.
+- **[[073 - Faroli Book 4, Chapter 1|Ch. 73]]** — Turned into a rabbit by the crow lady; carries Emeric the mouse home on his back.
+- **[[077 - Faroli Book 4, Chapter 5 -- Transirē|Ch. 77]]** — Tells Sanctan's tavern how he and Emeric met serving Ashworth of Kent, who proved to be a wizard.
+- **[[079 - Faroli Book 4, Chapter 7 -- The Bell and the Duke of Hell|Ch. 79]]** — His bow is broken by falling rocks as they leave the tower.
+- **[[080 - Faroli Book 4, Chapter 8 -- Jalen in Hibernia|Ch. 80]]** — Receives a new longbow; sees the Eventide Company leave in a boat from thin air.
+- **[[081 - Faroli Book 4, Chapter 9 -- The Accidentally Murderous Minstrel|Ch. 81]]** — Tracks Olivia to the hermit Thomas, and the pipe-player's faint tracks to the shed by the church.
+- **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Reads from the farmhold that its people and beasts fled overnight; mishears 'dawdle' as 'waddle'.
+- **[[087 - Faroli Book 4, Chapter 15 -- Lezayre|Ch. 87]]** — Notices the woman's necklace and the child's anklet and a watching dog; shoots one of the dogs, and recognises them as like the hound Aed saw in the Maid of Withering Winds' realm.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Guides the rescue party to the circle with Intuition of the Forest and spots the scattered tracks; blocks Bol's misdirected blow.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Spots the strange bird before it becomes a faerie lady and curses Emeric.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Finds a former crewman of [[Captain Davey]] in [[Castletown]] and helps trace Davey to [[Bruges]].
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Prepares fire arrows against the Danes; shoots defenders at [[Castle Leòdamas]].
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Lands two arrows on the griffon.
