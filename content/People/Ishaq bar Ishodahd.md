@@ -20,6 +20,10 @@ Magus of [[Faroli]]; serves as [[Disceptator]] in 1005. Works in the covenant in
 - **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Teaches Hotch certamen.
 - **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — His vulture is killed; he plans to report to his Tremere colleagues at Blackthorn.
 - **[[071 - Faroli Book 3, Chapter 26 -- Resolved|Ch. 71]]** — Loses a certamen duel to Salazar.
+- **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — Gathers vis from crystals in the mine.
+- **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Explores the Tower of Cassiris.
+- **[[084 - Faroli Book 4, Chapter 12 -- Mist and Thorns|Ch. 84]]** — Visits the Lord of Shadows and Thorns with Flynn.
+- **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — Rhodaur's statue names him of Rhodaur's bloodline and gives him its orb; a book sends him briefly into Twilight.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Asks the magi to report on their studies; grants [[John]] the ferryman a bigger boat and [[Keelan]] as an apprentice. Uses _Creeping Oil_ against the griffon, which only enrages it.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Leads the party that harvests the Corpus vis of the [[Vis Sources|Corpse Candles of Curragh]], gathering it alone while the marsh spirits overwhelm the others.
 

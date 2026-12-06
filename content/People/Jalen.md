@@ -28,6 +28,13 @@ Magus of [[Faroli]] whose strength is Perdo. His Twilight scar is a shadow that 
 - **[[067 - Faroli Book 3, Chapter 22 -- Bug's Fate|Ch. 67]]** — Writes to Gram about Bug's fate and destroys his animated body.
 - **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — Explores the catacombs below the crypt and finds a sea-cave entrance.
 - **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Restores the cairn's inscriptions at Darkstone; Aemelia gives him crystal flowers.
+- **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — His second term as Disceptator ends.
+- **[[079 - Faroli Book 4, Chapter 7 -- The Bell and the Duke of Hell|Ch. 79]]** — Bathes at Saint Maughold's Well and helps bind the power beneath Darkstone's cairn.
+- **[[080 - Faroli Book 4, Chapter 8 -- Jalen in Hibernia|Ch. 80]]** — Travels Hibernia seeking vis and book trades.
+- **[[082 - Faroli Book 4, Chapter 10 -- The Lady of Red Roses and the False Knight|Ch. 82]]** — Pricked by a faerie rose and carried sleeping into the Lady of Red Roses' realm.
+- **[[085 - Faroli Book 4, Chapter 13 -- Ballaugh|Ch. 85]]** — Given a cloak of concealment by Amergin at Warbler's Way.
+- **[[089 - Faroli Book 4, Chapter 17 -- Dig! Dig! Dig!|Ch. 89]]** — Finds an iron ring and trapdoor at Burroo Ned.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Gives Amergin's cloak to Hotch in thanks.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Describes his service spell, a dispelling spell for the other magi. Against the griffon he goes invisible, then wounds it with a spontaneous _Oblivion of the Magical Creature_ and escapes its charge with _Wizard's Leap_; afterward gathers its vis.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Hunts [[Sgoagh]] with Riona and wounds it with _Beast's Eternal Oblivion_; gives the vis to Riona. Opens [[Cormac]]'s sealed grimoire with his new spell _Touch of Magic's Oblivion_, on the second try.
 

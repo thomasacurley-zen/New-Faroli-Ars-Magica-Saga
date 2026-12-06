@@ -16,5 +16,7 @@ Faerie lord; source of the wondrous apples and cloth that [[Captain Davey]] trad
 
 - **[[023 - Faroli Chapter 5 -- Wrath of the Lord of Shadows and Thorns|Ch. 23]]** — Punishes Flynn for returning years late by hunting him as a hare twenty times, then binds him to yearly tribute; Captain Davey turns it into a trade of grain for faerie apples and cloth.
 - **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Shown to have lied about the goods; forfeits the dancing girls and accepts two dancing men a year from now on.
+- **[[082 - Faroli Book 4, Chapter 10 -- The Lady of Red Roses and the False Knight|Ch. 82]]** — Brother of the Lady of Red Roses; contemplates vengeance on Faroli.
+- **[[084 - Faroli Book 4, Chapter 12 -- Mist and Thorns|Ch. 84]]** — Agrees to ten more years of apples and cloth with no more dancing men; shatters the jug that threatened Flynn.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

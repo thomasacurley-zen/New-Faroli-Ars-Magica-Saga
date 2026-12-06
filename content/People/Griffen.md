@@ -25,6 +25,11 @@ Magus of [[Faroli]] with a talent for Terram magic. Played by Mike.
 - **[[067 - Faroli Book 3, Chapter 22 -- Bug's Fate|Ch. 67]]** — Had shut Bug in the crypt, from which he vanished.
 - **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — Walls off the catacombs below the crypt.
 - **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Returns to Darkstone for the solstice.
+- **[[073 - Faroli Book 4, Chapter 1|Ch. 73]]** — Wins leniency for Johnny Rife in Carlisle.
+- **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Explores the Tower of Cassiris with Ishaq and brings back its mirrors and quicksilver.
+- **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — Becomes Disceptator; opens the box holding Samuel's head.
+- **[[087 - Faroli Book 4, Chapter 15 -- Lezayre|Ch. 87]]** — Investigates Lezayre with Jalen.
+- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Finds himself bound to see Marin matched; the king marries her.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — As Disceptator, harvests the Auram vis and the giant mushrooms on the [[Calf of Man]] (Midsummer 1004). In Spring 1005 he sails to [[Bruges]] to find [[Captain Davey]] and uses Terram magic to rebuild the shrine of [[Nehalennia]] seamlessly.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Reports that most of Davey's trading profit was spent; tries a ward and _Demon's Eternal Oblivion_ against the rampaging griffon.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Leads the trip to harvest Auram vis at [[South Barrule]]; a botched silver scraper and the wind's effect on him lose the whole year's harvest.

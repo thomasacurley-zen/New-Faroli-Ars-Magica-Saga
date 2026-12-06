@@ -16,6 +16,7 @@ Member of the [[Faroli]] household who understands polite society. Carries the e
 
 - **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Becomes Faroli's steward and hires Lester at the Castletown fair.
 - **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Rouses the magi with news of Sir Richard's arrest.
+- **[[085 - Faroli Book 4, Chapter 13 -- Ballaugh|Ch. 85]]** — Takes in the orphans Agnes, Wally and Fib.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Sets out with [[Hotch]] but returns to Faroli from [[Castletown]].
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Refers the Onchan request to [[Alastair]] and the griffon alarm to [[Ishaq bar Ishodahd|Ishaq]].
 

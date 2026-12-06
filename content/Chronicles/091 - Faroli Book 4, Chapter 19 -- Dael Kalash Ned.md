@@ -30,7 +30,7 @@ source: https://rpggeek.com/thread/3718984/faroli-book-4-chapter-19-dael-kalash-
 > **Events:** [[Samhain]]
 
 
-The groCallychrowneyey]]lf in a large rectangular room at the bottom of the worn stairs. There’s a heavy iron door to the south and a passage leading out to the east. There’s a lantern hanging from the ceiling in the center of the room, and it’s glowing – after centuries. There’s detritus in a few places around the perimeter of the room which looks like it was once bookshelves, but they’ve long ago decayed to almost nothing.
+The group finds itself in a large rectangular room at the bottom of the worn stairs. There’s a heavy iron door to the south and a passage leading out to the east. There’s a lantern hanging from the ceiling in the center of the room, and it’s glowing – after centuries. There’s detritus in a few places around the perimeter of the room which looks like it was once bookshelves, but they’ve long ago decayed to almost nothing.
 
 The group follows the passage to the east. There’s a smaller room here, square, with another passage continuing to the east. The room seems empty apart from a sturdy wooden table in the center, but once everyone comes in the air chills noticeably. A voice rings out from nowhere in particular.
 

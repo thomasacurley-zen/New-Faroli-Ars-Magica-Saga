@@ -24,7 +24,6 @@ played:
 > **Things & creatures:** [[Cernunnos]]
 
 
-[Faroli Book 3, Chapter 21 -- Rescue and Revenge](https:Farolieek.com/thread/3540258/faroli-book-3-chapter-21-rescue-and-revenge)
 
 Played 7/3/25
 

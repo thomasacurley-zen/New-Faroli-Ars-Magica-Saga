@@ -15,6 +15,10 @@ Grog of [[Faroli]]: a dice cheat with keen hearing and a sling, and none too bra
 
 ## Timeline
 
+- **[[069 - Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark|Ch. 69]]** — Tries to rob the Twisted Trunk in Carlisle and is shot by Duncan.
+- **[[073 - Faroli Book 4, Chapter 1|Ch. 73]]** — Griffen buys him out of his sentence to the Bishop's mines.
+- **[[075 - Faroli, Book 4, Chapter 3 -- For Angus|Ch. 75]]** — Joins the grogs' secret trip to Ireland.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Outruns the Guardian Statue to fetch Griffen.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Fleeces [[Harrel]] at dice; helps lift a sailor's money box; lures the bandits with their own horn.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Spies on [[Bjorn]] and [[Kaithlyn]].
 

@@ -21,6 +21,7 @@ King of Mann and the Isles. Retook his father's throne by beating [[Jarl Gilli]]
 
 - **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Accepts the young wizards' fealty for ten days' service a year each.
 - **[[037 - Faroli Chapter 15B -- More Oaths|Ch. 37]]** — Receives the fealty of Gram, Jalen and Griffen.
+- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Sets aside his barren wife and marries Marin.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Campaigns against the rebel lords of the northern isles; survives [[Sir Eric]]'s attack; wins when [[Castle Leòdamas]] falls and [[Sturri]] surrenders.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

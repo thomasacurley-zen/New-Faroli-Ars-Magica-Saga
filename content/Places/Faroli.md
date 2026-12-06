@@ -22,5 +22,9 @@ Spring covenant on the [[Calf of Man]], re-formed by the young magi. Its gate be
 - **[[067 - Faroli Book 3, Chapter 22 -- Bug's Fate|Ch. 67]]** — Bug's body is found in the tunnels below the crypt.
 - **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — The catacombs and a sea-cave back way are found and walled off.
 - **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — At Beltane the fields are weeded and furrowed overnight.
+- **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — A bear turns up sleeping in the courtyard.
+- **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — A huge lion stalks the halls.
+- **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — Griffen becomes Disceptator; Samuel's head arrives in a box.
+- **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — The magi split up tasks for the year.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

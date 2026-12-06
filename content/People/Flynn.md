@@ -28,6 +28,10 @@ Tiny, hunchbacked, one-eyed Irish magus with wild red hair and a golden eye, usu
 - **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Wakes the sleepers of Caer Lewellyn, who sign for Faroli's admission.
 - **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Tries to trap Jalen's gnome friend.
 - **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Leads the rescue of Crispin and brings down the Graeg keep's gateway.
+- **[[084 - Faroli Book 4, Chapter 12 -- Mist and Thorns|Ch. 84]]** — Ends the dancing-men bargain and gets the jug destroyed.
+- **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — Takes vis from the slain buggane.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Explores Burroo Ned.
+- **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Opens Dael Kalash-Ned's iron door and speaks with its ghosts.
 
 ## Background
 

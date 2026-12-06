@@ -10,6 +10,10 @@ tags:
 
 *Grog of [[Faroli]].*
 
+## Timeline
+
+- **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Found to be drawing jugs of wine that become real.
+
 ## Background
 
 *From the character sheet and the troupe's notes.*

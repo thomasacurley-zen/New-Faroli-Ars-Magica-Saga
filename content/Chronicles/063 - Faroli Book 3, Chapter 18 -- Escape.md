@@ -34,8 +34,8 @@ Dramatis Personae:
 Bjorn – A grog of Faroli
 Isolda – New Steward at Faroli, played by Peter
 Flynn – A stunted, one-eyed, foul-tongued bastard of a magus, played by Tom
-Jalen – A one-handed, one-eared magus of Faroli, specializing in perdo, Cyrrently Disceptator, played by Jon (as semi-NPC)
-Ishaq – A Tremere magus dispatched from his home covenant in the Levant, Cyrrently with official visitor status at Faroli, to investigate some ancient Cyrse associated with Faroli by the name of Cyr, played by Peter
+Jalen – A one-handed, one-eared magus of Faroli, specializing in perdo, Currently Disceptator, played by Jon (as semi-NPC)
+Ishaq – A Tremere magus dispatched from his home covenant in the Levant, Currently with official visitor status at Faroli, to investigate some ancient Cyrse associated with Faroli by the name of Cyr, played by Peter
 
 March 1002
 

@@ -6,11 +6,12 @@ aliases:
 tags:
   - magus
   - faroli
+  - open-thread
 ---
 
 *Magus of [[Faroli]].*
 
-Apprentice at [[Rileh]], a baker's son taken in exchange for healing his mother; later one of the magi of [[Faroli]]. Played by Tony in the early chapters.
+Apprentice at [[Rileh]], a baker's son taken in exchange for healing his mother; later one of the magi of [[Faroli]]. Played by Tony in the early chapters. Presumed dead: in January 1004 his severed head arrived at Faroli in a box, though Hotch notes it may have been a trick.
 
 ## Timeline
 
@@ -30,5 +31,6 @@ Apprentice at [[Rileh]], a baker's son taken in exchange for healing his mother;
 - **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Becomes a magus; keenest on writing up spells for the library.
 - **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — Has visions of burning alive.
 - **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Leaves for Hibernia to find books to copy.
+- **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — His severed head, sent in a box, warns the wizards to mind their own business and crumbles to dust.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

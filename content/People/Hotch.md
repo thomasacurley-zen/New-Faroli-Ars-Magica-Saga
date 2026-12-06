@@ -36,6 +36,11 @@ Young magus of [[Faroli]] who emphasizes Aquam. His sigil shows as monochrome fl
 - **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Escapes the keep, shattering its gate with life-linked magic.
 - **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Recovers at St. Runius's Abbey and studies the story of Maughold's bell.
 - **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Helps rescue Crispin from the Graeg keep.
+- **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — Elected Disceptator at the 1003 council.
+- **[[077 - Faroli Book 4, Chapter 5 -- Transirē|Ch. 77]]** — Leads the trip to repair Maughold's bell.
+- **[[081 - Faroli Book 4, Chapter 9 -- The Accidentally Murderous Minstrel|Ch. 81]]** — Stops the minstrel's murderous pipe and hides it.
+- **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Receives Amergin's cloak from Jalen.
+- **[[094 - Faroli Book 4, Chapter 22 -- Bag o' Demon|Ch. 94]]** — Sees a swarm of the spiny pods with his magic.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Spends his season of service with [[Ragnall mac Gofraid|King Ragnall]]'s campaign in the northern isles. Speeds their ship past Danish raiders, sets a pursuer's sail alight, rots a rebel's door, exposes a forged royal seal, and turns the keep of [[Castle Leòdamas]] to dust, ending the war.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Proposes repeatedly re-borrowing the silver owed to [[Dael Kalash-Ned]] so repayment always stays years away.
 

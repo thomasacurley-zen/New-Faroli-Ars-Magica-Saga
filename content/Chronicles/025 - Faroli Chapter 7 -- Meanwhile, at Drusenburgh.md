@@ -35,9 +35,9 @@ There’s been increased traffic recently on the road, roughly a quarter mile we
 
 The next day, the 24th, there’s more traffic headed south. But late in the afternoon, two wagons turn off the road and head toward Drusenburgh.
 
-Samson, the wolfhound Albrecht adopted (or who adopted Albrecht?) at the Earl’s keep, has been a force to be reckoNedd with. He obeys only Albrecht, and he’s huge.[![Samson the wolfhound with Albrecht](https://cf.geekdo-images.com/Br-Qkc4A9Mi_v-xroP96zQ__medium/img/WkLbs65g2srWGduXsl8DMCDILno=/fit-in/500x500/filters:no_upscale():strip_icc()/pic7971536.png)](https://rpggeek.com/image/7971536)
+Samson, the wolfhound Albrecht adopted (or who adopted Albrecht?) at the Earl’s keep, has been a force to be reckoned with. He obeys only Albrecht, and he’s huge.[![Samson the wolfhound with Albrecht](https://cf.geekdo-images.com/Br-Qkc4A9Mi_v-xroP96zQ__medium/img/WkLbs65g2srWGduXsl8DMCDILno=/fit-in/500x500/filters:no_upscale():strip_icc()/pic7971536.png)](https://rpggeek.com/image/7971536)
 
-A week ago he scared a messenger nearly to death, and everyone thought the man was sure to be killed until Albrecht turNedd up at the last minute to call him off. The dog continues to be more active than the small enclosure atop the motte really has room for. As the wagons roll up, Samson eagerly stands up with his forepaws on Albrecht’s shoulders to see over his head and watch them.
+A week ago he scared a messenger nearly to death, and everyone thought the man was sure to be killed until Albrecht turned up at the last minute to call him off. The dog continues to be more active than the small enclosure atop the motte really has room for. As the wagons roll up, Samson eagerly stands up with his forepaws on Albrecht’s shoulders to see over his head and watch them.
 
 It turns out to be a troupe of entertainers, led by Pietr Longfellow, who have come regularly this time of year. The magi have always welcomed them before, so Wyclif invites them to make their camp in the lower enclosure, what was once the bailey, although its walls have mostly fallen long ago. The troupe includes many familiar faces, among them Jeremy Johnson (driver and muscle), Giles, a new girl Hellen, and two somewhat surly men who keep to themselves.
 

@@ -15,6 +15,8 @@ Archer of [[Faroli]], abandoned as a young orphan and raised by faerie powers. S
 ## Timeline
 
 - **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — A tiny faerie sent by the Maid of Withering Winds leads her, Lester and Aed into the woods, where they kill the hunter Malachi.
+- **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — Finds a bear asleep beneath the courtyard oak.
+- **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Bargains with the sea queen for John's life and takes a trident from the rocks.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Spots the [[Riverman]] watching from a back booth in [[Castletown]].
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — First to see [[Sgoagh]] and wounds it behind the eye; briefly follows the will-o'-the-wisps.
 

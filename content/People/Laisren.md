@@ -13,6 +13,8 @@ Grog of [[Faroli]].
 
 ## Timeline
 
+- **[[075 - Faroli, Book 4, Chapter 3 -- For Angus|Ch. 75]]** — Goes to Ireland for Anghus.
+- **[[082 - Faroli Book 4, Chapter 10 -- The Lady of Red Roses and the False Knight|Ch. 82]]** — Kisses the Lady of Red Roses, waking Jalen.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Goes missing in early autumn 1005; [[John]] insists he did not ferry him.
 
 ## Background

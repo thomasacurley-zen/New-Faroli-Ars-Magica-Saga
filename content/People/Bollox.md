@@ -18,6 +18,7 @@ tags:
 
 - **[[013 - Drusenburgh Chronicles, Chapter 14B|Ch. 13]]** — Drives Flynn's cart to Drusenburgh and learns cards from Wyclif.
 - **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Carries a large sword that draws the Lady's attention.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Slips down the worn stairs at Burroo Ned.
 
 ## Background
 

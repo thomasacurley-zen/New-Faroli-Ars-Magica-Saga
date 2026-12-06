@@ -25,7 +25,6 @@ source: https://rpggeek.com/thread/3553848/faroli-book-3-chapter-25-beltane
 >
 > **Events:** [[Beltane]]
 
-#FaroHotch# [Faroli Book 3, Cristory25 -- Beltane](https://rpggeek.com/thread/3553848/faroli-book-3-chapter-25-beltane)
 
 Played 7/31/25
 

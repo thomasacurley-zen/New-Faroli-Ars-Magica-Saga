@@ -23,7 +23,6 @@ source: https://rpggeek.com/thread/3408026/faroli-chapter-25-the-first-council-m
 >
 > **Events:** [[Council Meeting 01 - 1001]]
 
-[RPG Geek chronicle link](**[Faroli Chapter 25 -- The First Council Meeting](https://rpggeek.com/thread/3408026/faroli-chapter-25-the-first-council-meeting)**)
 
 Played on 11/14/2024
 
