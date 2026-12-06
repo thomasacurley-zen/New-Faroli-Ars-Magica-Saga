@@ -14,5 +14,6 @@ The 'House of Rileh', a covenant of two squat towers where children are trained 
 - **[[004 - Apprenticeship Hell Chronicles, Chapter 6|Ch. 4]]** — Master [[Kennard]] is found dead in his lab.
 - **[[008 - Apprenticeship Hell Chronicles, Chapter 10|Ch. 8]]** — The kitchen boy is killed and his head displayed; the gauntlet is announced.
 - **[[011 - Apprenticeship Hell Chronicles, Chapter 13|Ch. 11]]** — The apprentices escape briefly but are brought back.
+- **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — The magi dig up their hidden stone box near the old covenant, find its book and trinkets disturbed, and rebury it.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

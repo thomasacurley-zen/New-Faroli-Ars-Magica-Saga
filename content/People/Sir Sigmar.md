@@ -10,7 +10,7 @@ tags:
 
 ## Timeline
 
-- **[[024 - Faroli Chapter 6 -- Against the Diabolists|Ch. 24]]** — Openly declares himself no Christian to the abbot; helps recover the gem case from the church.
+- **[[024 - Faroli Chapter 6 -- Against the Diabolists|Ch. 24]]** — Tells the abbot he is no Christian; kills a guard and a wolf at St. Evan's and carries out the glowing gem's case.
 
 ## Background
 

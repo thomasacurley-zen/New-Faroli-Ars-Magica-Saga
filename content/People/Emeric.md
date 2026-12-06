@@ -13,6 +13,8 @@ Long-serving grog of [[Faroli]] with a complicated history of drinking and curse
 ## Timeline
 
 - **[[016 - Chapter 1 of Book 2, wherein some magics endure while others expire, neither to everybody's satisfaction|Ch. 16]]** — Hired in York by Ashworth; his curse makes him bray like a donkey when he tries to shout a warning.
+- **[[038 - Faroli Chapter 19 -- There and back Again|Ch. 38]]** — Fights off the living hair-ropes and spears two of the little men in the regio cottage.
+- **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Tends the sick at the inn.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Works the taverns of [[Castletown]] and helps trail the Riverman's courier.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Keeps the [[Belfast]] tavern friendly and nurses one cup all night; sees the black mist leave [[Sir Eric]].
 

@@ -12,7 +12,7 @@ tags:
 
 ## Timeline
 
-- **[[034 - Faroli Chapter 16 -- Oaths Violated|Ch. 34]]** — Renews Certimus's pact with the bog hags; beats Elthradur at certamen and frees the captive fae.
-- **[[035 - Faroli Chapter 17 -- The Code Enforced|Ch. 35]]** — Kills Elthradur with a lightning ring at Misthaven.
+- **[[034 - Faroli Chapter 16 -- Oaths Violated|Ch. 34]]** — Faces down Lord Alwyrd's 80 riders with a spell, learns from the bog hags that Elthradur has been kidnapping fae, wins the certamen Elthradur challenges him to, and frees a dozen fae maidens.
+- **[[035 - Faroli Chapter 17 -- The Code Enforced|Ch. 35]]** — Ordered by the Stonehenge Quaesitor to arrest Elthradur, he puts a band of ambushers to sleep, dispels the illusion hiding Misthaven, shrugs off a lightning bolt, and kills Elthradur with his ring's prolonged lightning.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

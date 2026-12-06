@@ -18,8 +18,8 @@ Magus of [[Faroli]] with a talent for Terram magic. Played by Mike.
 - **[[017 - Faroli Chapter 2 (Book Two, Sequel to Apprenticeship Hell - Drusenburgh)|Ch. 17]]** — Organises the first camp and finishes the boar.
 - **[[018 - Faroli Chapter 3|Ch. 18]]** — Sees Flynn slip off at night to mend the boat.
 - **[[036 - Faroli Chapter 18 -- Seen and Unseen|Ch. 36]]** — Left in charge of Faroli; deals with the struggling royal ship and the runaway serfs.
-- **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Finds the buried box disturbed and struggles to reseal it.
-- **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Falls ill with the plague in Chester.
+- **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Asks the House of the Griffon about his parents and gets a disdainful no; opens the buried stone box by magic and notices its contents have been disturbed.
+- **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Catches the plague in Chester and is recovering by the time they flee.
 - **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — Has visions of earthen walls crushing him.
 - **[[054 - Faroli Book 3 Chapter 9A&B -- Darkstone|Ch. 54]]** — Goes to Darkstone with Jalen.
 - **[[067 - Faroli Book 3, Chapter 22 -- Bug's Fate|Ch. 67]]** — Had shut Bug in the crypt, from which he vanished.

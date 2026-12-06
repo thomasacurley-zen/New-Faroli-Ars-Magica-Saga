@@ -12,6 +12,6 @@ tags:
 
 ## Timeline
 
-- **[[025 - Faroli Chapter 7 -- Meanwhile, at Drusenburgh|Ch. 25]]** — Comes seeking the wolfhound, fights beside the grogs, and invites them to take the dog home to Eire.
+- **[[025 - Faroli Chapter 7 -- Meanwhile, at Drusenburgh|Ch. 25]]** — Warns Wyclif the strangers mean to kill the boy and the dog; says Samson descends from Finn Mac Cumhaill's hounds and invites them to take him to Eire.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

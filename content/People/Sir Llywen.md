@@ -10,7 +10,7 @@ tags:
 
 ## Timeline
 
-- **[[024 - Faroli Chapter 6 -- Against the Diabolists|Ch. 24]]** — Rides with Sir Sigmar and Sir Conwyn to cleanse the ruined monastery of St. Evan's for 'Abbot Simplicius'.
+- **[[024 - Faroli Chapter 6 -- Against the Diabolists|Ch. 24]]** — Finds and kills an invisible man hiding in the cobwebbed upper room, breaking the illusion over it.
 
 ## Background
 

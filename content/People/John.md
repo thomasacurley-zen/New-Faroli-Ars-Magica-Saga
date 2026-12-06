@@ -18,7 +18,7 @@ Ferryman between the [[Isle of Man]] and [[Faroli]] on the [[Calf of Man]]. A sa
 - **[[020 - Faroli Chapter 4B|Ch. 20]]** — Stands between the apprentices and the water creature; takes a Faroli shield.
 - **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Gives up being a guard to become Faroli's ferryman and fisherman.
 - **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Warns of Sir Aedan's troop.
-- **[[036 - Faroli Chapter 18 -- Seen and Unseen|Ch. 36]]** — Spots the king's ship struggling and tosses back fish to appease whatever is in the sound.
+- **[[036 - Faroli Chapter 18 -- Seen and Unseen|Ch. 36]]** — Sees the king's ship held back in the sound; throws back fish with his grandmother's charm and a mermaid surfaces.
 - **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Taken by the sea folk and returned through Nat's bargain.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Asks for a bigger boat and help; gets [[Keelan]] as apprentice. The overloaded ferry runs aground.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Says he has not seen [[Laisren]].

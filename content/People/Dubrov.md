@@ -8,7 +8,7 @@ tags:
 
 ## Timeline
 
-- **[[028 - Faroli Chapter 10A&B -- Finding Bodies at St. Evan's|Ch. 28]]** — Warns the gem is trouble.
+- **[[028 - Faroli Chapter 10A&B -- Finding Bodies at St. Evan's|Ch. 28]]** — His second sight shows him the grey carrot and the churchyard spirit; traps and adopts two wild dogs; sees Marius change his appearance with a spell and warns the gem is trouble.
 
 ## Background
 

@@ -7,6 +7,6 @@ tags:
 
 ## Timeline
 
-- **[[027 - Faroli Chapter 9A -- Who can resist a glowing crystal|Ch. 27]]** — Gram agrees to meet Mick there to trade.
+- **[[027 - Faroli Chapter 9A -- Who can resist a glowing crystal|Ch. 27]]** — Arbory's tavern, where the party finds Mick drinking with his miners.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

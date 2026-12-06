@@ -13,7 +13,7 @@ tags:
 ## Timeline
 
 - **[[034 - Faroli Chapter 16 -- Oaths Violated|Ch. 34]]** — Guides Constantine to the Parrett marshes.
-- **[[035 - Faroli Chapter 17 -- The Code Enforced|Ch. 35]]** — Accompanies the hunt for Elthradur.
+- **[[035 - Faroli Chapter 17 -- The Code Enforced|Ch. 35]]** — Guides the hunt for Elthradur, ready to declare a Wizard's March if needed.
 - **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Arrives at Faroli's gate and recognizes Ratter.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

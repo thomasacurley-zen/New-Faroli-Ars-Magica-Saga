@@ -26,7 +26,7 @@ Young magus of [[Faroli]] who emphasizes Aquam. His sigil shows as monochrome fl
 - **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Trails a strange magus who is repelled from Faroli's roof and leaves people with false memories of an old friend.
 - **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Negotiates fealty to King Ragnall at ten days' military service a year per wizard.
 - **[[038 - Faroli Chapter 19 -- There and back Again|Ch. 38]]** — Joins the reeve's search, finds a patchy faerie regio and gets the searchers out; befriends Brother Cedric.
-- **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Finds a cure for the plague in Chester and burns a knight watching their window.
+- **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Seeks a cure in Chester: tangles the tongue of the fraud Osbert, consults Eadric, then traps and burns rat-creatures in the cellar of the Broken Teapot. At night he sets fire to a knight watching their inn, then puts the fire out; the party flees under a priest's glare.
 - **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Gauntleted first by Flynn's spontaneous-spell test.
 - **[[049 - Faroli Book 3 Chapter 4 -- Pig Trouble|Ch. 49]]** — Kills the giant boar troubling Talik's village and takes vis from its tusk.
 - **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Learns of certamen from Ishaq after wolves dog them on the King's Road.

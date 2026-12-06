@@ -10,7 +10,7 @@ tags:
 
 ## Timeline
 
-- **[[024 - Faroli Chapter 6 -- Against the Diabolists|Ch. 24]]** — Rides to St. Evan's with the other household knights.
+- **[[024 - Faroli Chapter 6 -- Against the Diabolists|Ch. 24]]** — Spots the asp that strikes the abbot's horse; kills a wolf and runs through the old man reading in the workshop.
 
 ## Background
 

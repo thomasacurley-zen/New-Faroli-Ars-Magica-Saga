@@ -18,6 +18,7 @@ Apprentice at [[Rileh]] with a gift for Creo Herbam; later a magus of [[Faroli]]
 - **[[020 - Faroli Chapter 4B|Ch. 20]]** — Finds the cistern blazing with vis.
 - **[[022 - Faroli Chapter 4D|Ch. 22]]** — Wins Roland's trust by following him about; argues constantly with Gram.
 - **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Swears fealty with Hotch and makes a rare good impression.
+- **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Makes the grass grow back over the reburied box.
 - **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Gauntleted as a magus.
 - **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — Builds a bridge over the vault's chasm; trapped inside until June, when he walks out asking how long it was.
 - **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Tries to show his kitten to Lester, who charms it at once.

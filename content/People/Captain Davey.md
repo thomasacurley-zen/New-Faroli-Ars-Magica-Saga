@@ -19,8 +19,8 @@ Remarkable sea captain and merchant-agent for [[Faroli]]; there is clearly more 
 ## Timeline
 
 - **[[023 - Faroli Chapter 5 -- Wrath of the Lord of Shadows and Thorns|Ch. 23]]** — Washes up at the Lord of Shadows and Thorns' court with Flynn and Bollox and bargains for the apples and cloth.
-- **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Sails the magi to Chester in a patched-together ship.
-- **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Catches the plague.
+- **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Sails the magi to Chester in a patched-together ship and stays to recruit men.
+- **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Falls ill with an out-of-season plague, apparently from a rat bite; recovers enough at sea to coach the grogs in sailing home.
 - **[[042 - Faroli Chapter 22 -- Strangeness in Exeter|Ch. 42]]** — Sails to Exeter for grain; makes a frog return his stolen tooth.
 - **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Arranges dancing girls Bernice and Helen; takes on Turnip as a follower.
 - **[[047 - Faroli Book 3 Chapter 3 -- The Tale of Turnip|Ch. 47]]** — Sells the faerie apples and cloth in Dublin.

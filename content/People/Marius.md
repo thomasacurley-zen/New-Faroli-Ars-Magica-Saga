@@ -20,7 +20,7 @@ Magus of [[Misthaven]] (Salus a Caligo), of House Diedne; a lab-bound magus who 
 
 ## Timeline
 
-- **[[028 - Faroli Chapter 10A&B -- Finding Bodies at St. Evan's|Ch. 28]]** — Crushed under the church wall by Rostov's spell; the Glowing Red Gem is found on him.
+- **[[028 - Faroli Chapter 10A&B -- Finding Bodies at St. Evan's|Ch. 28]]** — Changes his appearance by magic as he approaches, claims Cyril owed him vis, and is crushed under the church wall; the Glowing Red Gem and a purple-and-orange mushroom are found on him.
 - **[[058 - Faroli Book 3 Chapter 13A&B -- Service|Ch. 58]]** — As senior magus of Salus, leads Ogden and Edgar north to a sister Diedne covenant, then hurries home.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

@@ -16,6 +16,7 @@ Spring covenant on the [[Calf of Man]], re-formed by the young magi. Its gate be
 - **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Shepherds and farmers settle; the magic oven wins over the cooks.
 - **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Sir Aedan's troop arrives; the Guardian Statue nearly kills Sir Dolyn.
 - **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Twelve landless peasants are taken on for a trial season.
+- **[[036 - Faroli Chapter 18 -- Seen and Unseen|Ch. 36]]** — An invisible force guarding the roof catches the would-be thief Bug; Griffen swears William and John to secrecy when Bug vanishes from the crypt.
 - **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — The Aegis of the Hearth is cast and the first council meeting is held.
 - **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Wolves appear on the Calf.
 - **[[058 - Faroli Book 3 Chapter 13A&B -- Service|Ch. 58]]** — The January council meeting; Faroli's Hibernian probation begins.
