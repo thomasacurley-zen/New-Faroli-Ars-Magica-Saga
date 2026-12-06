@@ -7,6 +7,8 @@ tags:
 
 Maga of [[Blackthorn]] who led an expedition into a faerie realm on the Isle of Man; caught stealing from Sanctan, she was thrown from the cliffs with her knight [[Sir Pheric]].
 
+- She survived the fall (known to the players, though no post states it outright).
+
 ## Timeline
 
 - **[[031 - Faroli Chapter 13 -- New Grogs|Ch. 31]]** — Leads a Blackthorn expedition through a sea cave into a faerie land of giants, burns the giant Illiam once it is named, and vanishes at the rope bridge with most of her party.
