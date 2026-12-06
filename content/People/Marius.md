@@ -14,7 +14,7 @@ tags:
 <img src="https://cf.geekdo-images.com/ujJfgNXfLt_UnrgBV9u06w__medium/img/BDbo3tiJ7dn4WMoS87TnN3VwfPo=/fit-in/500x500/filters:no_upscale():strip_icc()/pic8089566.jpg" alt="Marius" width="260">
 
 > [!question] Continuity check
-> In ch. 28 Marius is crushed under the church wall at St. Evan's and his body burned. In ch. 58 "Marius of Salus", senior magus of Misthaven (House Diedne), appears alive in 1002. The chronicles don't yet explain this; it may be the same man.
+> In ch. 28 Marius is crushed under the church wall at St. Evan's and his body burned. In ch. 58 "Marius of Salus", senior magus of Misthaven (House Diedne), appears alive in 1002. In ch. 28 Dubrov also sees the stranger change his appearance by magic before giving the name Marius. The chronicles don't yet explain this.
 
 Magus of [[Misthaven]] (Salus a Caligo), of House Diedne; a lab-bound magus who cannot cast spontaneous spells.
 
