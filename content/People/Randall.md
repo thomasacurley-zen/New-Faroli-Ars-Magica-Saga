@@ -1,12 +1,14 @@
 ---
 title: "Randall"
+aliases:
+  - "Lupus"
 tags:
   - apprentice
 ---
 
 *Apprentice.*
 
-Apprentice at [[Rileh]], a woodcutter's son. Played by Jon.
+Apprentice at [[Rileh]], a woodcutter's son. Played by Jon. Later known as Lupus, the name he goes by when the Misthaven magi visit in ch. 58.
 
 ## Timeline
 
@@ -15,5 +17,6 @@ Apprentice at [[Rileh]], a woodcutter's son. Played by Jon.
 - **[[004 - Apprenticeship Hell Chronicles, Chapter 6|Ch. 4]]** — Begins secretly tracking the 'missing days'; finds [[Kennard]]'s body and takes some of his things.
 - **[[007 - Apprenticeship Hell Chronicles, Chapter 9|Ch. 7]]** — In the ruined keep he is forced to cast a powerful spell to free his friends, and collapses sobbing as [[Master Dunrich]] gloats.
 - **[[011 - Apprenticeship Hell Chronicles, Chapter 13|Ch. 11]]** — Barred from the gauntlet 'because of what I did' at the keep.
+- **[[058 - Faroli Book 3 Chapter 13A&B -- Service|Ch. 58]]** — As Lupus, offers the Misthaven magi guest-right at his northern covenant; Marius greets him as Randall.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*
