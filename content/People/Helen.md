@@ -9,6 +9,6 @@ tags:
 
 ## Timeline
 
-- **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Sweet, innocent dancing girl hired by Davey for the faerie court.
+- **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Sweet, innocent debtor hired as a dancing girl; catches the Lord's eye and is left at the faerie court.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

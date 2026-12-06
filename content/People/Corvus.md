@@ -9,6 +9,6 @@ tags:
 
 ## Timeline
 
-- **[[043 - Faroli Chapter 23 -- Where's Flynn Been All This Time|Ch. 43]]** — Brings Flynn from Dublin to Morgana.
+- **[[043 - Faroli Chapter 23 -- Where's Flynn Been All This Time|Ch. 43]]** — Morgana's battered crow, who finds Flynn in Dublin and carries him to her through a faerie shortcut.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

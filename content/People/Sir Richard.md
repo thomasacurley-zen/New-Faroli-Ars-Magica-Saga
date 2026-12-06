@@ -19,8 +19,10 @@ Dispossessed knight who has sworn allegiance to [[Faroli]] and is its Captain of
 - **[[013 - Drusenburgh Chronicles, Chapter 14B|Ch. 13]]** — Made castellan of Drusenburgh.
 - **[[017 - Faroli Chapter 2 (Book Two, Sequel to Apprenticeship Hell - Drusenburgh)|Ch. 17]]** — Travels west with Flynn and the apprentices.
 - **[[018 - Faroli Chapter 3|Ch. 18]]** — Knocked senseless in the shipwreck.
-- **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Meets Sir Aedan's troop and drags Sir Dolyn clear of the statue.
-- **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Settles terms with the new peasants.
+- **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Spars with Emeric and Fredrik and takes them on as Faroli's first hired guards.
+- **[[027 - Faroli Chapter 9A -- Who can resist a glowing crystal|Ch. 27]]** — Escorts Gram's party to Arbory.
+- **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Explains he serves the young magi, swaps war stories with Sir Aedan, and drags Sir Dolyn off the landing.
+- **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Strikes a trial-season bargain with a dozen landless peasants who come to work the Calf; escorts Hotch and Aston to the king.
 - **[[038 - Faroli Chapter 19 -- There and back Again|Ch. 38]]** — Notices the runaways' tracks vanish just after they turn to look back; vanishes into the regio with Brother Cedric and is later rescued.
 - **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Arrested by the king over the burned toll tower.
 - **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Returns to Darkstone with the magi.

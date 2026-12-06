@@ -16,6 +16,8 @@ Wild-haired hermit living in the ruined hamlet on the [[Calf of Man]], who scare
 
 - **[[019 - Faroli Chapter 4A|Ch. 19]]** — Shows the apprentices the island, its standing stones and the jetty, and mentions the griffon.
 - **[[022 - Faroli Chapter 4D|Ch. 22]]** — Opens the gate, delivers Rhodour's message, and moves into Faroli as Gatekeeper. Has two sons on the Isle of Man, [[Geoffrey]] the smith and [[Allister]] the shepherd.
+- **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Reveals that his Gatekeeper's Badge lets him pass the Guardian Statue; presents Emeric and Fredrik to the apprentices.
+- **[[027 - Faroli Chapter 9A -- Who can resist a glowing crystal|Ch. 27]]** — Interprets for Fergus, then joins the party at the Rusty Nail and asks Mick straight out about the crystal.
 - **[[036 - Faroli Chapter 18 -- Seen and Unseen|Ch. 36]]** — Locks Faroli's gate, which only he can open, and helps question Bug.
 
 ## Background

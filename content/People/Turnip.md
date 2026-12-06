@@ -9,7 +9,7 @@ tags:
 
 ## Timeline
 
-- **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Much-kicked lackey of the faerie court who swears allegiance to Davey.
+- **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Two-foot lackey whom the Lord keeps kicking; warns him of the Lady's coming and then swears allegiance to Davey.
 - **[[047 - Faroli Book 3 Chapter 3 -- The Tale of Turnip|Ch. 47]]** — Whatever he predicts turns up; Sven throws him overboard in a gathering storm.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

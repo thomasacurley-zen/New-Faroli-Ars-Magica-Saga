@@ -19,10 +19,11 @@ Remarkable sea captain and merchant-agent for [[Faroli]]; there is clearly more 
 ## Timeline
 
 - **[[023 - Faroli Chapter 5 -- Wrath of the Lord of Shadows and Thorns|Ch. 23]]** — Washes up at the Lord of Shadows and Thorns' court with Flynn and Bollox and bargains for the apples and cloth.
+- **[[029 - Faroli Chapter 11 -- Flynn's Quest in Eire|Ch. 29]]** — Drops Flynn at Cliffheart and goes to arrange the grain promised to the Lord of Shadows and Thorns.
 - **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Sails the magi to Chester in a patched-together ship and stays to recruit men.
 - **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Falls ill with an out-of-season plague, apparently from a rat bite; recovers enough at sea to coach the grogs in sailing home.
-- **[[042 - Faroli Chapter 22 -- Strangeness in Exeter|Ch. 42]]** — Sails to Exeter for grain; makes a frog return his stolen tooth.
-- **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Arranges dancing girls Bernice and Helen; takes on Turnip as a follower.
+- **[[042 - Faroli Chapter 22 -- Strangeness in Exeter|Ch. 42]]** — Sails for Exeter to buy the faerie lord's grain on credit; rescues Nelson overboard, sits out a phantom wall with offerings, and makes two little faerie men return his tooth, stolen by a frog, by holding one up by its hat.
+- **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Sells Flynn's salt in Exeter and London to pay for the grain; hires Bernice and Helen as dancing girls; argues the Lord into keeping the portal still, soothes the Lady, and takes on the kicked lackey Turnip.
 - **[[047 - Faroli Book 3 Chapter 3 -- The Tale of Turnip|Ch. 47]]** — Sells the faerie apples and cloth in Dublin.
 - **[[055 - Faroli Book 3, Chapter 10 -- Before the Storm|Ch. 55]]** — Visits a fog-bound lake island in Wales, then outruns an unnatural storm to the Thames.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Missing since late autumn 1002: a storm and Nehalennia's summons bound him to restore her defaced shrine at Bruges, which consumed his profits. [[Griffen]] finds him in spring 1005 and helps finish the temple.

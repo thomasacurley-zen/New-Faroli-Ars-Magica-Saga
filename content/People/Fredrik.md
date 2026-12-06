@@ -13,7 +13,8 @@ Long-serving grog of [[Faroli]], best friend of [[Emeric]]; keen-eyed but dull-e
 ## Timeline
 
 - **[[016 - Chapter 1 of Book 2, wherein some magics endure while others expire, neither to everybody's satisfaction|Ch. 16]]** — Hired in York by Ashworth; spots their pursuer and helps a shepherd rescue his sheep.
-- **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Arranges lodging at the Drunken Tuna in Chester and tells the tale to Roland.
+- **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Hired with Emeric after showing his archery on a seagull; the courtyard brownie pokes him.
+- **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Finds lodging at the Drunken Tuna in Chester, sees a tall man who seems to command the rats, and gets a map of the way north from the traders.
 - **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Spots Osbert as a fraud, tells Eadric about the man made of rats, and watches Hotch burn the rat-creatures.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Finds a former crewman of [[Captain Davey]] in [[Castletown]] and helps trace Davey to [[Bruges]].
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Prepares fire arrows against the Danes; shoots defenders at [[Castle Leòdamas]].

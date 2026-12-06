@@ -17,9 +17,13 @@ Magus of [[Faroli]] with a talent for Terram magic. Played by Mike.
 - **[[014 - Drusenburgh and Apprenticeship Hell Chronicles, Chapter 15A|Ch. 14]]** — Refuses, like Aston, to drink from the Queen's cup.
 - **[[017 - Faroli Chapter 2 (Book Two, Sequel to Apprenticeship Hell - Drusenburgh)|Ch. 17]]** — Organises the first camp and finishes the boar.
 - **[[018 - Faroli Chapter 3|Ch. 18]]** — Sees Flynn slip off at night to mend the boat.
-- **[[036 - Faroli Chapter 18 -- Seen and Unseen|Ch. 36]]** — Left in charge of Faroli; deals with the struggling royal ship and the runaway serfs.
+- **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Notices Sir Dolyn doing something arcane as he touches the statue.
+- **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Studies the old account books; left in charge of Faroli while Hotch and Aston go to the king.
+- **[[036 - Faroli Chapter 18 -- Seen and Unseen|Ch. 36]]** — Left in charge of Faroli: watches the king's ship struggle in the sound, deals with Bug hanging above the gate, has him locked in the crypt (he is gone by morning) and helps the reeve catch two runaway serfs.
+- **[[037 - Faroli Chapter 15B -- More Oaths|Ch. 37]]** — Swears fealty to the king after filling a bowl with magical water.
 - **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Asks the House of the Griffon about his parents and gets a disdainful no; opens the buried stone box by magic and notices its contents have been disturbed.
 - **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Catches the plague in Chester and is recovering by the time they flee.
+- **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Gauntleted by turning a sheep into a (still sheepish) man.
 - **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — Has visions of earthen walls crushing him.
 - **[[054 - Faroli Book 3 Chapter 9A&B -- Darkstone|Ch. 54]]** — Goes to Darkstone with Jalen.
 - **[[067 - Faroli Book 3, Chapter 22 -- Bug's Fate|Ch. 67]]** — Had shut Bug in the crypt, from which he vanished.

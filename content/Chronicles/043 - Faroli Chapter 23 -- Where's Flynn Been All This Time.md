@@ -40,7 +40,7 @@ They’re now in rocky terrain, partway up a trail winding through rugged hills.
 
 The apprentice finally notices Flynn and introduces himself. His name is Aldrich, and he’s been waiting here for his master Crifaris who went on ahead. Flynn is startled by this but confirms that this must indeed be the Crifaris he knew 80 years ago from various gatherings of House Merinita.
 
-Aldrich isn’t very sure of just how long he’s been waiting, but explains that his master went on ahead to the covenant up the road to meet with another magus, [[Diros of House Tremere]]. Crifaris doesn’t trust Diros, and that’s why he left Aldrich here with instructions to go for help if Crifaris didn’t return by sundown. But now that he thinks about it, Aldrich thinks perhaps he’s watched the sun set and then rise at least a couple of times while waiting.
+Aldrich isn’t very sure of just how long he’s been waiting, but explains that his master went on ahead to the covenant up the road to meet with another magus, Diros of House Tremere. Crifaris doesn’t trust Diros, and that’s why he left Aldrich here with instructions to go for help if Crifaris didn’t return by sundown. But now that he thinks about it, Aldrich thinks perhaps he’s watched the sun set and then rise at least a couple of times while waiting.
 
 Corvus is still hopping around on the road ahead impatiently. Flynn explains that he’s going to meet with Morgana, and Aldrich agrees to come along, absentmindedly fingering the magical gem in his belt pouch that his master entrusted him with before departing.
 

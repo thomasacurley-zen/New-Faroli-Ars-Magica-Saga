@@ -9,6 +9,6 @@ tags:
 
 ## Timeline
 
-- **[[043 - Faroli Chapter 23 -- Where's Flynn Been All This Time|Ch. 43]]** — Welcomes Morgana's truce and pays Flynn sixty silver coins of an old debt.
+- **[[043 - Faroli Chapter 23 -- Where's Flynn Been All This Time|Ch. 43]]** — Nymph Flynn once rescued; welcomes Morgana's truce proposal and pays him sixty coins against an old debt.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

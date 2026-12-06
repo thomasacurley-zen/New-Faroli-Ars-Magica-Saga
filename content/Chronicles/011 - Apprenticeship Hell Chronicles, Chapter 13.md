@@ -33,7 +33,7 @@ They flee all day and sleep the night in the woods. The next morning they get go
 
 After much debate, with Randall and Griffen pushing for returning the spectacles to the woman, Gram is elected as the best spokesman and approaches the old woman. She thanks him profusely and they talk for a few minutes. Finally she says, with strange emphasis, “You’d better get along now, the road is long!” Gram is struck by how strangely white her smile is. She then whispers her name quietly into Gram’s ear – he backs away and runs, afterward not remembering exactly what she said to him. But when he looks back she has disappeared.
 
-They travel as fast as they can the rest of the day, and weary and hungry they near the [[Castle near Rileh|ruined keep]] near sunset. Unexpectedly, there’s smoke rising from a chimney there, and the mouth-watering aroma of roasting boar wafts to them. Uncertainly, they draw nearer to try to understand who could be there.
+They travel as fast as they can the rest of the day, and weary and hungry they near the ruined keep near sunset. Unexpectedly, there’s smoke rising from a chimney there, and the mouth-watering aroma of roasting boar wafts to them. Uncertainly, they draw nearer to try to understand who could be there.
 
 And that’s when Jarvis, the messenger for the magi, with his distinctively strange hat, walks out the gate of the keep and jovially calls them to come and enjoy some food. He seems to have been expecting them, and says “Oh yes, we always know right where you are!” The apprentices gawk for a moment, then shrug in resignation and head up for some of the roast boar.
 

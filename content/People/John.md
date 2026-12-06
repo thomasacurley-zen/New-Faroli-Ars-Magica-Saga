@@ -16,8 +16,9 @@ Ferryman between the [[Isle of Man]] and [[Faroli]] on the [[Calf of Man]]. A sa
 
 - **[[019 - Faroli Chapter 4A|Ch. 19]]** — Spots the footprint and the hidden hermit.
 - **[[020 - Faroli Chapter 4B|Ch. 20]]** — Stands between the apprentices and the water creature; takes a Faroli shield.
-- **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Gives up being a guard to become Faroli's ferryman and fisherman.
-- **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Warns of Sir Aedan's troop.
+- **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Gives up soldiering to become Faroli's ferryman and fisherman, fixing up the wrecked ship's rowboat.
+- **[[027 - Faroli Chapter 9A -- Who can resist a glowing crystal|Ch. 27]]** — Rows Gram's party across to the Isle of Man in his repaired boat.
+- **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Runs ahead to warn of Sir Aedan's troop.
 - **[[036 - Faroli Chapter 18 -- Seen and Unseen|Ch. 36]]** — Sees the king's ship held back in the sound; throws back fish with his grandmother's charm and a mermaid surfaces.
 - **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Taken by the sea folk and returned through Nat's bargain.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Asks for a bigger boat and help; gets [[Keelan]] as apprentice. The overloaded ferry runs aground.

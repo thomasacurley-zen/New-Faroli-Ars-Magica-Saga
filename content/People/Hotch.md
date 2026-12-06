@@ -23,11 +23,13 @@ Young magus of [[Faroli]] who emphasizes Aquam. His sigil shows as monochrome fl
 - **[[017 - Faroli Chapter 2 (Book Two, Sequel to Apprenticeship Hell - Drusenburgh)|Ch. 17]]** — Blasts a charging boar with _Mighty Torrent of Water_.
 - **[[018 - Faroli Chapter 3|Ch. 18]]** — Breaks his arm in the shipwreck.
 - **[[022 - Faroli Chapter 4D|Ch. 22]]** — Takes a ground-floor room while his arm heals.
-- **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Trails a strange magus who is repelled from Faroli's roof and leaves people with false memories of an old friend.
-- **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Negotiates fealty to King Ragnall at ten days' military service a year per wizard.
-- **[[038 - Faroli Chapter 19 -- There and back Again|Ch. 38]]** — Joins the reeve's search, finds a patchy faerie regio and gets the searchers out; befriends Brother Cedric.
+- **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Trails a strange magus who harvests mushrooms from a stair to nowhere in the woods, is thrown back from Faroli's roof, and leaves John and a shepherd thinking he was an old friend.
+- **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Nearly unleashes Mighty Torrent of Water on the knights, then binds Sir Dolyn's wound with magic.
+- **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Finds the griffon chicks with Aston; shows King Ragnall a Palm of Flame and talks his demand of 40 days' service down to 10 days a year per wizard.
+- **[[038 - Faroli Chapter 19 -- There and back Again|Ch. 38]]** — Joins the reeve's search; with life-linked magic he finds the way into a faerie regio, kills two of the three hairy little men holding the searchers captive, frees everyone, takes their lab equipment and vis, and finds the way back. Befriends Brother Cedric.
+- **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Insists they leave at once when the hidden box near Rileh turns out to have been disturbed.
 - **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Seeks a cure in Chester: tangles the tongue of the fraud Osbert, consults Eadric, then traps and burns rat-creatures in the cellar of the Broken Teapot. At night he sets fire to a knight watching their inn, then puts the fire out; the party flees under a priest's glare.
-- **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Gauntleted first by Flynn's spontaneous-spell test.
+- **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — First to be gauntleted: raises a geyser in the courtyard shaped roughly like a griffon.
 - **[[049 - Faroli Book 3 Chapter 4 -- Pig Trouble|Ch. 49]]** — Kills the giant boar troubling Talik's village and takes vis from its tusk.
 - **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Learns of certamen from Ishaq after wolves dog them on the King's Road.
 - **[[060 - Faroli Book 3 Chapter 15 -- Old Faerie Bridge|Ch. 60]]** — Crosses the Old Faerie Bridge and dreams of past rulers of the Isle.

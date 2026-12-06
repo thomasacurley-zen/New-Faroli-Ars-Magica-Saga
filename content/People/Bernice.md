@@ -9,6 +9,6 @@ tags:
 
 ## Timeline
 
-- **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Hired as a dancing girl for the Lord of Shadows and Thorns.
+- **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Older woman in debt hired as a dancing girl; stumbles at the court and is left with the faerie Lord.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

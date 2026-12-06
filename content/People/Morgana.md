@@ -10,6 +10,6 @@ tags:
 
 ## Timeline
 
-- **[[043 - Faroli Chapter 23 -- Where's Flynn Been All This Time|Ch. 43]]** — Sends Flynn with a truce proposal to Callianassa and hosts him three weeks.
+- **[[043 - Faroli Chapter 23 -- Where's Flynn Been All This Time|Ch. 43]]** — Maga of Kilfenora, unaged in eighty years; asks Flynn to deliver a truce proposal to the nymph Callianassa and offers to support Faroli's recognition in Hibernia.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

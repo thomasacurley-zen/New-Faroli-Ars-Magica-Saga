@@ -19,8 +19,10 @@ Magus of [[Faroli]] whose strength is Perdo. His Twilight scar is a shadow that 
 - **[[015 - Drusenburgh and Apprenticeship Hell, Chapter 15B|Ch. 15]]** — Freed from the gnome by Flynn and the apprentices.
 - **[[017 - Faroli Chapter 2 (Book Two, Sequel to Apprenticeship Hell - Drusenburgh)|Ch. 17]]** — Asks whether they could simply claim to have passed their gauntlets; carries the boar with _Unseen Porter_.
 - **[[019 - Faroli Chapter 4A|Ch. 19]]** — Reads the old footprint near Faroli.
+- **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Moves the rowboat across the Calf and clears Coby's field of boulders with Unseen Porter, beginning to feel at home.
+- **[[027 - Faroli Chapter 9A -- Who can resist a glowing crystal|Ch. 27]]** — Goes with Gram to Arbory to track down the source of the blue crystal.
 - **[[037 - Faroli Chapter 15B -- More Oaths|Ch. 37]]** — Swears fealty to King Ragnall after shattering a rock to dust for him; makes himself, Gram and Griffen invisible to slip past Sir Dolyn's vengeful relatives.
-- **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Gauntleted at the solstice; describes the first council meeting.
+- **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Gauntleted by decaying the courtyard's fallen leaves; first to swear the covenant oath after Flynn and keeps the council's notes.
 - **[[046 - Faroli Book 3 Chapter 1 -- Behind the Waterfall|Ch. 46]]** — Tells John of the trip behind the waterfall.
 - **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — Goes through Wizard's Twilight in the vault; waits each full moon for Aston to come out.
 - **[[054 - Faroli Book 3 Chapter 9A&B -- Darkstone|Ch. 54]]** — Hears Kieran Craig's petition at court and goes to Darkstone, where the buried eagle stone is found.

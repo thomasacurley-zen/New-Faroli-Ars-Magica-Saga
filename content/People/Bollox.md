@@ -18,7 +18,8 @@ tags:
 
 - **[[013 - Drusenburgh Chronicles, Chapter 14B|Ch. 13]]** — Drives Flynn's cart to Drusenburgh and learns cards from Wyclif.
 - **[[029 - Faroli Chapter 11 -- Flynn's Quest in Eire|Ch. 29]]** — Carries Flynn on his back across Eire.
-- **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Carries a large sword that draws the Lady's attention.
+- **[[043 - Faroli Chapter 23 -- Where's Flynn Been All This Time|Ch. 43]]** — Made giant-sized by Flynn's spell to fight the phantom knight; keeps its huge sword.
+- **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Suddenly speaks eloquently, asks to be enlarged to carry the grain, and argues the contract before the faerie court.
 - **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Slips down the worn stairs at Burroo Ned.
 
 ## Background

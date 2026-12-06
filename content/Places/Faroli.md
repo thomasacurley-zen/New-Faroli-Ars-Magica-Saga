@@ -13,11 +13,11 @@ Spring covenant on the [[Calf of Man]], re-formed by the young magi. Its gate be
 - **[[020 - Faroli Chapter 4B|Ch. 20]]** — Inside: a great hall, a pink-leaved oak in the courtyard, a stone [[Guardian Statue]] that chases anyone in the upper halls, a self-heating oven and a cistern of vis-rich water that rises up to attack.
 - **[[021 - Faroli Chapter 4C|Ch. 21]]** — The apprentices explore the cellars (barracks, training ring, stores of [[Daylight Lantern|Daylight Lanterns]]) and recover three skeletons, one a maga with an [[Enchanted Staff]].
 - **[[022 - Faroli Chapter 4D|Ch. 22]]** — They move in. The ledgers show Faroli closed about 200 years ago after [[Rhodour]] died; [[Roland]] reveals he is the hereditary Gatekeeper and delivers Rhodour's message about the hidden library.
-- **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Shepherds and farmers settle; the magic oven wins over the cooks.
-- **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Sir Aedan's troop arrives; the Guardian Statue nearly kills Sir Dolyn.
-- **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Twelve landless peasants are taken on for a trial season.
+- **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Shepherd and farm families settle on the Calf; the farmers' wives cook in Faroli's magic oven; Emeric and Fredrik are hired as its first guards.
+- **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Sir Aedan's troop is fed in the great hall; the Guardian Statue cuts down Sir Dolyn.
+- **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — A dozen landless young men are taken on to farm, hunt and rebuild for a trial season.
 - **[[036 - Faroli Chapter 18 -- Seen and Unseen|Ch. 36]]** — An invisible force guarding the roof catches the would-be thief Bug; Griffen swears William and John to secrecy when Bug vanishes from the crypt.
-- **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — The Aegis of the Hearth is cast and the first council meeting is held.
+- **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — The new magi cast the Aegis and hold the first council: Faroli will seek to join the Hibernian Tribunal, with Bollox's faerie sword as its magical token.
 - **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Wolves appear on the Calf.
 - **[[058 - Faroli Book 3 Chapter 13A&B -- Service|Ch. 58]]** — The January council meeting; Faroli's Hibernian probation begins.
 - **[[067 - Faroli Book 3, Chapter 22 -- Bug's Fate|Ch. 67]]** — Bug's body is found in the tunnels below the crypt.

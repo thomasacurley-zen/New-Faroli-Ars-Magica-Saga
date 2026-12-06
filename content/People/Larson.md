@@ -9,6 +9,6 @@ tags:
 
 ## Timeline
 
-- **[[042 - Faroli Chapter 22 -- Strangeness in Exeter|Ch. 42]]** — Supplies Davey with oats and hops.
+- **[[042 - Faroli Chapter 22 -- Strangeness in Exeter|Ch. 42]]** — Davey's friend in Exeter; sells him oats and rye on credit and sends him to Grady for hops.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*
