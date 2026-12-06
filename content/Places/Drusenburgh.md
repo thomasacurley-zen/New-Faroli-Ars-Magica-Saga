@@ -16,5 +16,6 @@ Covenant in northern Mercia, sliding toward winter status until a few young magi
 - **[[010 - Drusenburgh Chronicles, Chapters 12A and 12B|Ch. 10]]** — Abraxas swears fealty to the new Earl; on his return [[Quintus]] has been killed by [[Barret]], transformed into an ogre.
 - **[[012 - Drusenburgh Chronicles, Chapter 14A|Ch. 12]]** — Churchmen question Abraxas's Christianity and Drusenburgh's title to Wexford; Abraxas sends to [[Rosalba]] for help.
 - **[[013 - Drusenburgh Chronicles, Chapter 14B|Ch. 13]]** — [[Flynn]] arrives; Abraxas makes [[Sir Richard]] castellan and prepares to leave.
+- **[[025 - Faroli Chapter 7 -- Meanwhile, at Drusenburgh|Ch. 25]]** — Left in Wyclif's keeping; the troupe of entertainers and Nedd and Oswald arrive; the household inclines to follow Shawley to Eire.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

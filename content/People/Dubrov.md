@@ -6,6 +6,10 @@ tags:
 
 *Companion.*
 
+## Timeline
+
+- **[[028 - Faroli Chapter 10A&B -- Finding Bodies at St. Evan's|Ch. 28]]** — Warns the gem is trouble.
+
 ## Background
 
 *From the character sheet and the troupe's notes.*

@@ -12,6 +12,9 @@ Long-serving grog of [[Faroli]], best friend of [[Emeric]]; keen-eyed but dull-e
 
 ## Timeline
 
+- **[[016 - Chapter 1 of Book 2, wherein some magics endure while others expire, neither to everybody's satisfaction|Ch. 16]]** — Hired in York by Ashworth; spots their pursuer and helps a shepherd rescue his sheep.
+- **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Arranges lodging at the Drunken Tuna in Chester and tells the tale to Roland.
+- **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Helps Hotch find a cure for the plague.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Finds a former crewman of [[Captain Davey]] in [[Castletown]] and helps trace Davey to [[Bruges]].
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Prepares fire arrows against the Danes; shoots defenders at [[Castle Leòdamas]].
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Lands two arrows on the griffon.

@@ -14,4 +14,8 @@ tags:
 
 *Deceased.*
 
+## Timeline
+
+- **[[028 - Faroli Chapter 10A&B -- Finding Bodies at St. Evan's|Ch. 28]]** — Crushed under the church wall by Rostov's spell; the Glowing Red Gem is found on him.
+
 *Every chapter that mentions this page is listed under **Backlinks** below.*

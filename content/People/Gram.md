@@ -20,5 +20,13 @@ Apprentice at [[Rileh]], a baker's son taken in exchange for healing his mother;
 - **[[007 - Apprenticeship Hell Chronicles, Chapter 9|Ch. 7]]** — Pushes back the fog, commands a ghost with _Aura of Rightful Authority_, and steels Randall to save him from the stone floor; tears out a page whose ink never faded.
 - **[[011 - Apprenticeship Hell Chronicles, Chapter 13|Ch. 11]]** — Returns the old woman's spectacles; she whispers her name to him.
 - **[[014 - Drusenburgh and Apprenticeship Hell Chronicles, Chapter 15A|Ch. 14]]** — At the Queen's court strikes a new bargain so nobody is hurt; the Queen calls him 'friend'.
+- **[[017 - Faroli Chapter 2 (Book Two, Sequel to Apprenticeship Hell - Drusenburgh)|Ch. 17]]** — Floats Galen up to gather eggs, shapes a stone bowl and lures a rabbit for food.
+- **[[018 - Faroli Chapter 3|Ch. 18]]** — Bargains in [[Axebridge]], vastly overpaying.
+- **[[019 - Faroli Chapter 4A|Ch. 19]]** — Finds Faroli's faerie aura strongest at the courtyard tree.
+- **[[022 - Faroli Chapter 4D|Ch. 22]]** — Orders and skims the 32 ledgers of Faroli's seneschals.
+- **[[027 - Faroli Chapter 9A -- Who can resist a glowing crystal|Ch. 27]]** — Resolves to investigate the silver mine for the blue crystals.
+- **[[037 - Faroli Chapter 15B -- More Oaths|Ch. 37]]** — Returns from the mine with mentem crystals and swears fealty to the king.
+- **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Now asks to be called Samuel the Learned; seasick all the way to Chester.
+- **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Becomes a magus; keenest on writing up spells for the library.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

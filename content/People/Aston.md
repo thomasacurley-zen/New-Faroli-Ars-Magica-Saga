@@ -15,5 +15,9 @@ Apprentice at [[Rileh]] with a gift for Creo Herbam; later a magus of [[Faroli]]
 - **[[005 - Apprenticeship Hell Chronicles, Chapter 7|Ch. 5]]** — Mends the broken bridge planks with magic and is made to heat the branding iron; helps choose Jurgen to be left in the woods.
 - **[[007 - Apprenticeship Hell Chronicles, Chapter 9|Ch. 7]]** — Conjures a plank bridge over the ruined keep's ditch.
 - **[[014 - Drusenburgh and Apprenticeship Hell Chronicles, Chapter 15A|Ch. 14]]** — Knocks the Queen's cup from Hotch's hand and refuses to drink, saying it is not his pledge to fulfil.
+- **[[020 - Faroli Chapter 4B|Ch. 20]]** — Finds the cistern blazing with vis.
+- **[[022 - Faroli Chapter 4D|Ch. 22]]** — Wins Roland's trust by following him about; argues constantly with Gram.
+- **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Swears fealty with Hotch and makes a rare good impression.
+- **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Gauntleted as a magus.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

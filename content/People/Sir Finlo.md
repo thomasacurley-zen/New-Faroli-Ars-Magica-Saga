@@ -14,6 +14,7 @@ Close associate of the king; open-minded and good-humoured. Was in the party tha
 
 ## Timeline
 
+- **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Takes the magi's confession of their arts calmly and helps calm Sir Aedan.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Sails [[Hotch]] north; quietly realises Hotch's magic is behind the 'miracles'.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

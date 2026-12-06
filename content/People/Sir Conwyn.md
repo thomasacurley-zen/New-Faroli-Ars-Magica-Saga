@@ -8,6 +8,10 @@ tags:
 
 *Companion.* Played by Tony.
 
+## Timeline
+
+- **[[024 - Faroli Chapter 6 -- Against the Diabolists|Ch. 24]]** — Rides to St. Evan's with the other household knights.
+
 ## Background
 
 *From the character sheet and the troupe's notes.*

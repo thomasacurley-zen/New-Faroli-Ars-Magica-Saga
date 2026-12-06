@@ -18,6 +18,11 @@ Remarkable sea captain and merchant-agent for [[Faroli]]; there is clearly more 
 
 ## Timeline
 
+- **[[023 - Faroli Chapter 5 -- Wrath of the Lord of Shadows and Thorns|Ch. 23]]** — Washes up at the Lord of Shadows and Thorns' court with Flynn and Bollox and bargains for the apples and cloth.
+- **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Sails the magi to Chester in a patched-together ship.
+- **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Catches the plague.
+- **[[042 - Faroli Chapter 22 -- Strangeness in Exeter|Ch. 42]]** — Sails to Exeter for grain; makes a frog return his stolen tooth.
+- **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Arranges dancing girls Bernice and Helen; takes on Turnip as a follower.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Missing since late autumn 1002: a storm and Nehalennia's summons bound him to restore her defaced shrine at Bruges, which consumed his profits. [[Griffen]] finds him in spring 1005 and helps finish the temple.
 
 ## Background

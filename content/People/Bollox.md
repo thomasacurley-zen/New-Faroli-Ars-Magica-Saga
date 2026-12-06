@@ -17,6 +17,7 @@ tags:
 ## Timeline
 
 - **[[013 - Drusenburgh Chronicles, Chapter 14B|Ch. 13]]** — Drives Flynn's cart to Drusenburgh and learns cards from Wyclif.
+- **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Carries a large sword that draws the Lady's attention.
 
 ## Background
 

@@ -10,4 +10,9 @@ tags:
 <!-- portraits -->
 <img src="https://cf.geekdo-images.com/YPG4MiJMxb8VBOKp7IsGhg__medium/img/u0f08Z842d3RkcOPX255dyeu2P8=/fit-in/500x500/filters:no_upscale(" alt="Old Hewitt" width="260">
 
+## Timeline
+
+- **[[034 - Faroli Chapter 16 -- Oaths Violated|Ch. 34]]** — Guides Constantine to the Parrett marshes.
+- **[[035 - Faroli Chapter 17 -- The Code Enforced|Ch. 35]]** — Accompanies the hunt for Elthradur.
+
 *Every chapter that mentions this page is listed under **Backlinks** below.*

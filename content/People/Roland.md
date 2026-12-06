@@ -10,6 +10,13 @@ tags:
 
 *Grog of [[Faroli]].*
 
+Wild-haired hermit living in the ruined hamlet on the [[Calf of Man]], who scares visitors from Douglas and shows newcomers around. He is in fact the hereditary Gatekeeper of Faroli, sworn to keep it for new magi, and wears the [[Gatekeeper's Badge]].
+
+## Timeline
+
+- **[[019 - Faroli Chapter 4A|Ch. 19]]** — Shows the apprentices the island, its standing stones and the jetty, and mentions the griffin.
+- **[[022 - Faroli Chapter 4D|Ch. 22]]** — Opens the gate, delivers Rhodour's message, and moves into Faroli as Gatekeeper. Has two sons on the Isle of Man, [[Geoffrey]] the smith and [[Allister]] the shepherd.
+
 ## Background
 
 *From the character sheet and the troupe's notes.*

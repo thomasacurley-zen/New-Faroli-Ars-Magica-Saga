@@ -20,6 +20,14 @@ Young magus of [[Faroli]] who emphasizes Aquam. His sigil shows as monochrome fl
 - **[[004 - Apprenticeship Hell Chronicles, Chapter 6|Ch. 4]]** — Tracks the 'missing days' with Randall; helps loot [[Kennard]]'s lab.
 - **[[005 - Apprenticeship Hell Chronicles, Chapter 7|Ch. 5]]** — With Master Dunrich in the faerie wood he spends a night with a dryad, then is forced to cut down her tree; keeps a twig from it.
 - **[[014 - Drusenburgh and Apprenticeship Hell Chronicles, Chapter 15A|Ch. 14]]** — Drinks from the Queen's cup at his gauntlet; [[Derlith]] is turned to dust when he drinks in turn.
+- **[[017 - Faroli Chapter 2 (Book Two, Sequel to Apprenticeship Hell - Drusenburgh)|Ch. 17]]** — Blasts a charging boar with _Mighty Torrent of Water_.
+- **[[018 - Faroli Chapter 3|Ch. 18]]** — Breaks his arm in the shipwreck.
+- **[[022 - Faroli Chapter 4D|Ch. 22]]** — Takes a ground-floor room while his arm heals.
+- **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Trails a strange magus who is repelled from Faroli's roof and leaves people with false memories of an old friend.
+- **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Negotiates fealty to King Ragnall at ten days' military service a year per wizard.
+- **[[038 - Faroli Chapter 19 -- There and back Again|Ch. 38]]** — Joins the reeve's search, finds a patchy faerie regio and gets the searchers out; befriends Brother Cedric.
+- **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Finds a cure for the plague in Chester and burns a knight watching their window.
+- **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Gauntleted first by Flynn's spontaneous-spell test.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Spends his season of service with [[Ragnall mac Gofraid|King Ragnall]]'s campaign in the northern isles. Speeds their ship past Danish raiders, sets a pursuer's sail alight, rots a rebel's door, exposes a forged royal seal, and turns the keep of [[Castle Leòdamas]] to dust, ending the war.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Proposes repeatedly re-borrowing the silver owed to [[Dael Kalash-Ned]] so repayment always stays years away.
 

@@ -10,6 +10,11 @@ tags:
 <!-- portraits -->
 <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXeK_R5lV0lory_W9N48EU5mUr22Y1lm92J81-0zRNshWv9_D3frAz4fuacIqmHb391wW3wsyiYZ-ke3p-W3bsVnqFPnC4HLVa25N8RF0OXuHsLPeRMUz7xIkqDDjKCraK2-YJLlAA?key=bizPvT6eyNia644-4oLPJw" alt="The Lord of Shadows and Thorns" width="260"> ![[portrait-the-lord-of-shadows-and-thorns-1.png|260]]
 
-Faerie lord; source of the wondrous apples and cloth that [[Captain Davey]] trades.
+Faerie lord; source of the wondrous apples and cloth that [[Captain Davey]] trades. His court lies on or near the Isle of Man.
+
+## Timeline
+
+- **[[023 - Faroli Chapter 5 -- Wrath of the Lord of Shadows and Thorns|Ch. 23]]** — Punishes Flynn for returning years late by hunting him as a hare twenty times, then binds him to yearly tribute; Captain Davey turns it into a trade of grain for faerie apples and cloth.
+- **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Shown to have lied about the goods; forfeits the dancing girls and accepts two dancing men a year from now on.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

@@ -15,6 +15,11 @@ Magus of [[Faroli]] with a talent for Terram magic. Played by Mike.
 - **[[004 - Apprenticeship Hell Chronicles, Chapter 6|Ch. 4]]** — Excels at magic and is punished for trying to hide it; helps loot [[Kennard]]'s lab.
 - **[[011 - Apprenticeship Hell Chronicles, Chapter 13|Ch. 11]]** — Takes Randall's place in the gauntlet.
 - **[[014 - Drusenburgh and Apprenticeship Hell Chronicles, Chapter 15A|Ch. 14]]** — Refuses, like Aston, to drink from the Queen's cup.
+- **[[017 - Faroli Chapter 2 (Book Two, Sequel to Apprenticeship Hell - Drusenburgh)|Ch. 17]]** — Organises the first camp and finishes the boar.
+- **[[018 - Faroli Chapter 3|Ch. 18]]** — Sees Flynn slip off at night to mend the boat.
+- **[[036 - Faroli Chapter 18 -- Seen and Unseen|Ch. 36]]** — Left in charge of Faroli; deals with the struggling royal ship and the runaway serfs.
+- **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Finds the buried box disturbed and struggles to reseal it.
+- **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Falls ill with the plague in Chester.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — As Disceptator, harvests the Auram vis and the giant mushrooms on the [[Calf of Man]] (Midsummer 1004). In Spring 1005 he sails to [[Bruges]] to find [[Captain Davey]] and uses Terram magic to rebuild the shrine of [[Nehalennia]] seamlessly.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Reports that most of Davey's trading profit was spent; tries a ward and _Demon's Eternal Oblivion_ against the rampaging griffon.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Leads the trip to harvest Auram vis at [[South Barrule]]; a botched silver scraper and the wind's effect on him lose the whole year's harvest.

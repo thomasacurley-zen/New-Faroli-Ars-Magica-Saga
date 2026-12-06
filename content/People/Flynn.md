@@ -18,6 +18,13 @@ Tiny, hunchbacked, one-eyed Irish magus with wild red hair and a golden eye, usu
 - **[[013 - Drusenburgh Chronicles, Chapter 14B|Ch. 13]]** — Arrives at Drusenburgh looking for Quintus and wine, and suggests fleeing to an abandoned covenant on a western island.
 - **[[014 - Drusenburgh and Apprenticeship Hell Chronicles, Chapter 15A|Ch. 14]]** — Found at the Queen's court; leads the apprentices out of faerie.
 - **[[015 - Drusenburgh and Apprenticeship Hell, Chapter 15B|Ch. 15]]** — Bargains a gnome out of [[Jalen|Galen]] with his pipe.
+- **[[017 - Faroli Chapter 2 (Book Two, Sequel to Apprenticeship Hell - Drusenburgh)|Ch. 17]]** — Leads the apprentices out of faerie, explains their position outside the Order, and insists he is not their master; plans to re-found [[Faroli]].
+- **[[018 - Faroli Chapter 3|Ch. 18]]** — Hires a damaged fishing boat at [[Chester]] and secretly mends it overnight; struck by the boom and lost when the boat capsizes in a storm that seems to whisper to him.
+- **[[023 - Faroli Chapter 5 -- Wrath of the Lord of Shadows and Thorns|Ch. 23]]** — Hunted as a hare by the Lord of Shadows and Thorns' hounds for breaking his promise to return; agrees to years of tribute.
+- **[[029 - Faroli Chapter 11 -- Flynn's Quest in Eire|Ch. 29]]** — Travels Eire for vis, tribunal support for Faroli and dancing girls; trades at Cliffheart, pays a faerie circle and reaches Dublin.
+- **[[043 - Faroli Chapter 23 -- Where's Flynn Been All This Time|Ch. 43]]** — Follows Morgana's crow Corvus, lays Aldrich's ghost to rest, collects Callianassa's debt and finds an invisible gem.
+- **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Makes salt to pay for the grain and delivers it with two dancing girls to the Lord of Shadows and Thorns.
+- **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Adopts the apprentices just long enough to gauntlet them, casts the Aegis and opens the first council.
 
 ## Background
 

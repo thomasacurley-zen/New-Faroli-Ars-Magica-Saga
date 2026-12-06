@@ -10,4 +10,8 @@ tags:
 <!-- portraits -->
 <img src="https://cf.geekdo-images.com/gYyH_hOncPzRxhvfRaJLKw__medium/img/GhCsu9uzVw56zg_jIgPswuzQhT0=/fit-in/500x500/filters:no_upscale(" alt="Father Shawley" width="260">
 
+## Timeline
+
+- **[[025 - Faroli Chapter 7 -- Meanwhile, at Drusenburgh|Ch. 25]]** — Comes seeking the wolfhound, fights beside the grogs, and invites them to take the dog home to Eire.
+
 *Every chapter that mentions this page is listed under **Backlinks** below.*
