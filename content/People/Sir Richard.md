@@ -24,8 +24,12 @@ Dispossessed knight who has sworn allegiance to [[Faroli]] and is its Captain of
 - **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Explains he serves the young magi, swaps war stories with Sir Aedan, and drags Sir Dolyn off the landing.
 - **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Strikes a trial-season bargain with a dozen landless peasants who come to work the Calf; escorts Hotch and Aston to the king.
 - **[[038 - Faroli Chapter 19 -- There and back Again|Ch. 38]]** — Notices the runaways' tracks vanish just after they turn to look back; vanishes into the regio with Brother Cedric and is later rescued.
-- **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Arrested by the king over the burned toll tower.
-- **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Returns to Darkstone with the magi.
+- **[[046 - Faroli Book 3 Chapter 1 -- Behind the Waterfall|Ch. 46]]** — Furious when Roland takes his Captain's Badge to the vault.
+- **[[062 - Faroli Book 3, Chapter 17 -- Held|Ch. 62]]** — Passes Sir Osbern's burned toll tower on the way to Castletown to have his helmet mended; defends Faroli's name in the taverns; summoned by King Ragnall and held 'as a guest' under guard while the burning is investigated, he signals Bjorn to fetch help.
+- **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Held at the king's castle while Isolda, Griffen and Flynn come to answer the charge; Constable Craig finds the witnesses' stories don't match.
+- **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — Pinned by the giant spider's web, he hacks it apart twice with Emeric's help and Ishaq's flaming blade.
+- **[[069 - Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark|Ch. 69]]** — Wears his new surcoat with the Faroli griffon and talks the bishop's guards into letting the magi see Jonny.
+- **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Follows Jalen into the cairn's regio — 'it's basically our job'.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Clears the grogs with the guard captain of [[Castletown]] (an old acquaintance) and learns of the [[Riverman]].
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Joins [[Hotch]] in the north; gets drunk in [[Belfast]]; covers Hotch with a testudo at [[Castle Leòdamas]].
 

@@ -13,6 +13,6 @@ tags:
 
 ## Timeline
 
-- **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — Met in the catacombs below the crypt.
+- **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — Cyr's undying apprentice, killed in an accident a century ago and brought back by his master; dead, glowing-eyed and weary, he wakes in his sanctum below the crypt, mistakes Ishaq for Rhodour, and talks with the magi before sinking back into his struggle.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

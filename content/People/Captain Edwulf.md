@@ -10,6 +10,6 @@ tags:
 
 ## Timeline
 
-- **[[062 - Faroli Book 3, Chapter 17 -- Held|Ch. 62]]** — Carries the king's silver past the Calf; faces in the water hold the ship back.
+- **[[062 - Faroli Book 3, Chapter 17 -- Held|Ch. 62]]** — Master of the king's finest ship, carrying secret silver from Castletown to Peel; hundreds of leering faces in the water and a monstrous wave try to stop the ship off the Calf.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

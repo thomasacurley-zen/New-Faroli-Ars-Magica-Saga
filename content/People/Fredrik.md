@@ -16,6 +16,12 @@ Long-serving grog of [[Faroli]], best friend of [[Emeric]]; keen-eyed but dull-e
 - **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Hired with Emeric after showing his archery on a seagull; the courtyard brownie pokes him.
 - **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Finds lodging at the Drunken Tuna in Chester, sees a tall man who seems to command the rats, and gets a map of the way north from the traders.
 - **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Spots Osbert as a fraud, tells Eadric about the man made of rats, and watches Hotch burn the rat-creatures.
+- **[[046 - Faroli Book 3 Chapter 1 -- Behind the Waterfall|Ch. 46]]** — Tells a new grog about the vault trips, mishearing most of it.
+- **[[049 - Faroli Book 3 Chapter 4 -- Pig Trouble|Ch. 49]]** — Chases a vanishing grass-charm girl in the fields, calls up the giant boar with his pig-call, and lands the arrows that bring it down.
+- **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Tracks the wolf until its prints simply end.
+- **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Spots the guards leaving the cellar door so Hotch can slip in to see the bell.
+- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Snipes from the Graeg wall, felling more defenders than he can count.
+- **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Spots Jonny's charred cask and melted knife at the cairn.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Finds a former crewman of [[Captain Davey]] in [[Castletown]] and helps trace Davey to [[Bruges]].
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Prepares fire arrows against the Danes; shoots defenders at [[Castle Leòdamas]].
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Lands two arrows on the griffon.

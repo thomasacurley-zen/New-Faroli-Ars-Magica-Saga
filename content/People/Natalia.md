@@ -14,7 +14,8 @@ Archer of [[Faroli]], abandoned as a young orphan and raised by faerie powers. S
 
 ## Timeline
 
-- **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — A tiny faerie sent by the Maid of Withering Winds leads her, Lester and Aed into the woods, where they kill the hunter Malachi.
+- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Shoots a huge bat that dissolves into mist and burns her arrow; senses malevolence from the great fir at Durenmar that vanishes when she gets close.
+- **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — Zalaf, a tiny faerie, gives her a sliver that lets her understand others and invites her to the Maid of Withering Winds, who once sent her the yew longbow she grew up with. She leads Lester and Aed through the cliff into the Maid's realm and shoots dead the werewolf hunter Malachi as he goes for the giant geese's golden eggs.
 - **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — Finds a bear asleep beneath the courtyard oak.
 - **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Bargains with the sea queen for John's life and takes a trident from the rocks.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Spots the [[Riverman]] watching from a back booth in [[Castletown]].

@@ -10,6 +10,10 @@ tags:
 
 *Grog of [[Faroli]].*
 
+## Timeline
+
+- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Jewish translator from Damascus travelling with Ishaq; convinces the caravan of Seros's guilt and charms a gate guard.
+
 ## Background
 
 *From the character sheet and the troupe's notes.*

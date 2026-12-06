@@ -20,6 +20,7 @@ Ferryman between the [[Isle of Man]] and [[Faroli]] on the [[Calf of Man]]. A sa
 - **[[027 - Faroli Chapter 9A -- Who can resist a glowing crystal|Ch. 27]]** — Rows Gram's party across to the Isle of Man in his repaired boat.
 - **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Runs ahead to warn of Sir Aedan's troop.
 - **[[036 - Faroli Chapter 18 -- Seen and Unseen|Ch. 36]]** — Sees the king's ship held back in the sound; throws back fish with his grandmother's charm and a mermaid surfaces.
+- **[[049 - Faroli Book 3 Chapter 4 -- Pig Trouble|Ch. 49]]** — Fails to warn of visitors, then leaves Crispin waiting four hours for the ferry.
 - **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Taken by the sea folk and returned through Nat's bargain.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Asks for a bigger boat and help; gets [[Keelan]] as apprentice. The overloaded ferry runs aground.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Says he has not seen [[Laisren]].

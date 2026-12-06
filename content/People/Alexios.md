@@ -12,8 +12,10 @@ tags:
 
 ## Timeline
 
-- **[[059 - Faroli Book 3, Chapter 14 -- Crates|Ch. 59]]** — Takes the smuggler's job.
-- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Storms the Graeg keep with Flynn.
+- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Byzantine ex-soldier escorting Ishaq; sleepwalks under the influence of an ancient malice.
+- **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Ignites the oil under the lead wolf with his flaming poleaxe, turning it into a fireball.
+- **[[059 - Faroli Book 3, Chapter 14 -- Crates|Ch. 59]]** — Takes the smuggler's job in Port Soderick.
+- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — First through the breach in the Graeg wall; storms the defenders with Flynn.
 - **[[087 - Faroli Book 4, Chapter 15 -- Lezayre|Ch. 87]]** — Raised to sergeant; kills black dogs at Lezayre.
 - **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — Slays the Cregneash buggane with his poleaxe.
 

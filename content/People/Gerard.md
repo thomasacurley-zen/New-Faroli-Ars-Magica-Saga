@@ -12,10 +12,12 @@ tags:
 
 ## Timeline
 
-- **[[060 - Faroli Book 3 Chapter 15 -- Old Faerie Bridge|Ch. 60]]** — Crosses the Old Faerie Bridge with Hotch.
-- **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Rides out of the keep with Hotch.
-- **[[064 - Faroli Book 3, Chapter 19 -- Pursued|Ch. 64]]** — Dragged from his horse at St. Runius's gate.
-- **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Pulls through thanks to Hotch's magic.
+- **[[060 - Faroli Book 3 Chapter 15 -- Old Faerie Bridge|Ch. 60]]** — Former gem merchant turned grog; clumsily alerts the savages in the regio but talks them into dropping their weapons.
+- **[[061 - Faroli Book 3, Chapter 16 -- Of Farms and Felines|Ch. 61]]** — Charms a young lady at the abbey (at the cost of a few coins) and bargains for passage to Douglas.
+- **[[062 - Faroli Book 3, Chapter 17 -- Held|Ch. 62]]** — Held fast by two of Sir Dolrich's men and taken prisoner.
+- **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Talks the captors into tending Crispin, beats two guards with a cask, bowls over the door guard, and rides out with Hotch on a stolen horse.
+- **[[064 - Faroli Book 3, Chapter 19 -- Pursued|Ch. 64]]** — Rides for St. Runius's Abbey with the unconscious Hotch, pursued by a great wolf and men on foot; dragged from the horse a stone's throw from the gate and gravely wounded as the abbey's people rush out.
+- **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Near death in St. Runius's infirmary, he rouses at sunset thanks to Hotch's healing magic and will need months to recover.
 
 ## Background
 

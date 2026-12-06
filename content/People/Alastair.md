@@ -12,9 +12,11 @@ Companion of [[Faroli]] (formerly one of its grogs) who commands the guard when 
 
 ## Timeline
 
-- **[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Ch. 51]]** — Crosses the gorge with the other Blackthorn grogs.
-- **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Leaves Blackthorn for Faroli.
-- **[[054 - Faroli Book 3 Chapter 9A&B -- Darkstone|Ch. 54]]** — Now Faroli's trainer of the guard.
+- **[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Ch. 51]]** — Kills a sea cat on the faerie shore; champions the accused Lady Aalin and Sir Pheric in trial by combat against Sanctan and impresses him, though the pair are still thrown from the cliffs.
+- **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Comes to Faroli with the other ex-Blackthorn grogs after helping capture a griffon.
+- **[[054 - Faroli Book 3 Chapter 9A&B -- Darkstone|Ch. 54]]** — Now Faroli's trainer of the guard; gathers news in Carlisle's dialect.
+- **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Climbs the stair to nowhere to check for a door and is mobbed by ravens.
+- **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Greets Aemelia's red-haired shield grog in highland fashion.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Furious when four grogs slip off to [[Onchan]]; hands out punishment duties. Commands the spear line against the griffon.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Has farmers search for the missing [[Laisren]].
 

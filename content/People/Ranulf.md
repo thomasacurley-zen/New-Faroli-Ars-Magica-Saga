@@ -12,6 +12,8 @@ tags:
 
 ## Timeline
 
+- **[[055 - Faroli Book 3, Chapter 10 -- Before the Storm|Ch. 55]]** — Drunken but gifted scribe and illuminator hired by Davey in Bruges after drawing Sven as a monkey eating an apple.
+- **[[071 - Faroli Book 3, Chapter 26 -- Resolved|Ch. 71]]** — Watches nervously from the bindery as the stone imp is let back in.
 - **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Found to be drawing jugs of wine that become real.
 
 ## Background

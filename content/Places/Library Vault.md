@@ -8,7 +8,7 @@ tags:
 
 ## Timeline
 
-- **[[046 - Faroli Book 3 Chapter 1 -- Behind the Waterfall|Ch. 46]]** — Found behind the waterfall beneath Mount Dauby at the September full moon; the magi bring out a first haul of books.
-- **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — The magi return to plunder it; Aston is trapped inside until the following June.
+- **[[046 - Faroli Book 3 Chapter 1 -- Behind the Waterfall|Ch. 46]]** — Its doors appear behind the waterfall at the head of the Claimew at the January full moon (September proved wrong). Rhodour's talking statue explains the three badges; at the February full moon they open the inner door, find a history of Faroli, and Jalen floats across a silent, dark chasm to bring back a chest of books. Only those who entered the first time can see the doors.
+- **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — The magi bridge the chasm with conjured posts and find the endless, shifting Library and its Librarian, who fetches books by title. Aston wanders off and is lost inside; a book sends Jalen into Twilight; Griffen glimpses the five-sided Elemental Forges. They learn no time passes inside while the doors are gone.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

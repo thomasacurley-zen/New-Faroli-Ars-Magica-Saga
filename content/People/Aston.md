@@ -21,7 +21,9 @@ Apprentice at [[Rileh]] with a gift for Creo Herbam; later a magus of [[Faroli]]
 - **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Tracks the griffon to its lair; on the road north he kills two giant yellow-green frogs and takes animal-vis stones from them; swears fealty to King Ragnall and makes a rare good impression.
 - **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Makes the grass grow back over the reburied box.
 - **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Gauntleted by conjuring a wooden griffon; proposes two seasons of covenant service a year.
-- **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — Builds a bridge over the vault's chasm; trapped inside until June, when he walks out asking how long it was.
-- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Tries to show his kitten to Lester, who charms it at once.
+- **[[046 - Faroli Book 3 Chapter 1 -- Behind the Waterfall|Ch. 46]]** — Works out that a quill in the ledgers is the Seneschal's Badge; tries and fails to conjure a bridge over the vault's chasm.
+- **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — Steps through an arch in the vault library and is lost among its rooms; finds his way out at the June full moon, thinking he has learned the library's trick, and asks how long it was this time.
+- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — His kitten flees him until Lester calms it and hands it back purring.
+- **[[058 - Faroli Book 3 Chapter 13A&B -- Service|Ch. 58]]** — Complains about John bringing visitors over unannounced; takes on making a warning bell as his service.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

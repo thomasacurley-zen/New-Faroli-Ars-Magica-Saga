@@ -19,6 +19,9 @@ Wild-haired hermit living in the ruined hamlet on the [[Calf of Man]], who scare
 - **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Reveals that his Gatekeeper's Badge lets him pass the Guardian Statue; presents Emeric and Fredrik to the apprentices.
 - **[[027 - Faroli Chapter 9A -- Who can resist a glowing crystal|Ch. 27]]** — Interprets for Fergus, then joins the party at the Rusty Nail and asks Mick straight out about the crystal.
 - **[[036 - Faroli Chapter 18 -- Seen and Unseen|Ch. 36]]** — Locks Faroli's gate, which only he can open, and helps question Bug.
+- **[[046 - Faroli Book 3 Chapter 1 -- Behind the Waterfall|Ch. 46]]** — Guides the magi up the Claimew and opens the vault's first door with the Gatekeeper's and Captain's badges.
+- **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Arrives with Leofric, Emeric and Fredrik in answer to Hotch's call and cows the abbey's guards.
+- **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Hits the wild griffon with a thrown knife and grabs a foreleg.
 
 ## Background
 

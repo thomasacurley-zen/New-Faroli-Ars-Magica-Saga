@@ -12,8 +12,13 @@ Grog in charge of the [[Faroli]] grogs on the Sgoagh hunt; [[Jalen]]'s shield gr
 
 ## Timeline
 
-- **[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Ch. 51]]** — Crosses the gorge, wins Sanctan's drinking contest and a golden torc.
-- **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Arrives at Faroli and fights its griffon.
+- **[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Ch. 51]]** — Hides his fear of dark forests; wins Sanctan's crow-throwing and, by downing a whole barrel of ale, the overall contest and a golden torc; overhears Lady Aalin planning to sacrifice the grogs as a distraction.
+- **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Joins Faroli; at Caer Lewellyn he releases the fire elemental Durus bound there, saying he came from Blackthorn. In a recovered memory he and Eric ran down fleeing men for Durus in 998.
+- **[[054 - Faroli Book 3 Chapter 9A&B -- Darkstone|Ch. 54]]** — Notices that flames brought into Darkstone's hall always go out.
+- **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Reads the burned tower: the fire began at the top and the west door was opened after the fire; at court he refuses to leave Griffen's side.
+- **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Comes to St. Runius's to guard Hotch.
+- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Reads the keep's rubble-filled walls and forces the doorway open with Emeric.
+- **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Grapples the wild griffon and ties its legs with maypole ribbons.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Spots [[Sgoagh]]'s trail, clashes with [[Connla]], and hits the wyrm with a thrown axe and his sword.
 
 ## Background

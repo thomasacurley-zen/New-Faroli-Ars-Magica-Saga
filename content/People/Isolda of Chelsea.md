@@ -14,8 +14,15 @@ Member of the [[Faroli]] household who understands polite society. Carries the e
 
 ## Timeline
 
-- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Becomes Faroli's steward and hires Lester at the Castletown fair.
-- **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Rouses the magi with news of Sir Richard's arrest.
+- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — New steward of Faroli; at the Castletown fair she invites the animal trainer Lester to visit, and is mortified when guests are not offered hospitality.
+- **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Scolds Crispin for not offering the messenger hospitality.
+- **[[058 - Faroli Book 3 Chapter 13A&B -- Service|Ch. 58]]** — Proposes posting a grog with John at the pier; has arranged trade of mutton and wool for the covenant's needs.
+- **[[059 - Faroli Book 3, Chapter 14 -- Crates|Ch. 59]]** — Attends Epiphany services at Port Soderick while the grogs, unknown to her, smuggle crates for Rhyddech.
+- **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Rouses the magi with news of Sir Richard's arrest and goes to the king's court to speak for Faroli, charming Sir Aedan and pointing out that none of the magi wear robes.
+- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Arranges, unasked, a ship to carry the rescue party to Port Groudie.
+- **[[067 - Faroli Book 3, Chapter 22 -- Bug's Fate|Ch. 67]]** — Wants to hire live-in staff; learns from the cook Deirdriu of moaning near the lower quarters and tells Jalen; copies Hotch's letter to the king.
+- **[[069 - Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark|Ch. 69]]** — Has a ship, rations and coin ready for the sudden trip to Carlisle.
+- **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Stays out of the Beltane festivities but sends food to the farmers.
 - **[[085 - Faroli Book 4, Chapter 13 -- Ballaugh|Ch. 85]]** — Takes in the orphans Agnes, Wally and Fib.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Sets out with [[Hotch]] but returns to Faroli from [[Castletown]].
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Refers the Onchan request to [[Alastair]] and the griffon alarm to [[Ishaq bar Ishodahd|Ishaq]].

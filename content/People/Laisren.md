@@ -13,6 +13,8 @@ Grog of [[Faroli]].
 
 ## Timeline
 
+- **[[059 - Faroli Book 3, Chapter 14 -- Crates|Ch. 59]]** — Naive young grog who thinks the smuggling job is easy money; has Ratter raise a fire alarm to draw off the guards.
+- **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Reads the black ram's collar; dithers in the griffon fight before fetching rope.
 - **[[075 - Faroli, Book 4, Chapter 3 -- For Angus|Ch. 75]]** — Goes to Ireland for Anghus.
 - **[[082 - Faroli Book 4, Chapter 10 -- The Lady of Red Roses and the False Knight|Ch. 82]]** — Kisses the Lady of Red Roses, waking Jalen.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Goes missing in early autumn 1005; [[John]] insists he did not ferry him.

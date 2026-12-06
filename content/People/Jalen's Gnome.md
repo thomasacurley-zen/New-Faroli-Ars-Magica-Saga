@@ -11,4 +11,8 @@ tags:
 
 Red-capped gnome who held [[Jalen|Galen]] captive and claims him as 'his'; Galen leaves him a share of food.
 
+## Timeline
+
+- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Senses all of Flynn's traps and melts into a crack in the floor to escape one.
+
 *Every chapter that mentions this page is listed under **Backlinks** below.*

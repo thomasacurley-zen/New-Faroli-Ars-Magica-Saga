@@ -16,9 +16,12 @@ Grog of [[Faroli]] formerly called Ratter, a nickname he has asked people to dro
 
 ## Timeline
 
-- **[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Ch. 51]]** — Joins the old grogs' crossing.
+- **[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Ch. 51]]** — Is floated up the waterfall by Lady Aalin to lower ropes for the others.
+- **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Arrives at Faroli with the other ex-Blackthorn grogs.
 - **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Tries and fails to train the young griffon.
-- **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — Injured by the griffon.
+- **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — Injured by the griffon while the others are away, convinced he could now train it.
+- **[[059 - Faroli Book 3, Chapter 14 -- Crates|Ch. 59]]** — Fakes a fire alarm so convincingly that all the guards run to the shore, falling into the sea himself; hides from the crates' buyers, then tells the others how Lady Aalin and Sir Pheric were thrown from the cliffs.
+- **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Drunk and jealous of Lester, he abandons the gate to show off the griffon, which bolts.
 - **[[073 - Faroli Book 4, Chapter 1|Ch. 73]]** — Returns to Faroli with Hilda.
 - **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Leaves the gate to report Old Hewitt's arrival.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Joins the trip to [[Onchan]] and patches up the others; tries to tend the dying griffon.

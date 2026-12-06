@@ -20,6 +20,9 @@ tags:
 - **[[029 - Faroli Chapter 11 -- Flynn's Quest in Eire|Ch. 29]]** — Carries Flynn on his back across Eire.
 - **[[043 - Faroli Chapter 23 -- Where's Flynn Been All This Time|Ch. 43]]** — Made giant-sized by Flynn's spell to fight the phantom knight; keeps its huge sword.
 - **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Suddenly speaks eloquently, asks to be enlarged to carry the grain, and argues the contract before the faerie court.
+- **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Pricked by the thorny vines covering Caer Lewellyn.
+- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Carries the maimed Crispin out of the burning keep, enlarged to ten feet.
+- **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Shields Flynn from the wild griffon and clubs it with a log.
 - **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Slips down the worn stairs at Burroo Ned.
 
 ## Background

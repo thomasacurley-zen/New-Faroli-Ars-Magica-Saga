@@ -16,7 +16,8 @@ Grog of [[Faroli]]: a dice cheat with keen hearing and a sling, and none too bra
 
 ## Timeline
 
-- **[[069 - Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark|Ch. 69]]** — Tries to rob the Twisted Trunk in Carlisle and is shot by Duncan.
+- **[[054 - Faroli Book 3 Chapter 9A&B -- Darkstone|Ch. 54]]** — Named by Kieran as the Darkstone lad who claimed to understand the orbs' voices and the only boy brave enough to touch the cairn.
+- **[[069 - Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark|Ch. 69]]** — Tries to rob Tatiana at the Twisted Trunk in Carlisle and is shot in the thigh by Duncan; held in the bishop's cells, he is freed of a black, silencing curse by Jalen's spell and tells how he pulled a stone from the cairn above Darkstone on a dare. Griffen offers him help.
 - **[[073 - Faroli Book 4, Chapter 1|Ch. 73]]** — Griffen buys him out of his sentence to the Bishop's mines.
 - **[[075 - Faroli, Book 4, Chapter 3 -- For Angus|Ch. 75]]** — Joins the grogs' secret trip to Ireland.
 - **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Outruns the Guardian Statue to fetch Griffen.

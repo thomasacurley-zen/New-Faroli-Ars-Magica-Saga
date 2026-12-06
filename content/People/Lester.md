@@ -12,8 +12,9 @@ tags:
 
 ## Timeline
 
-- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Joins Faroli to train the griffon, which lets him scratch its head.
-- **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — Goes into the faerie woods with Nat.
+- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Animal trainer who speaks of himself in the third person; walks up to the griffon and scratches its head, then charms Aston's kitten for him.
+- **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — Speaks with beasts in the faerie realm: frees a giant snake from its old skin and pulls a thorned spear from a giant wolverine he names Cheese; his dog Talbot helps kill a smoking black wolf.
+- **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Rides the tamed griffon himself; it balks at the May Day crowd, and his whistle halts it but also calls down its wild sister.
 
 ## Background
 

@@ -10,6 +10,6 @@ tags:
 ## Timeline
 
 - **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Two-foot lackey whom the Lord keeps kicking; warns him of the Lady's coming and then swears allegiance to Davey.
-- **[[047 - Faroli Book 3 Chapter 3 -- The Tale of Turnip|Ch. 47]]** — Whatever he predicts turns up; Sven throws him overboard in a gathering storm.
+- **[[047 - Faroli Book 3 Chapter 3 -- The Tale of Turnip|Ch. 47]]** — Warns Davey the faerie lord will send agents and spots the gremlins, but everything he worries aloud about — pirates, a sea monster, a storm — then appears; Sven throws him overboard and he vanishes.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

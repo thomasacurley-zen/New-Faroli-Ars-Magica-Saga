@@ -14,6 +14,8 @@ One of [[Faroli]]'s longest-serving grogs, and a gambler.
 
 - **[[019 - Faroli Chapter 4A|Ch. 19]]** — Rings the silent gate bell.
 - **[[020 - Faroli Chapter 4B|Ch. 20]]** — Picks the lock to the seneschal's office.
+- **[[054 - Faroli Book 3 Chapter 9A&B -- Darkstone|Ch. 54]]** — Asks dice players in Carlisle about Darkstone; tests the threshold with a candle.
+- **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — On patrol, fights three black wolves whose wounds hiss from his spearpoint while griffon vultures harry them.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Wins, then loses, at dice in [[Belfast]] and storms off after a sore-loser outburst.
 
 ## Background

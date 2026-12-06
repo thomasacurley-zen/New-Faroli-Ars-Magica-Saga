@@ -17,6 +17,12 @@ Long-serving grog of [[Faroli]] with a complicated history of drinking and curse
 - **[[027 - Faroli Chapter 9A -- Who can resist a glowing crystal|Ch. 27]]** — Sells wool in Arbory as cover; a sip of ale triggers his faerie curse, which makes him bray like a donkey until dawn, and he has to leave the Rusty Nail.
 - **[[038 - Faroli Chapter 19 -- There and back Again|Ch. 38]]** — Fights off the living hair-ropes and spears two of the little men in the regio cottage.
 - **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Tends the sick at the inn.
+- **[[046 - Faroli Book 3 Chapter 1 -- Behind the Waterfall|Ch. 46]]** — Falls asleep holding the vault door, which closes and sets Rhodour's statue talking.
+- **[[049 - Faroli Book 3 Chapter 4 -- Pig Trouble|Ch. 49]]** — Finishes off the giant boar.
+- **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Comes to St. Runius's with the reinforcements.
+- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Spears the doorway's defender past Leofric and gets the horses for Crispin.
+- **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — Spears the undead spider; the magical lantern he carried vanishes.
+- **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Breaks his usual abstinence to drink at Darkstone.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Works the taverns of [[Castletown]] and helps trail the Riverman's courier.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Keeps the [[Belfast]] tavern friendly and nurses one cup all night; sees the black mist leave [[Sir Eric]].
 

@@ -12,6 +12,9 @@ Grog of [[Faroli]], enormously strong; shield grog to [[Ishaq bar Ishodahd|Ishaq
 
 ## Timeline
 
+- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Macedonian freedman escorting Ishaq; catches the thief Seros in the caravan.
+- **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Strikes a raven on the stair, making the whole flock vanish, then lands an impossibly graceful fall.
+- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Wields Ishaq's flaming mace in the keep.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Kills the charging griffon on his set spear.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Drags the others out of the clinging muck of the Curragh.
 

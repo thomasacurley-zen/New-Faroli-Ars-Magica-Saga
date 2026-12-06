@@ -12,8 +12,9 @@ Grog of [[Faroli]], often on the gate.
 
 ## Timeline
 
-- **[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Ch. 51]]** — Crosses the gorge with the old grogs.
-- **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — Goes with Nat and Lester into the woods.
+- **[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Ch. 51]]** — Tries to catch fish swimming up a waterfall; his ears bleed in otherworldly places.
+- **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Resistant to mentem magic, he remembers the forgotten 998 raid on Caer Lewellyn, in which he secretly freed the captives; spots the missing stone; is badly burned by the fire elemental, and Flynn eases his pain.
+- **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — Goes with Nat and Lester into the Maid's realm; stumbles in the fight with the black wolf.
 - **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — Kills a huge lion inside Faroli by driving his sword down its throat.
 - **[[082 - Faroli Book 4, Chapter 10 -- The Lady of Red Roses and the False Knight|Ch. 82]]** — Travels with Jalen into the faerie realm.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Poses as a debtor of [[Captain Davey]] to ask around [[Castletown]].

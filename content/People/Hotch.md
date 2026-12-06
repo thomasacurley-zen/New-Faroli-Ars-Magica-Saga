@@ -30,14 +30,21 @@ Young magus of [[Faroli]] who emphasizes Aquam. His sigil shows as monochrome fl
 - **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Insists they leave at once when the hidden box near Rileh turns out to have been disturbed.
 - **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Seeks a cure in Chester: tangles the tongue of the fraud Osbert, consults Eadric, then traps and burns rat-creatures in the cellar of the Broken Teapot. At night he sets fire to a knight watching their inn, then puts the fire out; the party flees under a priest's glare.
 - **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — First to be gauntleted: raises a geyser in the courtyard shaped roughly like a griffon.
-- **[[049 - Faroli Book 3 Chapter 4 -- Pig Trouble|Ch. 49]]** — Kills the giant boar troubling Talik's village and takes vis from its tusk.
-- **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Learns of certamen from Ishaq after wolves dog them on the King's Road.
-- **[[060 - Faroli Book 3 Chapter 15 -- Old Faerie Bridge|Ch. 60]]** — Crosses the Old Faerie Bridge and dreams of past rulers of the Isle.
-- **[[061 - Faroli Book 3, Chapter 16 -- Of Farms and Felines|Ch. 61]]** — Visits Rushen Abbey and befriends Flann.
-- **[[062 - Faroli Book 3, Chapter 17 -- Held|Ch. 62]]** — Seized with Gerard and Crispin in a Douglas tavern by Sir Dolrich's men.
-- **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Escapes the keep, shattering its gate with life-linked magic.
-- **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Recovers at St. Runius's Abbey and studies the story of Maughold's bell.
-- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Helps rescue Crispin from the Graeg keep.
+- **[[049 - Faroli Book 3 Chapter 4 -- Pig Trouble|Ch. 49]]** — Answers Old Isbin and Roy's plea; his water spells cannot touch a giant red-eyed boar, but a conjured log stops its charge; he takes animal vis from its tusk.
+- **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Argues to Elemyr that Hibernia should want Faroli, since that would bring Man into its tribunal.
+- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Recognizes the newly arrived Ishaq as the image of Rhodour's statue.
+- **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Lured north by a forged letter promising two books from the king's old hall at Sulby; with Ishaq fights off a pack of wolves on the King's Road, realizes the trap, and learns certamen from Ishaq.
+- **[[058 - Faroli Book 3 Chapter 13A&B -- Service|Ch. 58]]** — Assigned to survey the uncanny places of the Isle of Man with Brother Cedric's help.
+- **[[060 - Faroli Book 3 Chapter 15 -- Old Faerie Bridge|Ch. 60]]** — Begins his survey of the Isle's magical places; greets the faeries at the Old Faerie Bridge and crosses into a dreamlike regio where an old man says his rule was taken, savages say they took it and lost it, and Wulfric says the Danes took it; he wakes on the bridge.
+- **[[061 - Faroli Book 3, Chapter 16 -- Of Farms and Felines|Ch. 61]]** — Stays at Rushen Abbey and carries Brother Sylvanus's medicine to the Cintyre farm; enters the Whitestone Circle and meets the Phynnodderee, who asks to cultivate the Calf; passes respectfully through a cats' tail-biting ritual and promises the cat-woman fish; reaches St. Runius's as its bell cracks, and invites Flann to Faroli.
+- **[[062 - Faroli Book 3, Chapter 17 -- Held|Ch. 62]]** — Seized in a Douglas tavern by Sir Dolyn's nephew Sir Dolrich; bitten by an adder, he botches a spell, is knocked unconscious, and is taken.
+- **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Held bound with an iron-and-lead chain in a pagan keep, overhearing that Beltane is coming; drains the adder venom with a spell, slips his bonds in the cellar, and fights out with Gerard and Crispin, shattering the barred gate with life-linked magic before collapsing.
+- **[[064 - Faroli Book 3, Chapter 19 -- Pursued|Ch. 64]]** — Unconscious through the escape; wakes in St. Runius's infirmary.
+- **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Heals Gerard with spontaneous magic and vows vengeance on the Graegs. Meets Mother Superior Helena, Sister Ealisaid and Sister Cristory at the abbey; finds a trace of rego vis in the cloister fountain (the 'Bishop's Well') and the cracked bell in the cellar, inscribed as forged in the fires of Connor. Sets out to trace the story of Maughold and the bell.
+- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Too injured to join the rescue of Crispin; Ishaq goes as his formal second.
+- **[[067 - Faroli Book 3, Chapter 22 -- Bug's Fate|Ch. 67]]** — Writes to King Ragnall blaming Sir Dolyn's family for his abduction and the tower burning, and asks the king to restrain them.
+- **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — The magic-resistant black ram bows to him; judges Flann truthful about trying to help; receives a letter from Father Cedric; recognizes the broken knights left at the gate as Sir Dolyn and Sir Dolrich and refuses them entry through the Aegis.
+- **[[071 - Faroli Book 3, Chapter 26 -- Resolved|Ch. 71]]** — Urges killing the two Graeg knights and, after the council agrees, cuts their throats himself in the barn.
 - **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — Elected Disceptator at the 1003 council.
 - **[[077 - Faroli Book 4, Chapter 5 -- Transirē|Ch. 77]]** — Leads the trip to repair Maughold's bell.
 - **[[081 - Faroli Book 4, Chapter 9 -- The Accidentally Murderous Minstrel|Ch. 81]]** — Stops the minstrel's murderous pipe and hides it.

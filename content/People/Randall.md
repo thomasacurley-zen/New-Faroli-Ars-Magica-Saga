@@ -17,6 +17,6 @@ A woodcutter's son who was an apprentice at [[Rileh]]. Played by Jon. Later know
 - **[[004 - Apprenticeship Hell Chronicles, Chapter 6|Ch. 4]]** — Begins secretly tracking the 'missing days'; finds [[Kennard]]'s body and takes some of his things.
 - **[[007 - Apprenticeship Hell Chronicles, Chapter 9|Ch. 7]]** — In the ruined keep he is forced to cast a powerful spell to free his friends, and collapses sobbing as [[Master Dunrich]] gloats.
 - **[[011 - Apprenticeship Hell Chronicles, Chapter 13|Ch. 11]]** — Barred from the gauntlet 'because of what I did' at the keep.
-- **[[058 - Faroli Book 3 Chapter 13A&B -- Service|Ch. 58]]** — As Lupus, offers the Misthaven magi guest-right at his northern covenant; Marius greets him as Randall.
+- **[[058 - Faroli Book 3 Chapter 13A&B -- Service|Ch. 58]]** — As Lupus, a magus of a prosperous, nameless Diedne covenant in the north that guards another bound entity, he welcomes Marius warmly and lets Ogden and Edgar stay to extract vis; Marius calls him Randall.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

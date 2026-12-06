@@ -16,10 +16,14 @@ Magus of [[Faroli]]; serves as [[Disceptator]] in 1005. Works in the covenant in
 
 ## Timeline
 
-- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Arrives from the Levant chasing a curse tied to Faroli; allowed to stay a season as a guest.
-- **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Teaches Hotch certamen.
-- **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — His vulture is killed; he plans to report to his Tremere colleagues at Blackthorn.
-- **[[071 - Faroli Book 3, Chapter 26 -- Resolved|Ch. 71]]** — Loses a certamen duel to Salazar.
+- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Sent from his Levantine covenant to learn about the 'slumbering scourge' called Cyr, linked in old texts to Faroli. On the way his group drives off a vampire-like bat; at Durenmar he learns Faroli is on the Calf of Man. At Faroli the magi see he looks exactly like Rhodour's statue, and he is welcomed as a guest for a season.
+- **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Goes north with Hotch; enchants Alexios's poleaxe with flame and oils the lead wolf, which burns; explains certamen to Hotch and practises it with him.
+- **[[058 - Faroli Book 3 Chapter 13A&B -- Service|Ch. 58]]** — Agrees to scribe spells for Faroli's library; shocked to learn the magi have sworn fealty to the king.
+- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Drafts Faroli's reply to Constantine (they answer to Hibernia and he will submit to questioning himself), becomes Hotch's formal second, refuses Cernunnos's offer at the Graeg gate with his relic staff, sets the keep's great beams ablaze, and is stabbed on the stairs.
+- **[[067 - Faroli Book 3, Chapter 22 -- Bug's Fate|Ch. 67]]** — Sets up a lab at Faroli; finds Cyr's name on a tomb in the crypt and the scratches that reveal its hidden stair; questions Bug's corpse with Whispers through the Black Gate.
+- **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — Taken for Rhodour by Noctis; enchants Sir Richard's sword with flame to cut down the undead spider.
+- **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Tends the captured knights; recognizes the collared griffon vultures as Tremere spies, mourns the dead one, and resolves to check in with his House colleagues at Blackthorn.
+- **[[071 - Faroli Book 3, Chapter 26 -- Resolved|Ch. 71]]** — Keeps the knights asleep; agrees their crimes merit death; then, leaving a lock of his hair with Faroli as a pledge, goes to Blackthorn, where Salazar challenges him to certamen, wins with rego, and binds him to spy on Faroli in secret.
 - **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — Gathers vis from crystals in the mine.
 - **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Explores the Tower of Cassiris.
 - **[[084 - Faroli Book 4, Chapter 12 -- Mist and Thorns|Ch. 84]]** — Visits the Lord of Shadows and Thorns with Flynn.

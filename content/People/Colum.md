@@ -12,6 +12,6 @@ tags:
 
 ## Timeline
 
-- **[[064 - Faroli Book 3, Chapter 19 -- Pursued|Ch. 64]]** — Spots asps in the roadside firewood.
+- **[[064 - Faroli Book 3, Chapter 19 -- Pursued|Ch. 64]]** — Seasoned grog of Rector Novus, once of Blackthorn; spears several of the asps and whistles the covenant out on their return.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

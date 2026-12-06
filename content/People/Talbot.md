@@ -10,4 +10,8 @@ tags:
 
 *Grog of [[Faroli]].*
 
+## Timeline
+
+- **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — Lester's huge dog; walks upright on command and helps kill the black wolf and finish Malachi.
+
 *Every chapter that mentions this page is listed under **Backlinks** below.*

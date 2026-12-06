@@ -11,6 +11,6 @@ tags:
 
 ## Timeline
 
-- **[[059 - Faroli Book 3, Chapter 14 -- Crates|Ch. 59]]** — Hires Faroli's grogs to move crates for Blackthorn.
+- **[[059 - Faroli Book 3, Chapter 14 -- Crates|Ch. 59]]** — Notorious Manx smuggler who hires Faroli's grogs in Port Soderick to get three sealed crates out of a warehouse onto his ship, the Peace Offering, and carries them to Wales for a lady of Blackthorn.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

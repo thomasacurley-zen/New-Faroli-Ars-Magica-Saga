@@ -11,6 +11,6 @@ tags:
 
 ## Timeline
 
-- **[[069 - Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark|Ch. 69]]** — Shoots a robber at the Twisted Trunk in Carlisle.
+- **[[069 - Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark|Ch. 69]]** — Huntsman who shoots the robber Jonny Rife in the Twisted Trunk and earns a kiss from Tatiana.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

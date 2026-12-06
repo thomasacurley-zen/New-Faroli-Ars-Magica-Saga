@@ -30,7 +30,7 @@ Apprentice at [[Rileh]], a baker's son taken in exchange for healing his mother;
 - **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Now wants to be called Samuel the Learned; seasick all the way to Chester; the party visits his birth village on the way to the hidden box.
 - **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Catches the plague in Chester.
 - **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Gauntleted by putting Aston to sleep; at the council he insists no one can name enough tasks but backs writing up spells.
-- **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — Has visions of burning alive.
+- **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — Has visions of burning alive; nearly falls from the makeshift bridge; sends the Librarian away and forbids anyone to follow Aston.
 - **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Leaves for Hibernia to find books to copy.
 - **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — His severed head, sent in a box, warns the wizards to mind their own business and crumbles to dust.
 
