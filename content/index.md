@@ -4,9 +4,6 @@ title: The New Chronicles of Faroli
 
 Welcome to the players' reference for the **New Faroli Saga**, an *Ars Magica* campaign centred on the covenant of [[Faroli]] on the [[Calf of Man]]. Everything here comes from the official chronicles as posted on [RPGGeek](https://rpggeek.com/geeklist/315907/the-chronicle-of-apprenticeship-hell-the-new-farol).
 
-> [!note] Work in progress
-> All 99 chapters are here and every name is linked. Summaries and timelines on the people, places and things pages are being filled in book by book; until then, each page's **Backlinks** list shows every chapter it appears in.
-
 ## How to use it
 
 - **Search** (the box at the top, or press Ctrl+K / ⌘K) finds any name or phrase in every chapter and page.
