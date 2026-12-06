@@ -42,10 +42,12 @@ speculation. If a fact is not in a posted chapter, leave it out.
   is unclear, ask Tom.
 - "Played by" appears only on magi and companions (single-player characters), never on grogs, who
   are played by different people.
-- Portraits come from Google Drive › Ars Magica › Shared Campaign Documents › Character Art and may be
-  used even if they never appeared in a chronicle. If more than one picture exists for a person, ask Tom.
-- Tom's old Obsidian vault notes can contain details that were never in a chronicle. Don't copy them
-  onto the site without asking Tom.
+- Portraits: use the pictures in Tom's vault note for that person; if the vault has none, use the one in
+  Google Drive › Ars Magica › Shared Campaign Documents › Character Art. Portraits sit at the top of the
+  page after a `<!-- portraits -->` marker.
+- Player characters (Faroli magi, companions and the troupe's grogs) may carry a `## Background` section
+  taken from their character sheets. For anyone else, don't copy details from Tom's old vault notes that
+  never appeared in a chronicle without asking Tom.
 - Season tags (e.g. `1005-3 SUM`) are removed from the story text; they live in the chapter's
   "In this chapter" box and on the season pages.
 
