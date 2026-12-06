@@ -3,12 +3,12 @@ title: "Randall"
 aliases:
   - "Lupus"
 tags:
-  - apprentice
+  - magus
 ---
 
-*Apprentice.*
+*Magus (formerly an apprentice).*
 
-Apprentice at [[Rileh]], a woodcutter's son. Played by Jon. Later known as Lupus, the name he goes by when the Misthaven magi visit in ch. 58.
+A woodcutter's son who was an apprentice at [[Rileh]]. Played by Jon. Later known as Lupus, the name he goes by when the Misthaven magi visit in ch. 58.
 
 ## Timeline
 
