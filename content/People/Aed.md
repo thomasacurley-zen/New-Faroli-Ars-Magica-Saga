@@ -12,6 +12,8 @@ Grog of [[Faroli]], often on the gate.
 
 ## Timeline
 
+- **[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Ch. 51]]** — Crosses the gorge with the old grogs.
+- **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — Goes with Nat and Lester into the woods.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Poses as a debtor of [[Captain Davey]] to ask around [[Castletown]].
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Lets the runaway grogs out and is punished alongside them for laughing.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Goes with [[Ishaq bar Ishodahd|Ishaq]] into the [[Curragh Mooar]].

@@ -10,6 +10,11 @@ tags:
 
 *Grog of [[Faroli]].*
 
+## Timeline
+
+- **[[059 - Faroli Book 3, Chapter 14 -- Crates|Ch. 59]]** — Takes the smuggler's job.
+- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Storms the Graeg keep with Flynn.
+
 ## Background
 
 *From the character sheet and the troupe's notes.*

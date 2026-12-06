@@ -16,6 +16,9 @@ Grog of [[Faroli]] formerly called Ratter, a nickname he has asked people to dro
 
 ## Timeline
 
+- **[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Ch. 51]]** — Joins the old grogs' crossing.
+- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Tries and fails to train the young griffon.
+- **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — Injured by the griffon.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Joins the trip to [[Onchan]] and patches up the others; tries to tend the dying griffon.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Catches [[Bjorn]] on the climb to [[South Barrule]].
 

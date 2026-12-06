@@ -10,6 +10,11 @@ tags:
 
 *Companion of [[Faroli]].*
 
+## Timeline
+
+- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Joins Faroli to train the griffon, which lets him scratch its head.
+- **[[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds|Ch. 56]]** — Goes into the faerie woods with Nat.
+
 ## Background
 
 *From the character sheet and the troupe's notes.*

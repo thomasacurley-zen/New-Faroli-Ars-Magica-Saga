@@ -28,6 +28,14 @@ Young magus of [[Faroli]] who emphasizes Aquam. His sigil shows as monochrome fl
 - **[[038 - Faroli Chapter 19 -- There and back Again|Ch. 38]]** — Joins the reeve's search, finds a patchy faerie regio and gets the searchers out; befriends Brother Cedric.
 - **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Finds a cure for the plague in Chester and burns a knight watching their window.
 - **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Gauntleted first by Flynn's spontaneous-spell test.
+- **[[049 - Faroli Book 3 Chapter 4 -- Pig Trouble|Ch. 49]]** — Kills the giant boar troubling Talik's village and takes vis from its tusk.
+- **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Learns of certamen from Ishaq after wolves dog them on the King's Road.
+- **[[060 - Faroli Book 3 Chapter 15 -- Old Faerie Bridge|Ch. 60]]** — Crosses the Old Faerie Bridge and dreams of past rulers of the Isle.
+- **[[061 - Faroli Book 3, Chapter 16 -- Of Farms and Felines|Ch. 61]]** — Visits Rushen Abbey and befriends Flann.
+- **[[062 - Faroli Book 3, Chapter 17 -- Held|Ch. 62]]** — Seized with Gerard and Crispin in a Douglas tavern by Sir Dolrich's men.
+- **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Escapes the keep, shattering its gate with life-linked magic.
+- **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Recovers at St. Runius's Abbey and studies the story of Maughold's bell.
+- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Helps rescue Crispin from the Graeg keep.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Spends his season of service with [[Ragnall mac Gofraid|King Ragnall]]'s campaign in the northern isles. Speeds their ship past Danish raiders, sets a pursuer's sail alight, rots a rebel's door, exposes a forged royal seal, and turns the keep of [[Castle Leòdamas]] to dust, ending the war.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Proposes repeatedly re-borrowing the silver owed to [[Dael Kalash-Ned]] so repayment always stays years away.
 

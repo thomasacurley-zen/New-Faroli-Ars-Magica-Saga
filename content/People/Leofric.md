@@ -12,6 +12,8 @@ Grog in charge of the [[Faroli]] grogs on the Sgoagh hunt; [[Jalen]]'s shield gr
 
 ## Timeline
 
+- **[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Ch. 51]]** — Crosses the gorge, wins Sanctan's drinking contest and a golden torc.
+- **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Arrives at Faroli and fights its griffin.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Spots [[Sgoagh]]'s trail, clashes with [[Connla]], and hits the wyrm with a thrown axe and his sword.
 
 ## Background

@@ -22,6 +22,8 @@ Dispossessed knight who has sworn allegiance to [[Faroli]] and is its Captain of
 - **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Meets Sir Aedan's troop and drags Sir Dolyn clear of the statue.
 - **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Settles terms with the new peasants.
 - **[[038 - Faroli Chapter 19 -- There and back Again|Ch. 38]]** — Notices the vanishing footprints follow a look over the shoulder.
+- **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Arrested by the king over the burned toll tower.
+- **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Returns to Darkstone with the magi.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Clears the grogs with the guard captain of [[Castletown]] (an old acquaintance) and learns of the [[Riverman]].
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Joins [[Hotch]] in the north; gets drunk in [[Belfast]]; covers Hotch with a testudo at [[Castle Leòdamas]].
 

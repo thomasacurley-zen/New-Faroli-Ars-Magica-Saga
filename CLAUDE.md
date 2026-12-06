@@ -70,5 +70,5 @@ Summaries and timelines are written book by book with `tools/apply_notes.py NOTE
 
 - Book 1 (ch. 1–15): done
 - Book 2 (ch. 16–45): done
-- Book 3 (ch. 46–72): to do
+- Book 3 (ch. 46–72): done
 - Book 4 (ch. 73–94): to do (ch. 95–99 done)

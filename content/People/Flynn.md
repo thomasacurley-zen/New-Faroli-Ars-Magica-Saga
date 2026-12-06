@@ -25,6 +25,9 @@ Tiny, hunchbacked, one-eyed Irish magus with wild red hair and a golden eye, usu
 - **[[043 - Faroli Chapter 23 -- Where's Flynn Been All This Time|Ch. 43]]** — Follows Morgana's crow Corvus, lays Aldrich's ghost to rest, collects Callianassa's debt and finds an invisible gem.
 - **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Makes salt to pay for the grain and delivers it with two dancing girls to the Lord of Shadows and Thorns.
 - **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Adopts the apprentices just long enough to gauntlet them, casts the Aegis and opens the first council.
+- **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Wakes the sleepers of Caer Lewellyn, who sign for Faroli's admission.
+- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Tries to trap Jalen's gnome friend.
+- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Leads the rescue of Crispin and brings down the Graeg keep's gateway.
 
 ## Background
 

@@ -28,5 +28,7 @@ Apprentice at [[Rileh]], a baker's son taken in exchange for healing his mother;
 - **[[037 - Faroli Chapter 15B -- More Oaths|Ch. 37]]** — Returns from the mine with mentem crystals and swears fealty to the king.
 - **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Now asks to be called Samuel the Learned; seasick all the way to Chester.
 - **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — Becomes a magus; keenest on writing up spells for the library.
+- **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — Has visions of burning alive.
+- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Leaves for Hibernia to find books to copy.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

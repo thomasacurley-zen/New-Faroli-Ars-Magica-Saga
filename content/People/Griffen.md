@@ -20,6 +20,11 @@ Magus of [[Faroli]] with a talent for Terram magic. Played by Mike.
 - **[[036 - Faroli Chapter 18 -- Seen and Unseen|Ch. 36]]** — Left in charge of Faroli; deals with the struggling royal ship and the runaway serfs.
 - **[[039 - Faroli Chapter 20A -- Recovery|Ch. 39]]** — Finds the buried box disturbed and struggles to reseal it.
 - **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Falls ill with the plague in Chester.
+- **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — Has visions of earthen walls crushing him.
+- **[[054 - Faroli Book 3 Chapter 9A&B -- Darkstone|Ch. 54]]** — Goes to Darkstone with Jalen.
+- **[[067 - Faroli Book 3, Chapter 22 -- Bug's Fate|Ch. 67]]** — Had shut Bug in the crypt, from which he vanished.
+- **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — Walls off the catacombs below the crypt.
+- **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Returns to Darkstone for the solstice.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — As Disceptator, harvests the Auram vis and the giant mushrooms on the [[Calf of Man]] (Midsummer 1004). In Spring 1005 he sails to [[Bruges]] to find [[Captain Davey]] and uses Terram magic to rebuild the shrine of [[Nehalennia]] seamlessly.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Reports that most of Davey's trading profit was spent; tries a ward and _Demon's Eternal Oblivion_ against the rampaging griffon.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Leads the trip to harvest Auram vis at [[South Barrule]]; a botched silver scraper and the wind's effect on him lose the whole year's harvest.

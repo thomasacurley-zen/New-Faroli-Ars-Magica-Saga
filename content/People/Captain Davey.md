@@ -23,6 +23,8 @@ Remarkable sea captain and merchant-agent for [[Faroli]]; there is clearly more 
 - **[[041 - Faroli Chapter 20B -- Pestilence in Chester|Ch. 41]]** — Catches the plague.
 - **[[042 - Faroli Chapter 22 -- Strangeness in Exeter|Ch. 42]]** — Sails to Exeter for grain; makes a frog return his stolen tooth.
 - **[[044 - Faroli Chapter 24 -- Thorns and Ice|Ch. 44]]** — Arranges dancing girls Bernice and Helen; takes on Turnip as a follower.
+- **[[047 - Faroli Book 3 Chapter 3 -- The Tale of Turnip|Ch. 47]]** — Sells the faerie apples and cloth in Dublin.
+- **[[055 - Faroli Book 3, Chapter 10 -- Before the Storm|Ch. 55]]** — Visits a fog-bound lake island in Wales, then outruns an unnatural storm to the Thames.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Missing since late autumn 1002: a storm and Nehalennia's summons bound him to restore her defaced shrine at Bruges, which consumed his profits. [[Griffen]] finds him in spring 1005 and helps finish the temple.
 
 ## Background

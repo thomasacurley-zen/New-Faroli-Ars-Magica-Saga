@@ -12,6 +12,9 @@ Companion of [[Faroli]] (formerly one of its grogs) who commands the guard when 
 
 ## Timeline
 
+- **[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Ch. 51]]** — Crosses the gorge with the other Blackthorn grogs.
+- **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Leaves Blackthorn for Faroli.
+- **[[054 - Faroli Book 3 Chapter 9A&B -- Darkstone|Ch. 54]]** — Now Faroli's trainer of the guard.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Furious when four grogs slip off to [[Onchan]]; hands out punishment duties. Commands the spear line against the griffon.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Has farmers search for the missing [[Laisren]].
 

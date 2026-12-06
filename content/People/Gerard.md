@@ -10,6 +10,13 @@ tags:
 
 *Grog of [[Faroli]].*
 
+## Timeline
+
+- **[[060 - Faroli Book 3 Chapter 15 -- Old Faerie Bridge|Ch. 60]]** — Crosses the Old Faerie Bridge with Hotch.
+- **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Rides out of the keep with Hotch.
+- **[[064 - Faroli Book 3, Chapter 19 -- Pursued|Ch. 64]]** — Dragged from his horse at St. Runius's gate.
+- **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Pulls through thanks to Hotch's magic.
+
 ## Background
 
 *From the character sheet and the troupe's notes.*

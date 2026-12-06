@@ -11,4 +11,8 @@ tags:
 
 *Deceased.*
 
+## Timeline
+
+- **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — Met in the catacombs below the crypt.
+
 *Every chapter that mentions this page is listed under **Backlinks** below.*

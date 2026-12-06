@@ -8,7 +8,7 @@ tags:
 ---
 
 <!-- portraits -->
-<img src="https://cf.geekdo-images.com/5DHQxzuqGQQjYwPKFJGFhw__medium/img/4K2pNFkqg5vUurvHiHl8qi1W42Q=/fit-in/500x500/filters:no_upscale(" alt="Quintus" width="260">
+<img src="https://cf.geekdo-images.com/5DHQxzuqGQQjYwPKFJGFhw__medium/img/4K2pNFkqg5vUurvHiHl8qi1W42Q=/fit-in/500x500/filters:no_upscale():strip_icc()/pic7690739.jpg" alt="Quintus" width="260">
 
 Senior magus and last founding member of [[Drusenburgh]], declining in health. [[Flynn]] was once his apprentice.
 

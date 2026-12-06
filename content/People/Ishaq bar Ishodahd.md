@@ -16,6 +16,10 @@ Magus of [[Faroli]]; serves as [[Disceptator]] in 1005. Works in the covenant in
 
 ## Timeline
 
+- **[[053 - Faroli Book 3 Chapter 8 -- Peregrination|Ch. 53]]** — Arrives from the Levant chasing a curse tied to Faroli; allowed to stay a season as a guest.
+- **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Teaches Hotch certamen.
+- **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — His vulture is killed; he plans to report to his Tremere colleagues at Blackthorn.
+- **[[071 - Faroli Book 3, Chapter 26 -- Resolved|Ch. 71]]** — Loses a certamen duel to Salazar.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Asks the magi to report on their studies; grants [[John]] the ferryman a bigger boat and [[Keelan]] as an apprentice. Uses _Creeping Oil_ against the griffon, which only enrages it.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Leads the party that harvests the Corpus vis of the [[Vis Sources|Corpse Candles of Curragh]], gathering it alone while the marsh spirits overwhelm the others.
 

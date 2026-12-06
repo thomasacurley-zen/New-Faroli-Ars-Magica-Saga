@@ -12,6 +12,7 @@ Grog of [[Faroli]] with keen eyes and quick hands.
 
 ## Timeline
 
+- **[[059 - Faroli Book 3, Chapter 14 -- Crates|Ch. 59]]** — Recognizes the smuggler Rhyddech and helps carry crates to a Blackthorn lady.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Cuts a sailor's money box free in [[Port St. Mary]] (with exotic gold coins inside); spots that most of the bandits' lookouts are dummies.
 
 ## Background

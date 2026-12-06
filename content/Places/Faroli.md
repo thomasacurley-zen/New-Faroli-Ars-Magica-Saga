@@ -17,5 +17,10 @@ Spring covenant on the [[Calf of Man]], re-formed by the young magi. Its gate be
 - **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Sir Aedan's troop arrives; the Guardian Statue nearly kills Sir Dolyn.
 - **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Twelve landless peasants are taken on for a trial season.
 - **[[045 - Faroli Chapter 25 -- The First Council Meeting|Ch. 45]]** — The Aegis of the Hearth is cast and the first council meeting is held.
+- **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Wolves appear on the Calf.
+- **[[058 - Faroli Book 3 Chapter 13A&B -- Service|Ch. 58]]** — The January council meeting; Faroli's Hibernian probation begins.
+- **[[067 - Faroli Book 3, Chapter 22 -- Bug's Fate|Ch. 67]]** — Bug's body is found in the tunnels below the crypt.
+- **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — The catacombs and a sea-cave back way are found and walled off.
+- **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — At Beltane the fields are weeded and furrowed overnight.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*
