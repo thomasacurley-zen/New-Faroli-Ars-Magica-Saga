@@ -5,13 +5,16 @@ aliases:
 tags:
   - chronicle
 number: 48
+seasons:
+  - "1001-2 SPR"
+  - "1001-3 SUM"
 played:
   - "12/05/2024"
 source: https://rpggeek.com/thread/3429674/faroli-book-3-chapter-2-the-library
 ---
 
 > [!info] In this chapter
-> **Played:** 12/05/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3429674/faroli-book-3-chapter-2-the-library)
+> **Seasons:** [[1001-2 SPR]], [[1001-3 SUM]] · **Played:** 12/05/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3429674/faroli-book-3-chapter-2-the-library)
 >
 > **People:** [[Aston]], [[Emeric]], [[Fredrik]], [[Gram]], [[Griffen]], [[Jalen]], [[Rhodour]], [[Roland]], [[The Queen]], [[Vault Librarian]]
 >
