@@ -2,7 +2,7 @@
 title: The New Chronicles of Faroli
 ---
 
-Welcome to the players' reference for the **New Faroli Saga**, an *Ars Magica* campaign centred on the covenant of [[Faroli]] on the [[Calf of Man]]. Everything here comes from the official chronicles as posted on [RPGGeek](https://rpggeek.com/geeklist/315907/the-chronicle-of-apprenticeship-hell-the-new-farol).
+Welcome to the players' reference for the **New Faroli Saga**, an *Ars Magica* campaign centred on the covenant of [[Faroli]] on the [[Calf of Man]]. The chapters are the official chronicles, reproduced as posted on [RPGGeek](https://rpggeek.com/geeklist/315907/the-chronicle-of-apprenticeship-hell-the-new-farol). The people, places and other reference pages are drawn mainly from those chronicles, but some also include material the players already know from elsewhere, such as character-sheet backgrounds and handouts.
 
 ## How to use it
 
