@@ -21,6 +21,11 @@ Welcome to the players' reference for the **New Faroli Saga**, an *Ars Magica* c
 - [[Events/index|Events]]: council meetings and festivals
 - [[Seasons/index|Seasons]]
 
+## Game tools
+
+- [Rules reference](https://faroli-character-sheets.thomas-a-curley.workers.dev/rules.html): the *Ars Magica* Definitive Edition rules, searchable, with a contents list and a jump to any page of the printed book
+- [ArM Campaign Manager](https://faroli-character-sheets.thomas-a-curley.workers.dev/): character sheets and dice rolls (needs your key)
+
 ## Latest chapters
 
 - [[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99: Sgoagh]]

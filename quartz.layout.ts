@@ -8,8 +8,9 @@ export const sharedPageComponents: SharedLayout = {
   afterBody: [],
   footer: Component.Footer({
     links: {
-      GitHub: "https://github.com/jackyzha0/quartz",
-      "Discord Community": "https://discord.gg/cRFFHYye7t",
+      "Rules (Definitive Edition)": "https://faroli-character-sheets.thomas-a-curley.workers.dev/rules.html",
+      "ArM Campaign Manager": "https://faroli-character-sheets.thomas-a-curley.workers.dev/",
+      "Chronicles on RPGGeek": "https://rpggeek.com/geeklist/315907/the-chronicle-of-apprenticeship-hell-the-new-farol",
     },
   }),
 }
