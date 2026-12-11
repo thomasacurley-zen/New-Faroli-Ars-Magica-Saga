@@ -24,6 +24,7 @@ Welcome to the players' reference for the **New Faroli Saga**, an *Ars Magica* c
 ## Game tools
 
 - [Rules reference](https://faroli-character-sheets.thomas-a-curley.workers.dev/rules.html): the *Ars Magica* Definitive Edition rules, searchable, with a contents list and a jump to any page of the printed book
+- [Spells](https://faroli-character-sheets.thomas-a-curley.workers.dev/spells.html): every Hermetic spell (Definitive Edition, the 5th Edition supplements and Faroli homebrew), searchable, with filters for Arts, level, Range, Duration, Target and source
 - [ArM Campaign Manager](https://faroli-character-sheets.thomas-a-curley.workers.dev/): character sheets and dice rolls (needs your key)
 
 ## Latest chapters

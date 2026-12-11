@@ -9,6 +9,7 @@ export const sharedPageComponents: SharedLayout = {
   footer: Component.Footer({
     links: {
       "Rules (Definitive Edition)": "https://faroli-character-sheets.thomas-a-curley.workers.dev/rules.html",
+      Spells: "https://faroli-character-sheets.thomas-a-curley.workers.dev/spells.html",
       "ArM Campaign Manager": "https://faroli-character-sheets.thomas-a-curley.workers.dev/",
       "Chronicles on RPGGeek": "https://rpggeek.com/geeklist/315907/the-chronicle-of-apprenticeship-hell-the-new-farol",
     },
