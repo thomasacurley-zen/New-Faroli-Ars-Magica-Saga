@@ -10,7 +10,7 @@ players already know that never made it into a post (e.g. the full text of a let
 supplies or approves it. No GM notes, secrets, plans or speculation.
 
 Tom has approved light corrections to chapter text for consistency: the creatures are always `griffon`
-(the magus is `Griffen`); `Jonny Rife` (not Johnny).
+(the magus is `Griffen`); `Jonny Rife` (not Johnny); the village is `Cregneash`, as the real town is spelled (not Cragneash or Craigneash; Tom, 14 Dec 2026).
 
 ## Layout (everything under `content/`)
 

@@ -1,7 +1,6 @@
 ---
 title: "Cregneash"
-aliases:
-  - "Cragneash"
+aliases: []
 tags:
   - place
   - isle-of-man

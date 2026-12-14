@@ -227,7 +227,7 @@ It’s decided that under the circumstances Aed and Laisren will both stay up on
 
 By the light of dawn there’s muttering among the gnomes and goblins, and the immediate fear is that they’re going to fight again. But instead it seems that most of the bodies are gone. One of the gnomes, seeing the grogs’ interest, announces “Is okay! People who died last night are back!”
 
-Hotch wakes, or just gives up on trying to sleep, and says to go fetch food. Laisren looks left, looks right, and then says “I guess you mean me?” After some confusion about where he’s being sent, he trots off for Cragneash to see what food he can fetch.
+Hotch wakes, or just gives up on trying to sleep, and says to go fetch food. Laisren looks left, looks right, and then says “I guess you mean me?” After some confusion about where he’s being sent, he trots off for Cregneash to see what food he can fetch.
 
 There’s some tense conversation between goblins and gnomes, with the gnomes asking why the goblins don’t go down the stairs. The goblins snicker and invite the gnomes to try, and one steps forward. When he reaches the iron circle embedded in the ground around the portal downward, there’s a sort of flash and he’s knocked backward several paces. There’s a wisp of smoke rising from his hat as he sits up rubbing his forehead, but the hat stays on.
 
