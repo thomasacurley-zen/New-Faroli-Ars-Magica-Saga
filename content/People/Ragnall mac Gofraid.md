@@ -12,6 +12,7 @@ tags:
 
 <!-- portraits -->
 <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXeMN7wiQhrwWEb9RwRw-wKxdXmlVbZmgDlk50YG46S898qcdHhGbrIROWAHfyISj9CoB7Cmd6wpiorwtleFxowuDf-AsuPypoIKKkAYJV5yB-LlxuFb4OYAPuyzmKB5gwE3UHTrrw?key=bVmevWuxh0Ug0iLOxVW5oUqL" alt="Ragnall mac Gofraid" width="260">
+
 ![[portrait-ragnall-mac-gofraid-1.png|460]]
 
 King of Mann and the Isles. Retook his father's throne by beating [[Jarl Gilli]] in single combat. Revered by his men and sparing of their lives.
