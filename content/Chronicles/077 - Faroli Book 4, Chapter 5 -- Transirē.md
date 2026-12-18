@@ -21,7 +21,7 @@ source: https://rpggeek.com/thread/3640463/faroli-book-4-chapter-5-transire
 >
 > **People:** [[Andre the Smith]], [[Ashworth of Kent]], [[Bishop Stirbjorn]], [[Brother Cedric]], [[Brother Sylvanus]], [[Conner]], [[Emeric]], [[Father Thibault]], [[Fredrik]], [[Griffen]], [[Hotch]], [[Jalen]], [[Leofric]], [[Maughold]], [[Rhyddech]], [[Tyvor]], [[William]]
 >
-> **Places:** [[Calf of Man]], [[Carlisle]], [[Castletown]], [[Darkstone]], [[Faroli]], [[Isle of Man]], [[Saint Maughold's Abbey]], [[Sanctan (town)]], [[Sanctan Abbey]], [[St. Runius's Abbey]]
+> **Places:** [[Calf of Man]], [[Carlisle]], [[Castletown]], [[Darkstone]], [[Faroli]], [[Isle of Man]], [[Kirk St. Sanctan]], [[Saint Maughold's Abbey]], [[Sanctan (town)]], [[St. Runius's Abbey]]
 >
 > **Things & creatures:** [[Disceptator]], [[Jenny]], [[the Peace Offering]]
 

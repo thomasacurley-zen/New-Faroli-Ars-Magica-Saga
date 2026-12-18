@@ -9,7 +9,7 @@ tags:
   - isle-of-man
 ---
 
-Priest of [[Sanctan Abbey|Kirk St. Sanctan]] and a friend of [[Brother Cedric|Father Cedric]], who kept [[Maughold's Bell|Maughold's damaged bell]] for [[Hotch]]. Chapter 77 calls him Father Tibble.
+Priest of [[Kirk St. Sanctan]] and a friend of [[Brother Cedric|Father Cedric]], who kept [[Maughold's Bell|Maughold's damaged bell]] for [[Hotch]]. Chapter 77 calls him Father Tibble.
 
 ## Timeline
 

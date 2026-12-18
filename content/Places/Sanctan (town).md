@@ -5,7 +5,7 @@ tags:
   - isle-of-man
 ---
 
-Town near the east coast of the [[Isle of Man]], on the road north from [[Castletown]], where the road crosses the river at a toll bridge near [[Sanctan Abbey]]. Home of [[Andre the Smith]] and his apprentice [[Tyvor]]. Not the faerie giant [[Sanctan]].
+Town near the east coast of the [[Isle of Man]], on the road north from [[Castletown]], where the road crosses the river at a toll bridge near the abbey, [[Kirk St. Sanctan]]. Home of [[Andre the Smith]] and his apprentice [[Tyvor]]. Not the faerie giant [[Sanctan]].
 
 ## Timeline
 

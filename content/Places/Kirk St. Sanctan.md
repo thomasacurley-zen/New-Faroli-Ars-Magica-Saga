@@ -1,13 +1,13 @@
 ---
-title: "Sanctan Abbey"
+title: "Kirk St. Sanctan"
 aliases:
-  - "Kirk St. Sanctan"
+  - "Sanctan Abbey"
 tags:
   - place
   - isle-of-man
 ---
 
-Abbey at the town of [[Sanctan (town)|Sanctan]], also called Kirk St. Sanctan; the church of [[Father Thibault]], who kept [[Maughold's Bell]] there. Not the faerie giant [[Sanctan]].
+Abbey church at the town of [[Sanctan (town)|Sanctan]], also called Sanctan Abbey; the church of [[Father Thibault]], who kept [[Maughold's Bell]] there. Not the faerie giant [[Sanctan]].
 
 ## Timeline
 
