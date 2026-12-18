@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 16
+summary: "Ashworth of Kent hires the grogs Emeric and Fredrik to haul timbers to a burning stone circle, where he loses a magical duel and his vis to Tywin."
+description: "Ashworth of Kent hires the grogs Emeric and Fredrik to haul timbers to a burning stone circle, where he loses a magical duel and his vis to Tywin."
 played:
   - "10/19/2023"
 source: https://rpggeek.com/thread/3177217/chapter-16
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3177217/chapter-16
 
 > [!info] In this chapter
 > **Played:** 10/19/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3177217/chapter-16)
+>
+> **Summary:** Midsummer. In a York tavern the magus Ashworth of Kent hires Emeric and Fredrik, alongside his men Geoffry and Curtis, to haul a cart of a dozen fine timbers west. Emeric coaxes the balky donkey with a whispered "hee-haw," a monastery feeds them and its abbot tries to buy the timbers, and a giant squirrel turns into a young man after a talk with Ashworth. Fredrik spots a man shadowing them from the hilltops, and the grogs help a shepherd rescue two sheep from a ravine. At sunset they bridge a circle of scorching stone ground to a tall standing stone with the timbers, and Curtis climbs it to catch drops of quicksilver in a vial. The watcher, Tywin, arrives, and he and Ashworth duel by swinging a huge conjured beanstalk until it knocks Ashworth senseless. As the timbers burn away, Emeric's shout comes out as a bray, startling Curtis down in time. Ashworth wakes, has them give Tywin the vial, and pays the grogs off in York.
 >
 > **People:** [[Ashworth of Kent]], [[Curtis]], [[Emeric]], [[Fredrik]], [[Geoffry]], [[Tywin]]
 >

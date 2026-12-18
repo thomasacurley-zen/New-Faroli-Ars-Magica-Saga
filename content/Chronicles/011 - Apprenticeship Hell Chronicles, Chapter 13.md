@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 11
+summary: "The apprentices escape Rileh but are fetched back by Jasper; Randall is barred from the gauntlet, and the rest are led into a darkened faerie wood."
+description: "The apprentices escape Rileh but are fetched back by Jasper; Randall is barred from the gauntlet, and the rest are led into a darkened faerie wood."
 played:
   - "08/24/2023"
 source: https://rpggeek.com/thread/3147413/apprenticeship-hell-chronicles-chapter-13
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3147413/apprenticeship-hell-chronicles-chapte
 
 > [!info] In this chapter
 > **Played:** 08/24/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3147413/apprenticeship-hell-chronicles-chapter-13)
+>
+> **Summary:** End of apprenticeship. Sure that earlier cohorts were simply slaughtered at their gauntlets, the apprentices put a wall guard to sleep and flee, burying their books and loot in a stone case by an old tree and sending their loosened bracelets off on a bird and a stag. Gram returns a lost pair of spectacles to an old woman on the road, who whispers her name to him and vanishes. At the ruined keep from their earlier trip, the magi's messenger Jasper waits with roast boar, says the masters always know where they are, and tells them some apprentices do survive their gauntlets, himself among them. They wake back at Rileh, where everyone in the apprentices' tower is kept asleep by magic. The oldest master announces that Randall, because of what he did in the castle cellar, will not go, and Griffen will take his place. After two days' travel the master explains they must each drink three drops of their blood in wine from the faerie queen's stream, then leads them into a wood where the sun goes dark and skeletal hands rise from a barren glade.
 >
 > **People:** [[Gram]], [[Griffen]], [[Jasper]], [[Old woman on the road]], [[Randall]]
 >

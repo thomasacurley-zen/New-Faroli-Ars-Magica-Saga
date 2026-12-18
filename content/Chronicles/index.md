@@ -26,19 +26,29 @@ Every posted chapter, in posting order.
   <span class="chapter-summary">Callum and Drusenburgh's grogs kill two ogres that turn back into boys, one wearing a copper bracelet; Callum is killed at a forest waterfall.</span>
 - [[010 - Drusenburgh Chronicles, Chapters 12A and 12B]]  
   <span class="chapter-summary">Abraxus swears fealty to the new Earl, gains Simon, Sir Richard and Albrecht's great hound, escapes the Wilwood hags, and returns to find Quintus dead.</span>
-- [[011 - Apprenticeship Hell Chronicles, Chapter 13]]
-- [[012 - Drusenburgh Chronicles, Chapter 14A]]
-- [[013 - Drusenburgh Chronicles, Chapter 14B]]
-- [[014 - Drusenburgh and Apprenticeship Hell Chronicles, Chapter 15A]]
-- [[015 - Drusenburgh and Apprenticeship Hell, Chapter 15B]]
+- [[011 - Apprenticeship Hell Chronicles, Chapter 13]]  
+  <span class="chapter-summary">The apprentices escape Rileh but are fetched back by Jasper; Randall is barred from the gauntlet, and the rest are led into a darkened faerie wood.</span>
+- [[012 - Drusenburgh Chronicles, Chapter 14A]]  
+  <span class="chapter-summary">Sir Richard learns magic is real and pledges to Drusenburgh for a year; churchmen accuse Abraxas, who sends a plea for help to Rosalba.</span>
+- [[013 - Drusenburgh Chronicles, Chapter 14B]]  
+  <span class="chapter-summary">Flynn, once Quintus's apprentice, arrives at Drusenburgh with his huge grog Bollox and proposes moving to an abandoned island covenant.</span>
+- [[014 - Drusenburgh and Apprenticeship Hell Chronicles, Chapter 15A]]  
+  <span class="chapter-summary">At the faerie queen's court the aged Master Derlith is revealed as Abraxas; Gram strikes a bargain, Hotch drinks, and the queen turns Derlith to dust.</span>
+- [[015 - Drusenburgh and Apprenticeship Hell, Chapter 15B]]  
+  <span class="chapter-summary">Leaving the faerie woods with Flynn, the apprentices free Jalen, a long-lost Rileh apprentice held by a gnome after fleeing his own gauntlet.</span>
 
 ## Book 2
 
-- [[016 - Chapter 1 of Book 2, wherein some magics endure while others expire, neither to everybody's satisfaction]]
-- [[017 - Faroli Chapter 2 (Book Two, Sequel to Apprenticeship Hell - Drusenburgh)]]
-- [[018 - Faroli Chapter 3]]
-- [[019 - Faroli Chapter 4A]]
-- [[020 - Faroli Chapter 4B]]
+- [[016 - Chapter 1 of Book 2, wherein some magics endure while others expire, neither to everybody's satisfaction]]  
+  <span class="chapter-summary">Ashworth of Kent hires the grogs Emeric and Fredrik to haul timbers to a burning stone circle, where he loses a magical duel and his vis to Tywin.</span>
+- [[017 - Faroli Chapter 2 (Book Two, Sequel to Apprenticeship Hell - Drusenburgh)]]  
+  <span class="chapter-summary">Flynn explains the apprentices' place outside the Order and invites them to Faroli; on the road they bring down a charging boar with magic.</span>
+- [[018 - Faroli Chapter 3]]  
+  <span class="chapter-summary">The apprentices trade their boar at Axebridge, sail from Chester with Flynn, and are shipwrecked in a storm that leaves them at Faroli's gate.</span>
+- [[019 - Faroli Chapter 4A]]  
+  <span class="chapter-summary">Shipwrecked on the Calf of Man, the apprentices meet a brownie and the hermit Roland, learn of a griffon, and find their way into Faroli's courtyard.</span>
+- [[020 - Faroli Chapter 4B]]  
+  <span class="chapter-summary">Exploring Faroli, the apprentices find a looted strong room, a classroom library, an enchanted oven, a vis-rich cistern, a guardian statue and a water creature.</span>
 - [[021 - Faroli Chapter 4C]]
 - [[022 - Faroli Chapter 4D]]
 - [[023 - Faroli Chapter 5 -- Wrath of the Lord of Shadows and Thorns]]

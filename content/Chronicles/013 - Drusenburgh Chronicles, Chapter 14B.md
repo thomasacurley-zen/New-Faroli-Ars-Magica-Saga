@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 13
+summary: "Flynn, once Quintus's apprentice, arrives at Drusenburgh with his huge grog Bollox and proposes moving to an abandoned island covenant."
+description: "Flynn, once Quintus's apprentice, arrives at Drusenburgh with his huge grog Bollox and proposes moving to an abandoned island covenant."
 played:
   - "09/14/2023"
 source: https://rpggeek.com/thread/3171579/drusenburgh-chronicles-chapter-14b
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3171579/drusenburgh-chronicles-chapter-14b
 
 > [!info] In this chapter
 > **Played:** 09/14/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3171579/drusenburgh-chronicles-chapter-14b)
+>
+> **Summary:** Early summer. Abraxas finds 16 pawns of vis in Quintus's lab and sends Sir Richard to find a cart and horses in case they must leave. A donkey buggy driven by the enormous grog Bollox brings Flynn, a drunken, one-eyed, hunchbacked little man with a thick Gaelic accent who says he was Quintus's apprentice and wants wine. Flynn is dismayed to learn Quintus is dead, insists he hasn't been away long though everything suggests it has been far longer, and scorns Abraxas's ideas of seeking help from the magi in Oxford or his old covenant. Instead he proposes an abandoned covenant on an island off the west coast with a stronger aura, then falls asleep at the table. Meanwhile Wyclif teaches Bollox cards, and Abraxas announces that he will make Sir Richard castellan and leave for perhaps a year until the church's anger fades.
 >
 > **People:** [[Albrecht]], [[Bollox]], [[Derlith]], [[Flynn]], [[Quintus]], [[Simon]], [[Sir Richard]], [[Wyclif]]
 >

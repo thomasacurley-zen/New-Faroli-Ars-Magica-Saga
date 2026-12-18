@@ -5,11 +5,15 @@ aliases:
 tags:
   - chronicle
 number: 20
+summary: "Exploring Faroli, the apprentices find a looted strong room, a classroom library, an enchanted oven, a vis-rich cistern, a guardian statue and a water creature."
+description: "Exploring Faroli, the apprentices find a looted strong room, a classroom library, an enchanted oven, a vis-rich cistern, a guardian statue and a water creature."
 source: https://rpggeek.com/thread/3199779/faroli-chapter-4b
 ---
 
 > [!info] In this chapter
 > **Posted:** [RPGGeek](https://rpggeek.com/thread/3199779/faroli-chapter-4b)
+>
+> **Summary:** On the Calf of Man. Inside Faroli the apprentices and the sailors find a vast foyer hung with crystals and watched by a stone warrior statue, a great hall with a high table of seven chairs, and spotless empty guest chambers. A strong room's door has been torn from its hinges and the room looted; William cannot pick another lock; and there is a bindery and a classroom whose nine books include Aerigerious's Fundamentia Magicae Theoriae and Leofre's Historia Ordanis Hermetics. Upstairs they find rubble and what seem to be three bodies, and flee as the statue grinds toward them before it returns to its balcony. In the cellars Aston finds an oven that heats when closed, the gate to a crypt will not open, and a cistern of water that boils without heat flashes with more vis than Aston has ever seen. A column of water rises from the cistern and strikes at John and Griffen.
 >
 > **People:** [[Aston]], [[Gram]], [[Griffen]], [[Jalen]], [[John]], [[William]]
 >

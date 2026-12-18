@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 17
+summary: "Flynn explains the apprentices' place outside the Order and invites them to Faroli; on the road they bring down a charging boar with magic."
+description: "Flynn explains the apprentices' place outside the Order and invites them to Faroli; on the road they bring down a charging boar with magic."
 played:
   - "10/26/2023"
 source: https://rpggeek.com/thread/3182076/faroli-chapter-2-book-two-sequel-to-apprenticeship
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3182076/faroli-chapter-2-book-two-sequel-to-a
 
 > [!info] In this chapter
 > **Played:** 10/26/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3182076/faroli-chapter-2-book-two-sequel-to-apprenticeship)
+>
+> **Summary:** Leaving the faerie woods. Left to fend for themselves, the apprentices make camp under Griffen's lead, Gram floats Jalen up to gather eggs and lures a rabbit to Sir Richard's sword, and Flynn scolds them into using their magic. Flynn explains that until they pass a gauntlet and swear the Oath they are not members of the Order, that knowing Parma Magica without the Oath would mean death, and that their choices are a Bonisagus magus taking them as apprentices or persuading a Tribunal that the faerie court was their gauntlet. He refuses outright to be their master. He tells how he, Bollox, Abraxas and Sir Richard fled Drusenburgh's trouble with the church and were separated, and says they still mean to reach Faroli, an abandoned covenant on an island off the west coast. Next day Flynn leaves on an errand, giving Gram three silver pennies, and a boar charges the apprentices; Hotch's Mighty Torrent of Water, Gram's chicken leg and Griffen's vines bring it down, and they carry it toward the hamlet with Unseen Porter.
 >
 > **People:** [[Aston]], [[Bollox]], [[Derlith]], [[Flynn]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[Sir Richard]]
 >

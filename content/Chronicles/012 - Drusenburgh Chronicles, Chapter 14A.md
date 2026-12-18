@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 12
+summary: "Sir Richard learns magic is real and pledges to Drusenburgh for a year; churchmen accuse Abraxas, who sends a plea for help to Rosalba."
+description: "Sir Richard learns magic is real and pledges to Drusenburgh for a year; churchmen accuse Abraxas, who sends a plea for help to Rosalba."
 played:
   - "08/31/2023"
 source: https://rpggeek.com/thread/3147456/drusenburgh-chronicles-chapter-14a
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3147456/drusenburgh-chronicles-chapter-14a
 
 > [!info] In this chapter
 > **Played:** 08/31/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3147456/drusenburgh-chronicles-chapter-14a)
+>
+> **Summary:** Early summer. Back at Drusenburgh after Quintus's death, Abraxas explains to Sir Richard that magic is real and proves it by blasting a rubbish pile down the causeway with Charge of the Angry Winds. Sir Richard pledges himself to Drusenburgh for a year and sets the grogs to repairing the palisade while Abraxas investigates the deaths in his lab with little result. Father Edmund and Father Cardwell arrive on behalf of Earl Dunstan and the Bishop and grow impatient waiting for Abraxas. They press him on how Drusenburgh came to hold Wexford, on the furniture and garlands seen at the Earl's gathering, and on his refusal of communion; when he will not swear by God that he brought those things from home, they leave satisfied that they have their answer. Abraxas sends words on the wind to Rosalba, the covenant where he trained, asking for help.
 >
 > **People:** [[Albrecht]], [[Barret]], [[Derlith]], [[Earl Dunstan]], [[Father Billings]], [[Father Cardwell]], [[Father Edmund]], [[Quintus]], [[Simon]], [[Sir Richard]], [[Wyclif]]
 >

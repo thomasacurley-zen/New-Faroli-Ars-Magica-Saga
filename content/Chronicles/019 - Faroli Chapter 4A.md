@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 19
+summary: "Shipwrecked on the Calf of Man, the apprentices meet a brownie and the hermit Roland, learn of a griffon, and find their way into Faroli's courtyard."
+description: "Shipwrecked on the Calf of Man, the apprentices meet a brownie and the hermit Roland, learn of a griffon, and find their way into Faroli's courtyard."
 played:
   - "11/16/2023"
 source: https://rpggeek.com/thread/3197957/faroli-chapter-4a
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3197957/faroli-chapter-4a
 
 > [!info] In this chapter
 > **Played:** 11/16/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3197957/faroli-chapter-4a)
+>
+> **Summary:** On the Calf of Man. After a night in ruined stone houses, Sir Richard has Hotch's arm set, and Gram, Jalen and the sailor brothers William and John search the shore and the abandoned fields. They reach Faroli, a flawless, mortarless fortified manor with glass windows and a great pink-and-red-leaved oak, but its bell makes no sound and a small, naked, hairy brownie tells them to go away. John spots the hermit Roland, who has lived on the Calf for as long as he can remember, scares off youths from Douglas, and says a griffon hunts the island's four-horned sheep. He shows them a ring of carved standing stones with two broken stumps and the ruined jetty facing the Isle of Man. Gram finds a strong faerie aura around the oak. Gram's Rise of the Feathery Body floats them onto a tower, where a door warns of fiery wrath, and then down into the courtyard, where William knocks off a rusted padlock to open the inner gate.
 >
 > **People:** [[Aston]], [[Bollox]], [[Flynn]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[John]], [[Old man]], [[Roland]], [[Sam the Brownie]], [[Sir Richard]], [[William]]
 >

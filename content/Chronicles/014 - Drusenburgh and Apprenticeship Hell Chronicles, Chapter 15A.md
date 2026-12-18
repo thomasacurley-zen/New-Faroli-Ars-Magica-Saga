@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 14
+summary: "At the faerie queen's court the aged Master Derlith is revealed as Abraxas; Gram strikes a bargain, Hotch drinks, and the queen turns Derlith to dust."
+description: "At the faerie queen's court the aged Master Derlith is revealed as Abraxas; Gram strikes a bargain, Hotch drinks, and the queen turns Derlith to dust."
 played:
   - "09/28/2023"
 source: https://rpggeek.com/thread/3171582/drusenburgh-and-apprenticeship-hell-chronicles-cha
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3171582/drusenburgh-and-apprenticeship-hell-c
 
 > [!info] In this chapter
 > **Played:** 09/28/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3171582/drusenburgh-and-apprenticeship-hell-chronicles-cha)
+>
+> **Summary:** End of apprenticeship. Following Master Derlith over a ring of mushrooms, the apprentices enter a crowded faerie revel in the Queen's Realm. The weary traveler, now a boy, shares bread with Gram and warns them not to eat, drink or accept gifts. They find Flynn there, drunk, with Bollox; he knows Derlith as Abraxas, who has somehow grown old since they were separated. Gram clears Flynn's head with Perdo Mentem, and Flynn tells them they need only keep their own bargains. Before the queen, Gram asks that they be allowed to leave unharmed as friends, and she accepts. Hotch drinks from the cup despite Aston's warning, but Aston and Griffen refuse, saying the pledge is not theirs. Derlith is made to drink and turns to dust at the queen's touch, and she calls Gram "Friend." The apprentices lead the reluctant Flynn out; he says the queen summoned him as a favor to the Bird Lady, and they realize the old woman whose spectacles Gram returned has repaid them.
 >
 > **People:** [[Aston]], [[Derlith]], [[Flynn]], [[Gram]], [[Griffen]], [[Hotch]], [[Old woman on the road]], [[The Queen]], [[Weary Traveler]]
 >

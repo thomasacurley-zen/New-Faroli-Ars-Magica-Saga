@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 18
+summary: "The apprentices trade their boar at Axebridge, sail from Chester with Flynn, and are shipwrecked in a storm that leaves them at Faroli's gate."
+description: "The apprentices trade their boar at Axebridge, sail from Chester with Flynn, and are shipwrecked in a storm that leaves them at Faroli's gate."
 played:
   - "11/09/2023"
 source: https://rpggeek.com/thread/3185841/faroli-chapter-3
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3185841/faroli-chapter-3
 
 > [!info] In this chapter
 > **Played:** 11/09/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3185841/faroli-chapter-3)
+>
+> **Summary:** On the road to Faroli. At the village of Axebridge, Gram talks the elder Elliot into trading food, a knife and a hatchet for the boar and two silver pennies, smoothing over the conjured vines that vanish at sunset. Rejoining Flynn, they travel five days west to Chester, where Flynn buys passage on a damaged fishing boat by secretly repairing it overnight. He says Faroli lies on a small island off the southern tip of the Isle of Man, a day's sail to Douglas. A sudden storm and living mist close in, and Flynn complains that someone is pushing too hard; the boom knocks him senseless and sweeps the captain overboard, and a wave capsizes the boat. Gram wakes on a rocky shore with the other apprentices, Hotch's arm broken and Sir Richard dazed; Flynn and Bollox are missing, last seen clinging to wreckage. Climbing inland, they find a fortified manor with a great oak in its courtyard and a griffon plaque reading "Faroli."
 >
 > **People:** [[Aston]], [[Bollox]], [[Elliot]], [[Flynn]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[Sir Richard]]
 >

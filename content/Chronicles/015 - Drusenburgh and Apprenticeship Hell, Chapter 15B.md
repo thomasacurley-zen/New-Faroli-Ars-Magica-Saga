@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 15
+summary: "Leaving the faerie woods with Flynn, the apprentices free Jalen, a long-lost Rileh apprentice held by a gnome after fleeing his own gauntlet."
+description: "Leaving the faerie woods with Flynn, the apprentices free Jalen, a long-lost Rileh apprentice held by a gnome after fleeing his own gauntlet."
 played:
   - "10/12/2023"
 source: https://rpggeek.com/thread/3174958/drusenburgh-and-apprenticeship-hell-chapter-15b
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3174958/drusenburgh-and-apprenticeship-hell-c
 
 > [!info] In this chapter
 > **Played:** 10/12/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3174958/drusenburgh-and-apprenticeship-hell-chapter-15b)
+>
+> **Summary:** End of apprenticeship. Camped with Flynn, Bollox and Sir Richard at the edge of faerie, Hotch and Aston watch a crowd of tiny men chase a teasing winged faerie woman past the clearing. At dawn Flynn sets off in a new direction and comes to a man woven into the grass, guarded by a little man in a red hat who claims him; Flynn trades him his pipe tobacco. The apprentices unwrap Galen (later called Jalen), a Rileh apprentice from long ago with a copper bracelet, a missing ear and a stump for a left hand. He fled his own gauntlet when it seemed everyone would be killed; a beast like a large white long-eared fox chewed off his hand and ear, and the gnome drove it off and has kept him ever since, demanding a share of his food. That night Hotch sees the gnome dining at a tiny table on the portion Jalen leaves out. By the next afternoon they reach the edge of the woods.
 >
 > **People:** [[Aston]], [[Flynn]], [[Gram]], [[Hotch]], [[Jalen]], [[Jalen's Gnome]], [[Sir Richard]]
 >
