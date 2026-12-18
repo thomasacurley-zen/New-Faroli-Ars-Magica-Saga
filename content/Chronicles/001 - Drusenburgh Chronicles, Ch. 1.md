@@ -5,11 +5,15 @@ aliases:
 tags:
   - chronicle
 number: 1
+summary: "Baldwin of Drusenburgh leads his grogs to a faerie wood for magical ingredients and is killed at a bridge by Lord Lars's men; Shaw frees the two tiny figures Baldwin took from the wood."
+description: "Baldwin of Drusenburgh leads his grogs to a faerie wood for magical ingredients and is killed at a bridge by Lord Lars's men; Shaw frees the two tiny figures Baldwin took from the wood."
 source: https://rpggeek.com/thread/3015735/drusenburgh-chronicles-ch-1
 ---
 
 > [!info] In this chapter
 > **Posted:** [RPGGeek](https://rpggeek.com/thread/3015735/drusenburgh-chronicles-ch-1)
+>
+> **Summary:** Early spring. Baldwin the Magus sets out from Drusenburgh with his apprentice Albrecht, his shield grog Harold and the grogs Edwin, Blake and Shaw to gather magical ingredients from a wood two days away. His whirlwinds drive off a ragged man who turns into a bear and three men demanding a bridge toll. In the eerie, untended wood Baldwin and Albrecht go into a clearing alone and hurry back with something clutched to Baldwin's chest. At the bridge Lord Lars dispels Baldwin's whirlwind by touching a silver hammer pendant, and one of his men kills Baldwin with a spear. Shaw opens the two jars Baldwin carried, and the tiny figures inside vanish; Edwin and Blake buy passage with Baldwin's silver-lined belt. Albrecht proposes they say Baldwin died on the outward crossing so no one asks about the faeries, and Blake leaves rather than return to Drusenburgh.
 >
 > **People:** [[Albrecht]], [[Baldwin]], [[Blake]], [[Edwin]], [[Harold]], [[Lord Lars]], [[Shaw]]
 >

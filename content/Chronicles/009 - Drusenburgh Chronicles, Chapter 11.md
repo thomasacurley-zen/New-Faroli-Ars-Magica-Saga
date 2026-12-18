@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 9
+summary: "Callum and Drusenburgh's grogs kill two ogres that turn back into boys, one wearing a copper bracelet; Callum is killed at a forest waterfall."
+description: "Callum and Drusenburgh's grogs kill two ogres that turn back into boys, one wearing a copper bracelet; Callum is killed at a forest waterfall."
 played:
   - "07/27/2023"
 source: https://rpggeek.com/thread/3128547/drusenburgh-chronicles-chapter-11
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3128547/drusenburgh-chronicles-chapter-11
 
 > [!info] In this chapter
 > **Played:** 07/27/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3128547/drusenburgh-chronicles-chapter-11)
+>
+> **Summary:** Early summer. A redcap's news sends the junior magus Callum with Wyclif, Barret and the new grog Dyson to deal with an ogre, without shovels. At rebuilt St. Alban's they again smell brimstone at the altar. They kill a one-horned ogre on the road, and when Callum cuts off its horn it shrinks into the body of a missing twelve-year-old boy, whom they bury. At Wexford they learn Orlando has been run out of town and hear of a second ogre to the north. Its trail leads to a beautiful waterfall, where the ogre crushes Callum's head, and a watching raven and a robed figure both escape Barret's arrows. Dyson kills the ogre, which becomes a starved boy wearing a copper bracelet. The grogs cut off the bracelet, Barret fills a waterskin at the falls and takes a sip, and they carry both bodies home.
 >
 > **People:** [[Barret]], [[Callum]], [[Derlith]], [[Dyson]], [[Orlando]], [[Wyclif]]
 >

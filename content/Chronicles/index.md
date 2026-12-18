@@ -6,16 +6,26 @@ Every posted chapter, in posting order.
 
 ## Book 1: Apprenticeship Hell and the Drusenburgh Chronicles
 
-- [[001 - Drusenburgh Chronicles, Ch. 1]]
-- [[002 - Apprenticeship Hell Chronicles, Chapters 2 and 3]]
-- [[003 - Apprenticeship Hell Chronicles, Chapters 4 and 5]]
-- [[004 - Apprenticeship Hell Chronicles, Chapter 6]]
-- [[005 - Apprenticeship Hell Chronicles, Chapter 7]]
-- [[006 - Drusenburgh Chronicles, Chapter 8]]
-- [[007 - Apprenticeship Hell Chronicles, Chapter 9]]
-- [[008 - Apprenticeship Hell Chronicles, Chapter 10]]
-- [[009 - Drusenburgh Chronicles, Chapter 11]]
-- [[010 - Drusenburgh Chronicles, Chapters 12A and 12B]]
+- [[001 - Drusenburgh Chronicles, Ch. 1]]  
+  <span class="chapter-summary">Baldwin of Drusenburgh leads his grogs to a faerie wood for magical ingredients and is killed at a bridge by Lord Lars's men; Shaw frees the two tiny figures Baldwin took from the wood.</span>
+- [[002 - Apprenticeship Hell Chronicles, Chapters 2 and 3]]  
+  <span class="chapter-summary">Master Davon gathers Randall, Gram and Hotch as apprentices for the House of Rileh, where copper bracelets bind them and runaways burst into flame.</span>
+- [[003 - Apprenticeship Hell Chronicles, Chapters 4 and 5]]  
+  <span class="chapter-summary">Randall poisons a kind baker's family for Master Edgars; the apprentices help collect new recruits, and Gram is seen to run out the gate and burst into flame.</span>
+- [[004 - Apprenticeship Hell Chronicles, Chapter 6]]  
+  <span class="chapter-summary">Gram turns up alive, the apprentices find people losing days, and Randall, Hotch and Griffen loot the dead Master Kennard's lab through secret passages.</span>
+- [[005 - Apprenticeship Hell Chronicles, Chapter 7]]  
+  <span class="chapter-summary">Master Dunrich takes four apprentices into a faerie forest, where they maim rabbits, Hotch fells his lover's tree, and they give up Jurgen as the price.</span>
+- [[006 - Drusenburgh Chronicles, Chapter 8]]  
+  <span class="chapter-summary">Abraxus seeks the Codex of Claudius Ptolemy, finds St. Alban's sacked by Benethor the Dane, and loses Rufus in a deadly flooded tunnel near Wexford.</span>
+- [[007 - Apprenticeship Hell Chronicles, Chapter 9]]  
+  <span class="chapter-summary">Master Dunrich takes apprentices to a haunted ruined castle, where Gram commands a ghost and Randall's Perdo Terram frees Gram and Griffen from a trap.</span>
+- [[008 - Apprenticeship Hell Chronicles, Chapter 10]]  
+  <span class="chapter-summary">Exploring Rileh's lower levels, the apprentices knock on a hidden room; the Kitchen Boy is blamed and killed, and the final gauntlet is announced.</span>
+- [[009 - Drusenburgh Chronicles, Chapter 11]]  
+  <span class="chapter-summary">Callum and Drusenburgh's grogs kill two ogres that turn back into boys, one wearing a copper bracelet; Callum is killed at a forest waterfall.</span>
+- [[010 - Drusenburgh Chronicles, Chapters 12A and 12B]]  
+  <span class="chapter-summary">Abraxus swears fealty to the new Earl, gains Simon, Sir Richard and Albrecht's great hound, escapes the Wilwood hags, and returns to find Quintus dead.</span>
 - [[011 - Apprenticeship Hell Chronicles, Chapter 13]]
 - [[012 - Drusenburgh Chronicles, Chapter 14A]]
 - [[013 - Drusenburgh Chronicles, Chapter 14B]]

@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 5
+summary: "Master Dunrich takes four apprentices into a faerie forest, where they maim rabbits, Hotch fells his lover's tree, and they give up Jurgen as the price."
+description: "Master Dunrich takes four apprentices into a faerie forest, where they maim rabbits, Hotch fells his lover's tree, and they give up Jurgen as the price."
 played:
   - "05/11/2023"
 source: https://rpggeek.com/thread/3084701/apprenticeship-hell-chronicles-chapter-7
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3084701/apprenticeship-hell-chronicles-chapte
 
 > [!info] In this chapter
 > **Played:** 05/11/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3084701/apprenticeship-hell-chronicles-chapter-7)
+>
+> **Summary:** Apprenticeship. Master Dunrich takes Aston, Hotch, Jurgen and Gavin by coach to a vast forest; on the way Aston mends a broken bridge with Creo Herbam. In the woods Dunrich has Aston heat a branding iron to mark a ragged outlaw he had banished. That night a beautiful girl leads Hotch off into the woods. Next day, in a sunny meadow, Dunrich makes each apprentice draw a rabbit's magic into its foot and cut the foot off, then has Hotch chop down a perfect tree that bears the girl's pleading face, and they shape a block from its wood. When something comes to their campfire, Dunrich agrees to its price and the boys must choose who stays; they name Jurgen, who vanishes. Back at Rileh the rabbits' feet are gone but Aston's herbs and Hotch's twig remain, and Randall insists they were only gone a few hours.
 >
 > **People:** [[Aston]], [[Gavin]], [[Hotch]], [[Hotch's Wood Nymph]], [[Jurgen]], [[Master Dunrich]], [[Randall]]
 >

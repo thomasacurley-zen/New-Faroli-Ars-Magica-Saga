@@ -5,11 +5,15 @@ aliases:
 tags:
   - chronicle
 number: 2
+summary: "Master Davon gathers Randall, Gram and Hotch as apprentices for the House of Rileh, where copper bracelets bind them and runaways burst into flame."
+description: "Master Davon gathers Randall, Gram and Hotch as apprentices for the House of Rileh, where copper bracelets bind them and runaways burst into flame."
 source: https://rpggeek.com/thread/3023082/apprenticeship-hell-chronicles-chapters-2-and-3
 ---
 
 > [!info] In this chapter
 > **Posted:** [RPGGeek](https://rpggeek.com/thread/3023082/apprenticeship-hell-chronicles-chapters-2-and-3)
+>
+> **Summary:** Early apprenticeship. Hotch, Randall and Gram are taken from their villages as apprentices by Master Davon, Gram in exchange for healing his mother at Hillborough. At the House of Rileh copper bracelets are sealed onto their wrists; a homesick boy who runs out the gate bursts into flame, and so does the kind oldest apprentice who chases him, though he wore no bracelet. Two years later, living in the cellars under the apprentices' tower and tormented by the older cohort, the boys see a limping kitchen servant vanish down a dead-end passage, find a strange book that moves between shelves, recognize a man from the masters' tower as an entertainer who visited each of their villages just before they were taken, and discover a secret panel in a storeroom.
 >
 > **People:** [[Bug]], [[Devon]], [[Gram]], [[Hotch]], [[Jasper]], [[Jodiac]], [[Kitchen Boy]], [[Master Davon]], [[Randall]]
 >

@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 8
+summary: "Exploring Rileh's lower levels, the apprentices knock on a hidden room; the Kitchen Boy is blamed and killed, and the final gauntlet is announced."
+description: "Exploring Rileh's lower levels, the apprentices knock on a hidden room; the Kitchen Boy is blamed and killed, and the final gauntlet is announced."
 played:
   - "07/13/2023"
 source: https://rpggeek.com/thread/3116124/apprenticeship-hell-chronicles-chapter-9
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3116124/apprenticeship-hell-chronicles-chapte
 
 > [!info] In this chapter
 > **Played:** 07/13/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3116124/apprenticeship-hell-chronicles-chapter-9)
+>
+> **Summary:** Late apprenticeship. Fearing the end of their apprenticeship, the friends map Rileh's third and fourth sublevels, and Randall hides the book from Kennard's lab under a floor stone with Rock of Viscid Clay. Tapping on a hollow wall under the masters' tower draws a startled snort, and they flee past the sleeping Kitchen Boy to find everyone herded into the dining hall by a senior magus. Hotch's bluff barely holds before a grog brings news that satisfies the magus. A week later the magus calls a divination lesson and reveals the Kitchen Boy's severed head on a silver platter; the friends guess the grogs found him and blamed him for the knocking. The gauntlet is announced, with every apprentice to be searched as they leave. In a flashback to six months earlier, Hotch convinces a younger apprentice that the bracelets are a trick, and the boy runs off during a diversion and is never seen again.
 >
 > **People:** [[Griffen]], [[Hotch]], [[Kitchen Boy]], [[Randall]]
 >

@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 6
+summary: "Abraxus seeks the Codex of Claudius Ptolemy, finds St. Alban's sacked by Benethor the Dane, and loses Rufus in a deadly flooded tunnel near Wexford."
+description: "Abraxus seeks the Codex of Claudius Ptolemy, finds St. Alban's sacked by Benethor the Dane, and loses Rufus in a deadly flooded tunnel near Wexford."
 played:
   - "05/18/2023"
 source: https://rpggeek.com/thread/3086981/drusenburgh-chronicles-chapter-8
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3086981/drusenburgh-chronicles-chapter-8
 
 > [!info] In this chapter
 > **Played:** 05/18/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3086981/drusenburgh-chronicles-chapter-8)
+>
+> **Summary:** Mid-spring. Abraxus, newly arrived at Drusenburgh, sets out after the lost Codex of Claudius Ptolemy, once owned by Ventales, with the companion Rufus and the grogs Wyclif, Harold and Barret. They find St. Alban's monastery burned by Benethor the Dane, who killed Abbot Triswyn demanding treasure; two surviving monks confess sins they think brought it on, and Rufus smells brimstone at the altar. Orlando, a man in an absurd hat, warns them of an ogre and bluffs about hidden archers, and Abraxus gives him 5 silver. Near Wexford, Rufus leads them into an old mine marked "Abandon all hope." In a flooded passage he leaps madly at Abraxus, is stopped by Harold's shield, and falls into water that strips him to the bone as skeletal arms reach up; Abraxus's wind blows the rest back out. They return home, Harold more sure of himself.
 >
 > **People:** [[Abbot Triswyn]], [[Baldwin]], [[Barret]], [[Benethor the Dane]], [[Derlith]], [[Harold]], [[Orlando]], [[Quintus]], [[Rufus]], [[Ventales]], [[Wyclif]]
 >

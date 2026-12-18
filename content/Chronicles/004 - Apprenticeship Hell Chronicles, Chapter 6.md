@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 4
+summary: "Gram turns up alive, the apprentices find people losing days, and Randall, Hotch and Griffen loot the dead Master Kennard's lab through secret passages."
+description: "Gram turns up alive, the apprentices find people losing days, and Randall, Hotch and Griffen loot the dead Master Kennard's lab through secret passages."
 played:
   - "04/06/2023"
 source: https://rpggeek.com/thread/3067316/apprenticeship-hell-chronicles-chapter-6
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3067316/apprenticeship-hell-chronicles-chapte
 
 > [!info] In this chapter
 > **Played:** 04/06/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3067316/apprenticeship-hell-chronicles-chapter-6)
+>
+> **Summary:** Fourth to seventh years of apprenticeship. After poisoning a farmer's sheep for Master Edgars with the older apprentice Franklin, Randall and Hotch find Gram alive in the dormitory, and everyone else counts two more days since the recruits' return than they do; their secret tallies show others losing days too. By the seventh year the friends go easy on the new cohort, and "accidents" kill three of the six whenever they do so openly; Griffen's skill draws punishment when he holds back. When Master Kennard stops appearing and his lab door throws sparks, the Kitchen Boy shows Randall a tunnel toward the masters' tower. With Hotch and Griffen he climbs a hidden shaft with peepholes on each floor, finds Kennard dead with blackened tongue and fingers, and takes books, other items, coins and jewelry just before an explosion shakes the tower. They hide the loot on the third sublevel.
 >
 > **People:** [[Franklin]], [[Gram]], [[Griffen]], [[Hotch]], [[Kennard]], [[Kitchen Boy]], [[Master Edgars]], [[Randall]]
 >

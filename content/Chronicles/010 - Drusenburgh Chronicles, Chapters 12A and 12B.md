@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 10
+summary: "Abraxus swears fealty to the new Earl, gains Simon, Sir Richard and Albrecht's great hound, escapes the Wilwood hags, and returns to find Quintus dead."
+description: "Abraxus swears fealty to the new Earl, gains Simon, Sir Richard and Albrecht's great hound, escapes the Wilwood hags, and returns to find Quintus dead."
 played:
   - "08/10/2023"
 source: https://rpggeek.com/thread/3135543/drusenburgh-chronicles-chapter-12a
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3135543/drusenburgh-chronicles-chapter-12a
 
 > [!info] In this chapter
 > **Played:** 08/10/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3135543/drusenburgh-chronicles-chapter-12a)
+>
+> **Summary:** Early summer. With the old Earl dead and Quintus failing, Abraxus goes to swear Drusenburgh's fealty to the new Earl with Edwin, the masterless apprentice Albrecht and the year's coin. On the way he meets Sir Edgar and takes on Simon, a cottager's boy with second sight. In the Wilwood a little man in a tall hat leads them to the house of the hags Bronwyn, Ogwyn and Clairwyn. Clairwyn seduces Edwin and leaves him aged decades, Bronwyn offers Abraxus "the little Ptolemy book," and the path keeps returning them to her door until Abraxus pays with a kiss, which restores Edwin and grays a few of Abraxus's hairs. Sir Richard, a landless knight from the north, joins them. At the Earl's keep a huge hound breaks out of the kennel and bows to Albrecht, who is later given the dog; Abraxus impresses the gathering with conjured benches and garlands, charms away questions about Wexford, avoids communion, and swears fealty. Back at Drusenburgh they find that Barret turned into an ogre in the courtyard and killed Quintus before Dyson killed him, leaving Abraxus the only magus.
 >
 > **People:** [[Albrecht]], [[Baldwin]], [[Barret]], [[Bronwyn]], [[Callum]], [[Clairwyn]], [[Derlith]], [[Dyson]], [[Earl Dunstan]], [[Edwin]], [[Father Billings]], [[Gregory]], [[Jillian]], [[Ogwyn]], [[Quintus]], [[Samson]], [[Simon]], [[Sir Edgar]], [[Sir Richard]], [[Strange Hat Man]], [[Wyclif]]
 >

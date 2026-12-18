@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 3
+summary: "Randall poisons a kind baker's family for Master Edgars; the apprentices help collect new recruits, and Gram is seen to run out the gate and burst into flame."
+description: "Randall poisons a kind baker's family for Master Edgars; the apprentices help collect new recruits, and Gram is seen to run out the gate and burst into flame."
 played:
   - "3/16/23"
   - "3/23/23"
@@ -13,6 +15,8 @@ source: https://rpggeek.com/thread/3059532/apprenticeship-hell-chronicles-chapte
 
 > [!info] In this chapter
 > **Played:** 3/16/23, 3/23/23 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3059532/apprenticeship-hell-chronicles-chapters-4-and-5)
+>
+> **Summary:** Third and fourth years of apprenticeship. Master Edgars sends Randall and the older apprentice Liam, posing as homeless boys, to a village baker whose family treats them warmly, and Randall pours Edgars's dark vial into their milk. On the way back Liam shows him small magics and warns him never to seem the best, but at the covenant something unseen trips Randall down the stairs ahead of Liam. A year later Edgars orders the boys to coax one new recruit into running. Griffen, a trader's son, wakes in Jasper's coach and is told brigands killed his family; Hotch secretly warns the new boys not to run and is beaten when one tries. At Rileh, Gram cries that he can't take it, runs out the gate and bursts into flame, and Henry tells Randall that his friends pay the price. The whole senior cohort is said to have died in their final test, and the boys explore an older, abandoned level and a warren of spy passages below.
 >
 > **People:** [[Gamble]], [[Gram]], [[Griffen]], [[Henry]], [[Hotch]], [[Jasper]], [[Kitchen Boy]], [[Liam]], [[Master Edgars]], [[Randall]]
 >

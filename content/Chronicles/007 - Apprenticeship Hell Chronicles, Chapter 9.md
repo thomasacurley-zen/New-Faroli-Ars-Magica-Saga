@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 7
+summary: "Master Dunrich takes apprentices to a haunted ruined castle, where Gram commands a ghost and Randall's Perdo Terram frees Gram and Griffen from a trap."
+description: "Master Dunrich takes apprentices to a haunted ruined castle, where Gram commands a ghost and Randall's Perdo Terram frees Gram and Griffen from a trap."
 played:
   - "07/07/2023"
 source: https://rpggeek.com/thread/3116124/apprenticeship-hell-chronicles-chapter-9
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3116124/apprenticeship-hell-chronicles-chapte
 
 > [!info] In this chapter
 > **Played:** 07/07/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3116124/apprenticeship-hell-chronicles-chapter-9)
+>
+> **Summary:** Apprenticeship. Master Dunrich's coach races Gram, Griffen, Aston and Randall through the night; Gram clears a fog with a breeze, and the boys share bread with a weary traveler who won't give his name. At a ruined hilltop castle Aston makes a plank bridge over the ditch, and a man-at-arms sent up a tower falls to his death. Gram senses three spirits, wards himself, and commands the tower's ghost with Aura of Rightful Authority. Dunrich lets each apprentice take two books from the library; Gram's has one page whose ink has not faded. In the cellar the floor drags Gram and Griffen down until Gram gives Randall courage with Creo Mentem and Randall turns the patches to dust, then collapses sobbing as Dunrich gloats and takes a pinch of dust from each. Randall rides home inside the coach with Dunrich, and the boys hide their books in the lowest secret level.
 >
 > **People:** [[Aston]], [[Gram]], [[Griffen]], [[Master Dunrich]], [[Randall]], [[Weary Traveler]]
 >
