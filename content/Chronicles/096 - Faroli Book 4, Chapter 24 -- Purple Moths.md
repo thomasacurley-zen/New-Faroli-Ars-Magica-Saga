@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 96
+summary: "In Scotland, Aemelia of Dachaigh Eòlais goes to Kirkmuirhill for vis spider webs; giant spiders kill the grog Owain before the webs are gathered."
+description: "In Scotland, Aemelia of Dachaigh Eòlais goes to Kirkmuirhill for vis spider webs; giant spiders kill the grog Owain before the webs are gathered."
 seasons:
   - "1005-2 SPR"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3745166/faroli-book-4-chapter-24-purple-moths
 
 > [!info] In this chapter
 > **Seasons:** [[1005-2 SPR]] · **Played:** 7/23/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3745166/faroli-book-4-chapter-24-purple-moths)
+>
+> **Summary:** Spring 1005. Aemelia, an apprentice of Dachaigh Eòlais in the Loch Leglean Tribunal, travels west to Kirkmuirhill with the grogs Logan, Effie, Owain and Victor for a routine vis collection, stopping to sketch standing stones and copy symbols from a cave while Effie quietly guards her. The suspicious villagers think the strangers fae or demons until Effie calms them, and the jolly elder Ogowain and his wife Lizbet lodge them at their farm, north of the village, where large purple moths have been seen. Aemelia explains that they need the cave of the spiders that eat the moths. Following thistles and fallen purple wing scales, Logan, Effie and Owain find the cave, but Owain falls in, and two giant spiders the size of horses attack. Effie and Logan kill the first, and Effie the second, but not before it tears open Owain's chest, and he dies despite Effie's efforts. Aemelia, horrified because the logbook said the spiders were the size of a teacup, preserves his body with a Charm against Putrefaction. They harvest the webs and go home numb.
 >
 > **People:** [[Aemelia]], [[Effie]], [[Lizbet]], [[Logan]], [[Ogowain]], [[Owain]], [[Victor]]
 >

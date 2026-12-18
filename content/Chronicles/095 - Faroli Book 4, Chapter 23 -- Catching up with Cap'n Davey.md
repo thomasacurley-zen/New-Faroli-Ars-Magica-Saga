@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 95
+summary: "Griffen finds Captain Davey in Bruges, where the sea goddess Nehalennia has kept him restoring her shrine for two years, and his magic completes the temple."
+description: "Griffen finds Captain Davey in Bruges, where the sea goddess Nehalennia has kept him restoring her shrine for two years, and his magic completes the temple."
 seasons:
   - "1004-3 SUM"
   - "1005-2 SPR"
@@ -16,6 +18,8 @@ source: https://rpggeek.com/thread/3741575/faroli-book-4-chapter-23-catching-up-
 
 > [!info] In this chapter
 > **Seasons:** [[1004-3 SUM]], [[1005-2 SPR]], [[1002-4 AUT]] · **Played:** 7/16/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3741575/faroli-book-4-chapter-23-catching-up-with-capn-dav)
+>
+> **Summary:** Midsummer 1004 and spring 1005, with a flashback to autumn 1002. Griffen harvests the Calf's Auram vis and three of four vis mushrooms, leaving one for next year. Seeking Captain Davey, he goes to Castletown with Sir Richard, Emeric, Fredrik, Aed and Nat. Sir Richard learns Davey last sailed in late autumn 1002, and gets the grogs out of trouble when the thief Tommy leaves stolen church silver at their table. By following one of the smuggler Riverman's couriers, Fredrik and Emeric learn that Davey was bound for Bruges and his friend Detmar. In 1002, Sigurd secretly fished up the faerie cloth and apples Davey had cast overboard as an offering, and storms wrecked the ship. Rising from the sea, Nehalennia, goddess of the North Sea, greeted Davey as her nephew and ordered him to restore her neglected shrine in Bruges. Davey sold his cargo to Detmar, who craved the apples, and spent two years and all his profits rebuilding the shrine on a remote headland after a Christian mob and a storm wrecked it, his messages home going unanswered. In 1005 Griffen's Terram magic joins the broken pieces seamlessly and hides the site from land, and Davey consecrates the temple with the last of his money. As Davey sails, Detmar is seen talking to a man in a broad-brimmed hat, who waves.
 >
 > **People:** [[Aed]], [[Captain Davey]], [[Detmar]], [[Emeric]], [[Fredrik]], [[Griffen]], [[Hotch]], [[Natalia]], [[Nehalennia]], [[Nelson]], [[Riverman]], [[Sigurd]], [[Sir Richard]], [[Sven]], [[The Lord of Shadows and Thorns]], [[Thurson]], [[Tommy]]
 >

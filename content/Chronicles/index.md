@@ -198,11 +198,19 @@ Every posted chapter, in posting order.
   <span class="chapter-summary">Jalen vanishes in a flash beneath the Burroo Ned; Griffen bargains with the Maid of Withering Winds for news of the Lezayre captives, and the magi explore Dael Kalash-Ned.</span>
 - [[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned]]  
   <span class="chapter-summary">The magi plunder Dael Kalash-Ned, learning they descend from its founders, and Jalen returns from Twilight; faerie wives bound there marry Tyvor and King Ragnall.</span>
-- [[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth]]
-- [[093 - Faroli Book 4, Chapter 21 -- 1004-1005]]
-- [[094 - Faroli Book 4, Chapter 22 -- Bag o' Demon]]
-- [[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey]]
-- [[096 - Faroli Book 4, Chapter 24 -- Purple Moths]]
-- [[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles]]
-- [[098 - Faroli Book 4, Chapter 26 -- Proving Grounds]]
-- [[099 - Faroli Book 4, Chapter 27 -- Sgoagh]]
+- [[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth]]  
+  <span class="chapter-summary">Sent by the king to Nebdon, Faroli rescues Sir Richard, Emeric and Nat from the bog witch Jenny Greenteeth, but the three children she took die when she is destroyed.</span>
+- [[093 - Faroli Book 4, Chapter 21 -- 1004-1005]]  
+  <span class="chapter-summary">Blackthorn sends thanks and vis for Lezayre, Emeric is cursed against strong drink, a stranger falls outside the gate, and at the 1005 council Ishaq becomes Disceptator.</span>
+- [[094 - Faroli Book 4, Chapter 22 -- Bag o' Demon]]  
+  <span class="chapter-summary">Four outcasts from starving Balhare bring a bag of withering seed-pod creatures to the abbey, are sent on to Father Cedric and then to Hotch, and find a welcome at Faroli.</span>
+- [[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey]]  
+  <span class="chapter-summary">Griffen finds Captain Davey in Bruges, where the sea goddess Nehalennia has kept him restoring her shrine for two years, and his magic completes the temple.</span>
+- [[096 - Faroli Book 4, Chapter 24 -- Purple Moths]]  
+  <span class="chapter-summary">In Scotland, Aemelia of Dachaigh Eòlais goes to Kirkmuirhill for vis spider webs; giant spiders kill the grog Owain before the webs are gathered.</span>
+- [[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles]]  
+  <span class="chapter-summary">Hotch joins King Ragnall's campaign against the rebel lords of the Isles, saves the king from a possessed bodyguard, and crumbles Castle Leòdamas to end the war.</span>
+- [[098 - Faroli Book 4, Chapter 26 -- Proving Grounds]]  
+  <span class="chapter-summary">Four restless grogs slip off to stop bandits at Onchan and face the Boar Prince; back home, the wounded mother griffon attacks the sheep and is killed.</span>
+- [[099 - Faroli Book 4, Chapter 27 -- Sgoagh]]  
+  <span class="chapter-summary">Riona brings Salmon's Eye's old Isle of Man vis sources; the magi harvest Corpus vis, wound the wyrm Sgoagh for Ignem vis, and lose the South Barrule frost.</span>

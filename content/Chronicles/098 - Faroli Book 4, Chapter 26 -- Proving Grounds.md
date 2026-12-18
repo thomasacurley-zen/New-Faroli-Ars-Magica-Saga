@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 98
+summary: "Four restless grogs slip off to stop bandits at Onchan and face the Boar Prince; back home, the wounded mother griffon attacks the sheep and is killed."
+description: "Four restless grogs slip off to stop bandits at Onchan and face the Boar Prince; back home, the wounded mother griffon attacks the sheep and is killed."
 seasons:
   - "1005-3 SUM"
 played:
@@ -15,6 +17,8 @@ source: https://rpggeek.com/thread/3756333/faroli-book-4-chapter-26-proving-grou
 
 > [!info] In this chapter
 > **Seasons:** [[1005-3 SUM]] · **Played:** 8/6/26, 8/13/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3756333/faroli-book-4-chapter-26-proving-grounds)
+>
+> **Summary:** Late summer 1005. At lunch Jalen goes on at length about his dispelling spell, Griffen admits Davey's profits are gone, and Hotch proposes repaying and reborrowing the Dael Kalash-Ned treasure indefinitely. The ferryman John asks for help, and Ishaq suggests Anghus's son Keelan as his apprentice. Harrel of Onchan asks for soldiers against bandits who have taken the village's livestock, but with Sir Richard away Isolda puts him off. Dory, Ilwan, Barnabas and Jonny slip away to help, swamping the ferry on the way, and in Port St. Mary Barnabas steals a sailor's money box while Dory starts a tavern brawl. North of Onchan they find the bandits' ruined fort, with dummies on watch, captured livestock being slaughtered, and blood-smeared feasters who claim to serve a prince who spares them the famine. When the bandits release a captive woman to hunt her, the grogs strike at their pursuers, killing the leader's group, but flee from the rest in a sudden storm. A huge boar-creature, the Boar Prince, cuts down the last bandit, praises Dory's hunt, asks her to serve him (she declines), and feasts, sharing his meat with her and Ilwan as the grogs slip away. Onchan has only thanks to give, and Alastair furiously punishes them and Aed. Later the injured, frenzied mother griffon, last living link to the original Faroli, attacks the sheep; Jalen's spells weaken her, she breaks through Griffen's ward, and she dies on Fotios's spear. Jalen collects her vis.
 >
 > **People:** [[Aed]], [[Alastair]], [[Alexios]], [[Barnabas]], [[Captain Davey]], [[Dory]], [[Fotios]], [[Fredrik]], [[Griffen]], [[Harrel]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Jonny Rife]], [[Keelan]], [[Maia]], [[Sir Richard]], [[The Boar Prince]]
 >

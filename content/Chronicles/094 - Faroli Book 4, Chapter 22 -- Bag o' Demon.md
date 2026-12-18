@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 94
+summary: "Four outcasts from starving Balhare bring a bag of withering seed-pod creatures to the abbey, are sent on to Father Cedric and then to Hotch, and find a welcome at Faroli."
+description: "Four outcasts from starving Balhare bring a bag of withering seed-pod creatures to the abbey, are sent on to Father Cedric and then to Hotch, and find a welcome at Faroli."
 seasons:
   - "1005-1 WIN"
 source: https://rpggeek.com/thread/3737976/faroli-book-4-chapter-22-bag-o-demon
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3737976/faroli-book-4-chapter-22-bag-o-demon
 
 > [!info] In this chapter
 > **Seasons:** [[1005-1 WIN]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3737976/faroli-book-4-chapter-22-bag-o-demon)
+>
+> **Summary:** January 1005, as Domnal tells it to Anghus. After the worst harvest in memory, Domnal the dowser, Hector, Sorenn and Boyd are the last left in Balhare. Sorenn, who sees what others can't, spots spiny pods on dried stalks that he says have arms, legs and wings, and weeds wither wherever they roll. Boyd smashes many, but Domnal bags three, remembering a priest's talk of a curse on the land. At Saint Maughold's Abbey, Brother Sylvanus feeds them and sends them with a letter to Father Cedric at Bishopscourt. On the way, near Ballaugh, Boyd and Hector scare off desperate robbers despite Sorenn trying to stop Boyd. Father Cedric gives them a purse and a letter to Hotch and sends them to the Calf. They ring the ferry bell, which barely makes a sound, see a griffon overhead and a griffon rider, and pass villagers preparing the second griffon festival and the smith's faerie wife, who is with child. At Faroli Domnal feels, for once, that he belongs. Hotch casts what may be a spell on the "bag o' demon," turns pale, and says he sees a whole swarm of them. Isolda, seemingly irked, puts them up, and Domnal declares it the finest ale of his life.
 >
 > **People:** [[Anghus]], [[Boyd]], [[Brother Cedric]], [[Brother Sylvanus]], [[Domnal]], [[Hector]], [[Hotch]], [[Isolda of Chelsea]], [[John]], [[Shailyn]], [[Sorenn]], [[Tyvor]]
 >

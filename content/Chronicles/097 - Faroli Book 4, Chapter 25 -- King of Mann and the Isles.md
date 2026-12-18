@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 97
+summary: "Hotch joins King Ragnall's campaign against the rebel lords of the Isles, saves the king from a possessed bodyguard, and crumbles Castle Leòdamas to end the war."
+description: "Hotch joins King Ragnall's campaign against the rebel lords of the Isles, saves the king from a possessed bodyguard, and crumbles Castle Leòdamas to end the war."
 seasons:
   - "1005-3 SUM"
 source: https://rpggeek.com/thread/3748787/faroli-book-4-chapter-25-king-of-mann-and-the-isle
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3748787/faroli-book-4-chapter-25-king-of-mann
 
 > [!info] In this chapter
 > **Seasons:** [[1005-3 SUM]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3748787/faroli-book-4-chapter-25-king-of-mann-and-the-isle)
+>
+> **Summary:** Summer 1005. Going to King Ragnall's court as his service, Hotch finds Castletown empty and the king campaigning in the north against rebel lords led by Sturri, uncle of the queen he put aside, while famine makes supplies scarce. Sir Finlo and Sir Aedan take Hotch, Sir Richard, Crispin, William, Fredrik and Emeric north by way of Belfast, telling tales of Ragnall's single combat with Jarl Gilli. In Belfast William loses at dice, admits to loaded dice and flees an angry tavern, while Sir Richard gets drunk. Leaving the harbor, Hotch's current speeds their ship past the Danish longships waiting to exact a toll, and his flame sets a Danish sail alight just as Fredrik's arrow falls short, so the crew credit Crispin's prayers with a miracle. On Islay the king quietly asks what Hotch can do. Hotch shatters a rebel's door on Skye, and crumbles a forged receipt bearing the king's seal, given by someone posing as the king. At a feast the king's bodyguard Sir Eric attacks him, and Hotch makes him drop his dagger; when he is pinned, a black mist streams from his mouth. Next morning, while other ships feint at the outer fort, Hotch, under a roof of his grogs' shields, touches Castle Leòdamas's keep and turns it to dust. Sturri surrenders, and the war is over.
 >
 > **People:** [[Brian Boru]], [[Crispin]], [[Dory]], [[Earl of Orkney]], [[Emeric]], [[Eric]], [[Fredrik]], [[Hotch]], [[Isolda of Chelsea]], [[Jarl Gilli]], [[Ragnall mac Gofraid]], [[Sir Aedan]], [[Sir Eric]], [[Sir Finlo]], [[Sir Richard]], [[Sturri]], [[Sven Forkbeard]], [[William]]
 >

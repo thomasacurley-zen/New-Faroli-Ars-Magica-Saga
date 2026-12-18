@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 99
+summary: "Riona brings Salmon's Eye's old Isle of Man vis sources; the magi harvest Corpus vis, wound the wyrm Sgoagh for Ignem vis, and lose the South Barrule frost."
+description: "Riona brings Salmon's Eye's old Isle of Man vis sources; the magi harvest Corpus vis, wound the wyrm Sgoagh for Ignem vis, and lose the South Barrule frost."
 seasons:
   - "1005-3 SUM"
   - "1005-4 AUT"
@@ -17,6 +19,8 @@ source: https://rpggeek.com/thread/3762839/faroli-book-4-chapter-27-sgoagh
 
 > [!info] In this chapter
 > **Seasons:** [[1005-3 SUM]], [[1005-4 AUT]] · **Played:** 8/20/26, 8/27/26, 9/3/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3762839/faroli-book-4-chapter-27-sgoagh)
+>
+> **Summary:** Late summer and early autumn 1005. Riona of House Diedne arrives from Salmon's Eye, where tensions in the Hibernian Tribunal center on mistrust of her House. She brings a record of a pleasant magus named Rhodour who once lived on the mist-shrouded Calf, and offers Faroli several vis sources on the Isle of Man, Salmon's Eye taking each one's first harvest. Ishaq, with Fotios, Aed, Daire, Domnal and Boyd, waits for a dark-moon night in the Curragh near Sulby, where the mire traps the grogs. On the next cloudy night spirits of despair overcome the others, and Ishaq alone gathers the Corpus vis oil. Jalen, Riona, Leofric, Nat, Dory and Riona's grog Connla walk on the water of the Curragh Mooar, quarreling, until the forty-foot wyrm Sgoagh emerges. Nat's arrow, Jalen's spell and the grogs' blows wound it, and Dory chases it into deep water, leaving Ignem vis scales for Riona. Griffen, his grog Laisren having vanished, takes Bjorn, Jonny and Ilwan to South Barrule. While Bjorn meets the village maiden Kaithlyn, Griffen, shaken by the mournful wind, loses the Auram frost when Tyvor's silver scraper breaks. Jalen's new spell opens the sealed grimoire of Riona's late parens Cormac, revealing cryptic prophecies by the maga Orla and Cormac's note on helping his friend Ciaran with a ritual cast without Parma Magica. Warned of a threat from the Flambeau of Laimbaird, Riona asks to stay longer at Faroli, to Jalen's delight.
 >
 > **People:** [[Aed]], [[Alastair]], [[Bjorn]], [[Boyd]], [[Ciaran]], [[Connla]], [[Cormac]], [[Daire]], [[Domnal]], [[Dory]], [[Fotios]], [[Griffen]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Jalen]], [[John]], [[Jonny Rife]], [[Kaithlyn]], [[Laisren]], [[Leofric]], [[Natalia]], [[Orla]], [[Rhodour]], [[Riona ex Diedne]], [[Tyvor]]
 >

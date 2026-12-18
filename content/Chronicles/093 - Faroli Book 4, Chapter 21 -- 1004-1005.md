@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 93
+summary: "Blackthorn sends thanks and vis for Lezayre, Emeric is cursed against strong drink, a stranger falls outside the gate, and at the 1005 council Ishaq becomes Disceptator."
+description: "Blackthorn sends thanks and vis for Lezayre, Emeric is cursed against strong drink, a stranger falls outside the gate, and at the 1005 council Ishaq becomes Disceptator."
 seasons:
   - "1004-4 AUT"
   - "1005-1 WIN"
@@ -16,6 +18,8 @@ source: https://rpggeek.com/thread/3734790/faroli-book-4-chapter-21-10041005
 
 > [!info] In this chapter
 > **Seasons:** [[1004-4 AUT]], [[1005-1 WIN]] · **Played:** 6/25/26, 7/2/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3734790/faroli-book-4-chapter-21-10041005)
+>
+> **Summary:** November 1004 to January 1005. The redcap Klanah brings Blackthorn's thanks for the warning about Lezayre, two pawns of Vim vis, word that King Ragnall's ships are taking the survivors home, and a request for news of diabolists called Ceanna, Giorstag and "the Speaker." In Castletown Isolda introduces Gerard to her contacts, and the smitten Murchad warns her that a foreigner, perhaps Greek, has been asking about Faroli. Flynn tells Tyvor that his child by Shailyn probably won't be normal, and the delighted smith asks him to be godfather. A faerie in crow form gives Emeric a "gift": strong drink will make him retch, though two small beers are safe. Dory, Ratter (now asking to be called Ilwan) and Jonny, unrecognized by Sir Richard, vow to prove themselves. On the last night of the year Ratter sees a short, stout figure fall outside the gate and flee toward the woods. At the 1005 council Ishaq is elected Disceptator and takes charge with a stately manner. Isolda worries about repaying the Dael Kalash-Ned treasure, Hotch's proposal of a seven-year term becomes three years from next year, and nobody followed up on Gram's head. Aston will distill vis, Jalen will create a dispelling spell, Flynn will visit Hibernia, Griffen will look for Captain Davey, and Hotch will spend time at the king's court.
 >
 > **People:** [[Aed]], [[Alastair]], [[Alexios]], [[Aston]], [[Bellicus ex Tremere]], [[Bug]], [[Captain Davey]], [[Ceanna]], [[Dory]], [[Emeric]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Gerard]], [[Giorstag]], [[Gram]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Jonny Rife]], [[Klanah]], [[Leofric]], [[Leser]], [[Murchad]], [[Natalia]], [[Ragnall mac Gofraid]], [[Shailyn]], [[Sir Richard]], [[Tyvor]]
 >

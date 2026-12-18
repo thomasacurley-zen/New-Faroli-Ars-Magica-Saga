@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 92
+summary: "Sent by the king to Nebdon, Faroli rescues Sir Richard, Emeric and Nat from the bog witch Jenny Greenteeth, but the three children she took die when she is destroyed."
+description: "Sent by the king to Nebdon, Faroli rescues Sir Richard, Emeric and Nat from the bog witch Jenny Greenteeth, but the three children she took die when she is destroyed."
 seasons:
   - "1004-4 AUT"
 played:
@@ -15,6 +17,8 @@ source: https://rpggeek.com/thread/3728688/faroli-book-4-chapter-20-jenny-greent
 
 > [!info] In this chapter
 > **Seasons:** [[1004-4 AUT]] · **Played:** 6/11/26, 6/18/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3728688/faroli-book-4-chapter-20-jenny-greenteeth)
+>
+> **Summary:** October 1004. Jalen gives Hotch the concealing cloak from Amergin in thanks for his loyalty. Jonny picks Aed's footlocker, finds golden eggshells, breaks off pieces and offers Gerard a cut for help selling them to the church in Castletown, while Griffen, busy as Disceptator, lets the monthly renewal of the wall sealing off Noctis's tunnels slip. At Nebdon, near the head of the River Neb, the boys Merton, Will and Little Will see the bullies Mridul, Kurt and Alice vanish in a burst of muck from a huge flat stone in the bog. Summoned by the king's seal, Griffen, Ishaq, Sir Richard and grogs go to Nebdon, where the villagers are glad to be rid of the missing children. Old Pinker says the whistling on the wind recalls Jenny Greenteeth, a witch who took children until she vanished some forty years ago, after a robed stranger who looked like Ishaq came nosing around. The magi uncover the stone, a ceremonial ring carved to contain water faeries, and sense a regio nearby. At dusk Jenny takes Sir Richard, Emeric and Nat one by one, and nearly kills Alexios. Flynn returns with Griffen, Ishaq and fresh grogs, protecting them all with Wrappings of Metaphysical Iron, and they find her cottage, where the stolen children lie bound and maimed. Gifts of flowers soften Jenny into releasing the three Faroli folk, but when she refuses to give up the children the magi and grogs attack, and Bollox shatters her skull. The blast as she bursts kills the children, and the group flees the rising whistle.
 >
 > **People:** [[Aed]], [[Alexios]], [[Alice]], [[Amergin]], [[Big Will]], [[Bollox]], [[Emeric]], [[Etta]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Gerard]], [[Giles]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[James]], [[Jenny Greenteeth]], [[John]], [[Jonny Rife]], [[Kurt]], [[Laisren]], [[Leofric]], [[Little Will]], [[Merton]], [[Mridul]], [[Natalia]], [[Noctis]], [[Pinker]], [[Rhodour]], [[Roland]], [[Sir Richard]], [[Will]], [[William]], [[Willis]]
 >

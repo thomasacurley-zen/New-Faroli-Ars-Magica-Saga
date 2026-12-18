@@ -80,7 +80,9 @@ notes in braces, no speculation), after reading the chapter in full:
 - `> **Summary:**` in the "In this chapter" box, after the Seasons line: one paragraph, starting with
   the season (e.g. "Spring 1002.").
 
-Sample done and shown to Tom for approval: ch. 69 (18 Dec 2026). Other chapters wait for his go-ahead.
+All chapters (1–99) have both summaries, plus the one-liner in `content/Chronicles/index.md` as
+`<span class="chapter-summary">…</span>` under each link (done 18 Dec 2026). Add them to every new
+chapter as part of step 2 of "Adding a new chapter".
 
 ## Summary progress
 
