@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 49
+summary: "Hotch and three grogs help a tiny village whose spring piglet offering went wrong, kill a giant red-eyed boar, and meet a mysterious girl in the fields."
+description: "Hotch and three grogs help a tiny village whose spring piglet offering went wrong, kill a giant red-eyed boar, and meet a mysterious girl in the fields."
 played:
   - "01/09/2025"
 source: https://rpggeek.com/thread/3446442/faroli-book-3-chapter-4-pig-trouble
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3446442/faroli-book-3-chapter-4-pig-trouble
 
 > [!info] In this chapter
 > **Played:** 01/09/2025 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3446442/faroli-book-3-chapter-4-pig-trouble)
+>
+> **Summary:** Old Isbin and Roy from a tiny village north of Cregneash ask Faroli for help against mysterious attacks, and Hotch takes Fredrik, Emeric and the new grog Crispin to investigate. The elder Talik blames the absence of the wise man who usually comes for their spring piglet offering, and huge hoofprints show that something the size of an ox flattened their barn, though Mann has no wild boars. Crossing fields whose crops are unusually far along, Fredrik spots a girl who vanishes and leaves a grass charm, then hits him with a clod of dirt when he gives up looking for her. Fredrik's loud pig call draws a monstrous red-eyed boar, whose magic parts Hotch's Mighty Torrent of Water. Fredrik's arrows, the grogs' spears and a log Hotch conjures in its path bring it down. Hotch gathers its Animal vis into a tusk, and the meat is butchered in Cregneash. Next morning Crispin returns to look for the girl and finds the crops suddenly much less healthy, and John makes him wait four hours for the ferry.
 >
 > **People:** [[Crispin]], [[Emeric]], [[Fredrik]], [[Hotch]], [[John]], [[Old Isbin]], [[Pig Village Wise Man]], [[Roy]], [[Talik]]
 >

@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 46
+summary: "The new magi find Rhodour's Library Vault behind a waterfall at the January full moon, unlock it with Faroli's three badges, and bring back a chest of books."
+description: "The new magi find Rhodour's Library Vault behind a waterfall at the January full moon, unlock it with Faroli's three badges, and bring back a chest of books."
 played:
   - "11/21/2024"
 source: https://rpggeek.com/thread/3419482/faroli-book-3-chapter-1-behind-the-waterfall
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3419482/faroli-book-3-chapter-1-behind-the-wa
 
 > [!info] In this chapter
 > **Played:** 11/21/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3419482/faroli-book-3-chapter-1-behind-the-waterfall)
+>
+> **Summary:** September 1000 to February 1001, as Fredrik and Jalen tell it. The magi wait at the waterfall at the head of the Claimew for the Blue Moon in September, but nothing happens; neither Flynn nor Jalen's faerie follower can enter the valley. At the January full moon, double doors appear behind the falls. Inside, a statue of Rhodour holding a glowing orb speaks when the doors swing shut: the vault holds Faroli's library, his friend Kasmir died exploring it, its inner door needs the Gatekeeper's, Captain's and Seneschal's badges, and the doors will now appear at every full moon's zenith. In February, with Sir Richard's badge and a quill Aston has identified as the Seneschal's Badge, they open the door. They find a scroll of Faroli's history, then a dark, silent chamber split by a bottomless chasm. Jalen floats himself across with a spell he need not concentrate on, ignoring a blinding flash and boom at the midpoint, and brings back a chest of books, including summae on Auram, Aquam, Mentem and Magic Theory. Doors beyond are marked Library and Elemental Forges; grogs who were not there before cannot see the vault at all.
 >
 > **People:** [[Aston]], [[Bollox]], [[Emeric]], [[Flynn]], [[Fredrik]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[John]], [[Rhodour]], [[Roland]], [[Sir Richard]]
 >

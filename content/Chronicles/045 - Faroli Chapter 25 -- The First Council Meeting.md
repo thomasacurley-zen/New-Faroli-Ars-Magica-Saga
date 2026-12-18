@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 45
+summary: "Flynn gauntlets the apprentices as Merinita magi with showy spontaneous spells, casts Faroli's Aegis, and chairs a muddled first council meeting."
+description: "Flynn gauntlets the apprentices as Merinita magi with showy spontaneous spells, casts Faroli's Aegis, and chairs a muddled first council meeting."
 played:
   - "11/14/2024"
 source: https://rpggeek.com/thread/3408026/faroli-chapter-25-the-first-council-meeting
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3408026/faroli-chapter-25-the-first-council-m
 
 > [!info] In this chapter
 > **Played:** 11/14/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3408026/faroli-chapter-25-the-first-council-meeting)
+>
+> **Summary:** Winter solstice 1000, as Jalen tells it. On the day before the solstice, with his Eire contacts' backing, Flynn briefly takes each apprentice as his own and gauntlets them in the faerie-aura courtyard by having each cast an impressive spontaneous spell. Hotch raises a geyser shaped like a griffon, Jalen decays every fallen leaf, Aston conjures a wooden griffon, Gram puts Aston to sleep, and Griffen turns a sheep into a bewildered man. Flynn teaches them Parma Magica, making them magi of House Merinita, and Jalen rejoices that the guardian statue now leaves them alone. At dawn Flynn casts the Aegis of the Hearth around both the keep and the faerie courtyard, and the first council meeting follows. Flynn swears in, declares Faroli's intent to join the Hibernian Tribunal, and admits the others, Jalen first; the faerie knight's sword becomes their cathach. Then Flynn retires to his wine, and talk of seasons of covenant service, vis, copying spells, learning the Code and trading for books goes in circles, with Gram talking over everyone. They agree to bring proposals to a later meeting.
 >
 > **People:** [[Aston]], [[Bollox]], [[Flynn]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[Sir Dolyn]], [[The Queen]]
 >

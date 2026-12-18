@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 41
+summary: "Told by Fredrik: plague strikes Davey, Griffen and Gram in Chester; Hotch burns out the rat-creatures in a tavern cellar and they flee a hostile priest."
+description: "Told by Fredrik: plague strikes Davey, Griffen and Gram in Chester; Hotch burns out the rat-creatures in a tavern cellar and they flee a hostile priest."
 played:
   - "08/18/2024"
 source: https://rpggeek.com/thread/3364937/faroli-chapter-20b-pestilence-in-chester
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3364937/faroli-chapter-20b-pestilence-in-ches
 
 > [!info] In this chapter
 > **Played:** 08/18/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3364937/faroli-chapter-20b-pestilence-in-chester)
+>
+> **Summary:** As Fredrik tells it, continuing his tale: back in Chester, Captain Davey, Griffen and Gram fall sick with fever and black sores. Hotch and Fredrik pass over the quack Osbert, whom Hotch leaves babbling with a tied tongue, and find the healer Eadric, who has no cure but says the sickness began out of season six weeks ago at the Broken Teapot, after a ship came in. Rats are later found burnt in the street, apparently having attacked Eadric and burst into flame, and townsfolk start muttering about the Faroli men. At the boarded-up Broken Teapot, among gnawed bodies, Hotch soaks the cellar in conjured oil; rats pour in and clump together on three giant rats into rat-men, and Hotch sets it all ablaze and jams the hatch. That night Hotch sets fire to a man watching from the alley, then puts it out, and he turns out to be a knight who had been with a priest. At first light the sick are somewhat better, and they slip away on Davey's ship as the priest glares from the docks.
 >
 > **People:** [[Captain Davey]], [[Eadric]], [[Emeric]], [[Fredrik]], [[Gram]], [[Griffen]], [[Hotch]], [[Osbert]], [[The Ratman]]
 >

@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 47
+summary: "Told by Thurson: in Dublin the faerie lord's gremlins shrink Captain Davey, and on the voyage home Turnip's warnings keep coming true until Sven throws him overboard."
+description: "Told by Thurson: in Dublin the faerie lord's gremlins shrink Captain Davey, and on the voyage home Turnip's warnings keep coming true until Sven throws him overboard."
 played:
   - "12/19/2024"
 source: https://rpggeek.com/thread/3427422/faroli-book-3-chapter-3-the-tale-of-turnip
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3427422/faroli-book-3-chapter-3-the-tale-of-t
 
 > [!info] In this chapter
 > **Played:** 12/19/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3427422/faroli-book-3-chapter-3-the-tale-of-turnip)
+>
+> **Summary:** As Thurson tells John: Captain Davey sells much of the faerie lord's cloth and apples in Dublin, including a cider deal with a brewer. At the market, children who keep tagging Davey shrink him with each touch until Turnip shouts that they are the faerie lord's gremlins. Sven and Davey shove two into the sea, where they vanish in steam; when the crowd cries murder, Sven persuades the guardsmen the children are pickpockets, and Nelson races the goods wagon away from the gremlins. At sea Davey offers apples and cloth to the waters. Then Turnip asks whether he should warn them of pirates, sea monsters and storms, and each one appears: Davey runs the pirates onto hidden rocks and beaches the ship in a muddy creek to escape a long-necked sea monster. As a storm builds, Sven throws Turnip overboard; no trace of him is found, and the storm never comes. Thurson later realizes that what Turnip names turns up.
 >
 > **People:** [[Captain Davey]], [[Jenson]], [[John]], [[Nelson]], [[Sigurd]], [[Sven]], [[The Lord of Shadows and Thorns]], [[Thurson]], [[Turnip]]
 >

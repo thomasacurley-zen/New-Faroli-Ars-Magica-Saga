@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 44
+summary: "Flynn and Davey deliver grain and dancing girls to the Lord of Shadows and Thorns, catch him short of cloth before his Lady, and gain the lackey Turnip."
+description: "Flynn and Davey deliver grain and dancing girls to the Lord of Shadows and Thorns, catch him short of cloth before his Lady, and gain the lackey Turnip."
 played:
   - "10/24/2024"
 source: https://rpggeek.com/thread/3401511/faroli-chapter-24-thorns-and-ice
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3401511/faroli-chapter-24-thorns-and-ice
 
 > [!info] In this chapter
 > **Played:** 10/24/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3401511/faroli-chapter-24-thorns-and-ice)
+>
+> **Summary:** To pay for the grain promised to the Lord of Shadows and Thorns, Flynn makes salt, more and more of it magical, and Captain Davey trades it in Exeter and London. Davey also hires two indebted women, Bernice and the sweet Helen, as the promised dancing girls. On the voyage home they find themselves before the Lord's throne, now set in the flowing water below a waterfall. A fox-like judge rules that delivering the grain is their duty but that the portal must stay put, and an enlarged and suddenly eloquent Bollox carries the sacks through. When Bernice stumbles, the Lord tries to cage her and the cage falls apart. He tries to stall on the promised apples and cloth and chokes Flynn through his jug again, but the judge sides with them. Then the Lady of Mist and Ice arrives, ices over the water, scolds the Lord about dancing girls, and asks pointedly about Bollox's sword and the gem in Flynn's pouch. Flynn points out there are only 90 bolts of cloth; the shamed Lord forfeits the dancing girls and owes the rest, and future years' tribute becomes just two dancing men. The much-kicked lackey Turnip leaves with them, swearing allegiance to Davey.
 >
 > **People:** [[Bernice]], [[Bollox]], [[Captain Davey]], [[Flynn]], [[Helen]], [[The Lady of Mist and Ice]], [[The Lord of Shadows and Thorns]], [[Turnip]]
 >

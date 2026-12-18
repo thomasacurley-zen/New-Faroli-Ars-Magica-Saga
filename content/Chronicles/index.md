@@ -89,19 +89,29 @@ Every posted chapter, in posting order.
   <span class="chapter-summary">Told by Fredrik: the apprentices sail to Chester, meet a sinister rat man, and travel to the box they buried near Rileh, but find it disturbed and leave it.</span>
 - [[040 - Faroli Chapter 21 -- To Castle Town]]  
   <span class="chapter-summary">Calf farmers take wool to Castletown, win a toll dispute with the King's men's help, and drive off a buggane with a tailless cat, a pitchfork and a hoe.</span>
-- [[041 - Faroli Chapter 20B -- Pestilence in Chester]]
-- [[042 - Faroli Chapter 22 -- Strangeness in Exeter]]
-- [[043 - Faroli Chapter 23 -- Where's Flynn Been All This Time]]
-- [[044 - Faroli Chapter 24 -- Thorns and Ice]]
-- [[045 - Faroli Chapter 25 -- The First Council Meeting]]
+- [[041 - Faroli Chapter 20B -- Pestilence in Chester]]  
+  <span class="chapter-summary">Told by Fredrik: plague strikes Davey, Griffen and Gram in Chester; Hotch burns out the rat-creatures in a tavern cellar and they flee a hostile priest.</span>
+- [[042 - Faroli Chapter 22 -- Strangeness in Exeter]]  
+  <span class="chapter-summary">Told by the crewman Thurson: Captain Davey sails to Exeter for the faerie lord's grain, braving strange storms, a vanishing wall, frenzied attackers and tooth-stealing faeries.</span>
+- [[043 - Faroli Chapter 23 -- Where's Flynn Been All This Time]]  
+  <span class="chapter-summary">In Eire, Flynn carries Morgana of Kilfenora's truce letter to the nymph Callianassa, defeats a faerie knight, and helps the ghost of Crifaris's apprentice find rest.</span>
+- [[044 - Faroli Chapter 24 -- Thorns and Ice]]  
+  <span class="chapter-summary">Flynn and Davey deliver grain and dancing girls to the Lord of Shadows and Thorns, catch him short of cloth before his Lady, and gain the lackey Turnip.</span>
+- [[045 - Faroli Chapter 25 -- The First Council Meeting]]  
+  <span class="chapter-summary">Flynn gauntlets the apprentices as Merinita magi with showy spontaneous spells, casts Faroli's Aegis, and chairs a muddled first council meeting.</span>
 
 ## Book 3
 
-- [[046 - Faroli Book 3 Chapter 1 -- Behind the Waterfall]]
-- [[047 - Faroli Book 3 Chapter 3 -- The Tale of Turnip]]
-- [[048 - Faroli Book 3 Chapter 2 -- The Library]]
-- [[049 - Faroli Book 3 Chapter 4 -- Pig Trouble]]
-- [[050 - Faroli Book 3 Chapter 5 -- Caligo a Salus]]
+- [[046 - Faroli Book 3 Chapter 1 -- Behind the Waterfall]]  
+  <span class="chapter-summary">The new magi find Rhodour's Library Vault behind a waterfall at the January full moon, unlock it with Faroli's three badges, and bring back a chest of books.</span>
+- [[047 - Faroli Book 3 Chapter 3 -- The Tale of Turnip]]  
+  <span class="chapter-summary">Told by Thurson: in Dublin the faerie lord's gremlins shrink Captain Davey, and on the voyage home Turnip's warnings keep coming true until Sven throws him overboard.</span>
+- [[048 - Faroli Book 3 Chapter 2 -- The Library]]  
+  <span class="chapter-summary">In the Library Vault a strange Librarian fetches books by title; Aston gets lost for months among the shelves, and Jalen is frozen for hours by a powerful Perdo book.</span>
+- [[049 - Faroli Book 3 Chapter 4 -- Pig Trouble]]  
+  <span class="chapter-summary">Hotch and three grogs help a tiny village whose spring piglet offering went wrong, kill a giant red-eyed boar, and meet a mysterious girl in the fields.</span>
+- [[050 - Faroli Book 3 Chapter 5 -- Caligo a Salus]]  
+  <span class="chapter-summary">In 997, Ogden of Salus a Caligo goes to Cornwall for vis mushrooms that have vanished, and his party fights off swarms of silver-speared pixies.</span>
 - [[051 - Faroli Book 3 Chapter 6 -- Old Grogs]]
 - [[052 - Faroli Book 3, Chapter 7 -- Admission]]
 - [[053 - Faroli Book 3 Chapter 8 -- Peregrination]]

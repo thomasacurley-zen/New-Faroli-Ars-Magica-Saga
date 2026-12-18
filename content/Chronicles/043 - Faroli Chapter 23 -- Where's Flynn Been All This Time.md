@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 43
+summary: "In Eire, Flynn carries Morgana of Kilfenora's truce letter to the nymph Callianassa, defeats a faerie knight, and helps the ghost of Crifaris's apprentice find rest."
+description: "In Eire, Flynn carries Morgana of Kilfenora's truce letter to the nymph Callianassa, defeats a faerie knight, and helps the ghost of Crifaris's apprentice find rest."
 played:
   - "10/17/2024"
 source: https://rpggeek.com/thread/3390749/faroli-chapter-23-wheres-flynn-been-all-this-time
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3390749/faroli-chapter-23-wheres-flynn-been-a
 
 > [!info] In this chapter
 > **Played:** 10/17/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3390749/faroli-chapter-23-wheres-flynn-been-all-this-time)
+>
+> **Summary:** In Eire. As Flynn leaves Dublin, the battered crow Corvus leads him and Bollox away to the maga Morgana, a friend of his old master. On the road Flynn meets Aldrich, apprentice of the long-missing Merinita magus Crifaris, who says he has been waiting days for his master, who went to meet Diros of House Tremere. At the covenant of Kilfenora, Morgana, still looking young after eighty years, says Crifaris vanished over two years ago, and asks Flynn to carry a sealed message to the nymph Callianassa, whom he once rescued, in return for her support for Faroli in the Hibernian Tribunal. A friendly village and Brother Maynard, who prays that Aldrich may find rest, see them on. A faerie knight who multiplies into seven blocks the road; Flynn enlarges Bollox and finally blasts the knight off the ground with Earth's Carbuncle, shredding him, and Bollox takes his huge sword. In a storm the rain falls through Aldrich, who remembers that Diros's paralysis spell held him invisible and frozen until he died, and he fades away. Callianassa welcomes the truce letter and pays Flynn sixty silver coins to settle an old debt. Flynn recovers the invisible gem Aldrich carried and returns via Dublin after three weeks at Kilfenora.
 >
 > **People:** [[Aldrich]], [[Bollox]], [[Brother Maynard]], [[Callianassa]], [[Corvus]], [[Crifaris]], [[Diros of House Tremere]], [[Flynn]], [[Morgana]], [[The Faerie Knight]]
 >

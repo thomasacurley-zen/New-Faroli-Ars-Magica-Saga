@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 48
+summary: "In the Library Vault a strange Librarian fetches books by title; Aston gets lost for months among the shelves, and Jalen is frozen for hours by a powerful Perdo book."
+description: "In the Library Vault a strange Librarian fetches books by title; Aston gets lost for months among the shelves, and Jalen is frozen for hours by a powerful Perdo book."
 seasons:
   - "1001-2 SPR"
   - "1001-3 SUM"
@@ -15,6 +17,8 @@ source: https://rpggeek.com/thread/3429674/faroli-book-3-chapter-2-the-library
 
 > [!info] In this chapter
 > **Seasons:** [[1001-2 SPR]], [[1001-3 SUM]] · **Played:** 12/05/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3429674/faroli-book-3-chapter-2-the-library)
+>
+> **Summary:** Spring and summer 1001. Haunted by visions of burning and being crushed, Gram and Griffen return to the vault with the others; Aston joins logs into a narrow bridge over the chasm, and they crawl across roped together. Behind the Library door lies an endless maze of sunlit rooms whose shelves change when no one looks. A kindly old Librarian will fetch any book whose title they name, though not one that exists in only a single copy, and warns them not to wander. Aston steps through an arch and vanishes. Jalen asks for an advanced Perdo book, and when he takes it he freezes in place for hours. Griffen glimpses a five-sided room of four carved doors behind the Elemental Forges door and backs away. As the moon sets, Griffen stays behind for Aston while the others leave. At the next full moon they learn no time passes inside while the doors are gone. Jalen keeps a monthly vigil with Emeric and Fredrik, and in June Aston finally walks out, sure he has learned the library's secret and only asking how long he was gone this time.
 >
 > **People:** [[Aston]], [[Emeric]], [[Fredrik]], [[Gram]], [[Griffen]], [[Jalen]], [[Rhodour]], [[Roland]], [[The Queen]], [[Vault Librarian]]
 >

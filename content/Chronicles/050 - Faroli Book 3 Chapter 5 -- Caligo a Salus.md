@@ -5,11 +5,15 @@ aliases:
 tags:
   - chronicle
 number: 50
+summary: "In 997, Ogden of Salus a Caligo goes to Cornwall for vis mushrooms that have vanished, and his party fights off swarms of silver-speared pixies."
+description: "In 997, Ogden of Salus a Caligo goes to Cornwall for vis mushrooms that have vanished, and his party fights off swarms of silver-speared pixies."
 source: https://rpggeek.com/thread/3446448/faroli-book-3-chapter-5-caligo-a-salus
 ---
 
 > [!info] In this chapter
 > **Posted:** [RPGGeek](https://rpggeek.com/thread/3446448/faroli-book-3-chapter-5-caligo-a-salus)
+>
+> **Summary:** Spring 997. From the covenant of Salus a Caligo, which secretly imprisons an ancient demon and badly needs vis, the giant-blooded Terram magus Ogden goes with the apprentice Edgar and the grogs Finley and Redd to Hentworth on the Tamar in Cornwall, to gather silver vis mushrooms that sprout around the standing stones every third year. Edgar joins the village children's game of Bulldog with Marcus, a bulging-eyed boy whom Finley suspects is part faerie, and uses magic to win. They find only one silver mushroom, though Edgar's second sight glimpses ghostly ones that are gone, and Marcus says nobody has picked them. Far from town, a hand-sized winged faerie stabs Redd with a barbed silver spear, and Ogden's Crystal Dart crushes it. In the reeds a swarm of a dozen attacks, and they kill most of them, trapping one in a bag. Ogden sees that their bodies hold something like the potential vis of an aura. When Edgar sees shimmering over every hill, they retreat, wondering whether the mushrooms became the pixies, and head for Misthaven, setting in motion the events of the later Misthaven chapters.
 >
 > **People:** [[Edgar]], [[Finley]], [[Marcus]], [[Ogden]], [[Redd]]
 >

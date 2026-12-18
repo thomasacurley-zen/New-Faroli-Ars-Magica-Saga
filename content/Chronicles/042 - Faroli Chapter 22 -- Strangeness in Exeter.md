@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 42
+summary: "Told by the crewman Thurson: Captain Davey sails to Exeter for the faerie lord's grain, braving strange storms, a vanishing wall, frenzied attackers and tooth-stealing faeries."
+description: "Told by the crewman Thurson: Captain Davey sails to Exeter for the faerie lord's grain, braving strange storms, a vanishing wall, frenzied attackers and tooth-stealing faeries."
 played:
   - "09/19/2024"
 source: https://rpggeek.com/thread/3373776/faroli-chapter-22-strangeness-in-exeter
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3373776/faroli-chapter-22-strangeness-in-exet
 
 > [!info] In this chapter
 > **Played:** 09/19/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3373776/faroli-chapter-22-strangeness-in-exeter)
+>
+> **Summary:** As Thurson tells John: Captain Davey must find a hundred bushels each of rye, oats and hops for the faerie lord but has little coin, so he sails his new crew of Nelson, Sven, Jenson, Thurson and Sigurd to Exeter. A storm that defies the wind melts away, Nelson goes overboard after seeing a lady in a gown and is hauled back, and Exeter stays hidden in the mist until Davey spots it. Davey's friend Larson agrees on credit to supply oats and some rye. On the way to the hop grower Grady, an old woman and then a young shepherd attack Davey in a frenzy, and the shepherd dies when he falls on a rock. A wall of stakes blocks the path overnight and is gone by morning. Grady agrees to gather 100 bushels of hops for half payment on delivery. On the way back three farmers attack them, and two little red-hatted faeries appear; Davey lifts one by its hat and forces them to return the front tooth a frog stole from his mouth, then pushes it back into his gum. They load 50 bushels each of oats and hops, and the ship's leaky planks have mysteriously sealed.
 >
 > **People:** [[Captain Davey]], [[Flynn]], [[Grady]], [[Jenson]], [[John]], [[Larson]], [[Nelson]], [[Red-hat Gnomes]], [[Sigurd]], [[Sven]], [[Thurson]]
 >
