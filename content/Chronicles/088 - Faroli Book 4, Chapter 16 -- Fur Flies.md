@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 88
+summary: "Crispin returns from the monastery; Faroli's grogs face the buggane at Cregneash twice, until Flynn summons it back and Alexios and Sir Richard kill it."
+description: "Crispin returns from the monastery; Faroli's grogs face the buggane at Cregneash twice, until Flynn summons it back and Alexios and Sir Richard kill it."
 seasons:
   - "1004-2 SPR"
 source: https://rpggeek.com/thread/3679719/faroli-book-4-chapter-16-fur-flies
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3679719/faroli-book-4-chapter-16-fur-flies
 
 > [!info] In this chapter
 > **Seasons:** [[1004-2 SPR]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3679719/faroli-book-4-chapter-16-fur-flies)
+>
+> **Summary:** Late spring 1004. Crispin returns from his year at the monastery, foot intact and very pious. On a selling trip to Castletown, Dory earns big tips helping at a tavern while Barnabas lifts a drunk's purse. Returning at dusk, they find Cregneash shuttered, and Old Nan warns that the buggane is about. Alexios insists on facing it. The buggane rises behind Dory and nearly kills her, and when Alexios's poleaxe bites into it, it vanishes in a burst of fur. The villagers don't believe it is dead. The next night Flynn, Griffen, Sir Richard and the grogs return, and in the midnight rain the buggane looms behind Bollox. Wounded again, it vanishes again, so Flynn follows its glowing tracks with Intellego Vim and, using the green gem from Hibernia, summons it back. As it grabs for Flynn, Alexios's poleaxe and Sir Richard's sword finally kill it. Flynn takes three pawns of Animal vis from the body, and Cregneash won't forget the buggane slayers.
 >
 > **People:** [[Alexios]], [[Barnabas]], [[Bollox]], [[Captain Davey]], [[Crispin]], [[Dory]], [[Flynn]], [[Gerard]], [[Griffen]], [[Ishaq bar Ishodahd]], [[John]], [[Jonny Rife]], [[Laisren]], [[Leofric]], [[Old Nan]], [[Sir Richard]]
 >

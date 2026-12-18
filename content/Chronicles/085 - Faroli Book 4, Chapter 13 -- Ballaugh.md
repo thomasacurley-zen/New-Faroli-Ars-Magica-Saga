@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 85
+summary: "Amergin gives Jalen a concealing cloak; Faroli's grogs keep watch at Ballaugh for Lord Phillip, kill a black wolf, and catch three orphans haunting an old manor, one of them Gifted."
+description: "Amergin gives Jalen a concealing cloak; Faroli's grogs keep watch at Ballaugh for Lord Phillip, kill a black wolf, and catch three orphans haunting an old manor, one of them Gifted."
 seasons:
   - "1003-4 AUT"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3656472/faroli-book-4-chapter-13-ballaugh
 
 > [!info] In this chapter
 > **Seasons:** [[1003-4 AUT]] · **Played:** 1/22/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3656472/faroli-book-4-chapter-13-ballaugh)
+>
+> **Summary:** September to November 1003. At Warbler's Way, where Flynn was apprenticed and his parens has recently died, the rescued magus Amergin gives Jalen a cloak that blends its wearer into the background and urges him home, since tensions in the Order are high. Short of coin, Isolda lends Alastair, Alexios and Nat to Lord Phillip to guard Ballaugh, up the Malan River from Jurby, despite the bailiff Ingvold's contempt for "wizard spawn." They return two donkeys stolen by the children Heidi and Soren, Nat saves Soren's father from a capsized fishing boat, and they kill a huge black wolf like the one in the Maid's realm. When thefts pile up and black mist rises from old Somnal's abandoned manor, they brave a house full of booby traps, a shadow army of brooms and helmets, and a barrel of rats. In the cellar they find three orphans, Agnes, Wally and little Fib, who set it all up. Agnes's parents died when the toll tower burned, and Fib escaped strange cloaked pursuers. The children work off their thefts, a friendlier Ingvold sends them to Faroli, and outside its gate Fib giggles as a rock turns to water in his hand.
 >
 > **People:** [[Agnes]], [[Alastair]], [[Alexios]], [[Amergin]], [[Burke]], [[Fib]], [[Flann Mainistrech]], [[Flynn]], [[Gus]], [[Heidi]], [[Hotch]], [[Ilwan]], [[Ingvold]], [[Isolda of Chelsea]], [[Jalen]], [[Lester]], [[Lord Phillip]], [[Natalia]], [[Sir Gwydion]], [[Somnal]], [[Soren]], [[The Maid of Withering Winds]], [[Wally]], [[Wesley]]
 >

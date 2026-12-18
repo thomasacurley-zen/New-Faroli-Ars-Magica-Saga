@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 86
+summary: "Rhodour's statue hands Ishaq his orb; at the 1004 council Ishaq joins Faroli and Griffen becomes Disceptator, but Gram's severed head arrives and Chester is destroyed."
+description: "Rhodour's statue hands Ishaq his orb; at the 1004 council Ishaq joins Faroli and Griffen becomes Disceptator, but Gram's severed head arrives and Chester is destroyed."
 seasons:
   - "1003-3 SUM"
   - "1004-1 WIN"
@@ -13,6 +15,8 @@ source: https://rpggeek.com/thread/3659892/faroli-book-4-chapter-14-council-meet
 
 > [!info] In this chapter
 > **Seasons:** [[1003-3 SUM]], [[1004-1 WIN]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3659892/faroli-book-4-chapter-14-council-meeting-1004)
+>
+> **Summary:** August 1003 and January 1004. At the blue moon, Rhodour's statue in the Library Vault says one of his bloodline is present and gives Ishaq its orb, and a book the Librarian brings him sends Ishaq briefly into Twilight. At the 1004 council after the Aegis, Isolda reports a severe shortage of coin since Captain Davey disappeared, and Gerard is put in charge of trade. Sir Richard reports that Dory is training, Alastair and Alexios are made sergeants, and each badge holder is to name a second who keeps the badge at home during travel. Ishaq is accepted as a member of Faroli, and Griffen is elected Disceptator and handed Hotch's long list of business. Flynn and Ishaq will extract Vim vis, Hotch will work with the king, and Jalen may help with mining. At lunch a box appears at the gate holding the head of Samuel the Learned, which says "Wizards should mind their own business!" and crumbles to dust. Griffen takes the Gifted orphan Fib under his wing, and letters are planned to Riona, Aemelia and Ishaq's Tremere contacts. Gerard brings news from Castletown that Chester has been destroyed.
 >
 > **People:** [[Aemelia]], [[Alastair]], [[Alexios]], [[Anghus]], [[Aston]], [[Captain Davey]], [[Dory]], [[Fib]], [[Flynn]], [[Gerard]], [[Gram]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Rhodour]], [[Riona ex Diedne]], [[Roland]], [[Sir Richard]], [[Tyvor]]
 >

@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 84
+summary: "On Flynn's yearly visit to the Lord of Shadows and Thorns, the magi find him drained by his Lady's dancing men; Flynn takes the dancers back and wins the Lord's jug."
+description: "On Flynn's yearly visit to the Lord of Shadows and Thorns, the magi find him drained by his Lady's dancing men; Flynn takes the dancers back and wins the Lord's jug."
 seasons:
   - "1003-4 AUT"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3648981/faroli-book-4-chapter-12-mist-and-tho
 
 > [!info] In this chapter
 > **Seasons:** [[1003-4 AUT]] · **Played:** 1/15/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3648981/faroli-book-4-chapter-12-mist-and-thorns)
+>
+> **Summary:** October 1003. With no coin until a mirror from Cassiris is sold, Flynn brings two dancing men for his yearly visit to the Lord of Shadows and Thorns, taking Griffen, Ishaq, Bollox, Nat and Jonny, and Griffen helps open a slow-forming portal in Faroli's own gateway. The magi climb a slope that never gets closer, until Flynn asks the right question and they stand before the Lady of Mist and Ice. The grogs fight in a staged battle against the King of Storms' warriors. At a feast and in a sitting room, Bollox beats Jonny at chess, wine appears at Flynn's word in a library, Ishaq hears that the dancing men have made the Lady mighty and her husband a shadow, and declines a lady's bedchamber out of duty. Nat finds Turnip pouring wine and a garden that feels like home, and Griffen spends a night with a faerie lady that leaves him exhausted. In the morning the gaunt, barely living Lord can only nod. Flynn rewrites their deal: ten more years of cloth and apples and no more dancing men. He calls up the Lady, points out that he agreed only to bring the dancers, not to leave them, and takes back this year's and last year's pairs, and the Lord shatters the jug that could choke Flynn.
 >
 > **People:** [[Bollox]], [[Captain Davey]], [[Emeric]], [[Flynn]], [[Fredrik]], [[Griffen]], [[Ishaq bar Ishodahd]], [[Jonny Rife]], [[King of Storms]], [[Natalia]], [[The Lady of Mist and Ice]], [[The Lady of Red Roses]], [[The Lord of Shadows and Thorns]], [[Turnip]]
 >

@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 90
+summary: "Jalen vanishes in a flash beneath the Burroo Ned; Griffen bargains with the Maid of Withering Winds for news of the Lezayre captives, and the magi explore Dael Kalash-Ned."
+description: "Jalen vanishes in a flash beneath the Burroo Ned; Griffen bargains with the Maid of Withering Winds for news of the Lezayre captives, and the magi explore Dael Kalash-Ned."
 seasons:
   - "1004-3 SUM"
 played:
@@ -15,6 +17,8 @@ source: https://rpggeek.com/thread/3697114/faroli-book-4-chapter-18-seeking-jale
 
 > [!info] In this chapter
 > **Seasons:** [[1004-3 SUM]] · **Played:** 3/26/26, 4/9/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3697114/faroli-book-4-chapter-18-seeking-jalen)
+>
+> **Summary:** June 1004. Jalen leads magi and grogs down the Burroo Ned's spiral stair into an ancient round chamber with carved doors, where his flame spell sets off a flicker and he vanishes, leaving only ash. Exploring, Hotch examines old skeletons, Crispin keeps a perfect blued spearhead from the armory, and a voice declares that the free mages of Dael Kalash-Ned will not be conquered by the Order. Hotch summons Jalen's gnome, which dives through the floor to search. Nat calls Zalaf with an acorn, and Griffen, Flynn, Sir Richard, Bollox and Nat drop down the Calf's cliffs to the Maid of Withering Winds. The Maid thanks the "one-handed curse breaker" for freeing her cats, and in return for Faroli's promise of future aid, due in three years, she reveals that the Gloomstalkers, including former Hermetic magi, have taken Lezayre's people to Wales for sacrifice at Samhain. She shows Griffen, through a cat's eyes, Rhyddech unloading prisoners at a hidden Welsh cove. Hotch storms back to the Burroo, where gnomes and digging goblins battle until he stops them. The others explore barracks bearing four banners, talking animal statues with riddles, a chest of books, and a carved dragon door that demands an answer, with a woman's wailing rising from below.
 >
 > **People:** [[Aed]], [[Aemelia]], [[Alastair]], [[Barnabas]], [[Bjorn]], [[Bollox]], [[Crispin]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Jalen's Gnome]], [[Jonny Rife]], [[Laisren]], [[Natalia]], [[Rhyddech]], [[Roland]], [[Sir Richard]], [[The Maid of Withering Winds]], [[William]], [[Zalaf]]
 >

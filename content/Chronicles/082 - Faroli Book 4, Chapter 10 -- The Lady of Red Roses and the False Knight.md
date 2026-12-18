@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 82
+summary: "A rose thorn puts Jalen to sleep in faerie; Laisren wins the Lady of Red Roses' favor, and Flann's rose-petal ruse frees Jalen, another sleeping magus and the cursed Sir Gwydion."
+description: "A rose thorn puts Jalen to sleep in faerie; Laisren wins the Lady of Red Roses' favor, and Flann's rose-petal ruse frees Jalen, another sleeping magus and the cursed Sir Gwydion."
 seasons:
   - "1003-3 SUM"
 source: https://rpggeek.com/thread/3633412/faroli-book-4-chapter-10-the-lady-of-red-roses-and
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3633412/faroli-book-4-chapter-10-the-lady-of-
 
 > [!info] In this chapter
 > **Seasons:** [[1003-3 SUM]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3633412/faroli-book-4-chapter-10-the-lady-of-red-roses-and)
+>
+> **Summary:** Summer 1003. Heading north from Aedan's Barrow, Jalen pricks his finger on a rose and falls into an enchanted sleep, and the party finds itself on a faerie road. Flann recalls a tale of a lady who keeps whatever she finds beautiful in her tower, and has the grogs take a rose cutting and build a travois. At a crossroads Sir Gwydion, cursed to say nothing true, hints at his story, and Flann tucks a rose petal into his breastplate. Aed guts a huge green boar-beast that charges on two legs. At a glass-doored tower larger inside than out, the Lady of Red Roses welcomes them; a second sleeping wizard lies beside Jalen, and Laisren spends the night in her bed. In return for their delivering two bottles of wine to a maiden in the mortal realm, she swears that everyone bearing one of Flann's rose petals shall be freed, and awake, not realizing that petals have also gone to the other sleeping wizard and Sir Gwydion. Jalen lifts Sir Gwydion's curse on the road to Warbler's Way, and Gwydion explains that the Lady kept him as her consort until he betrayed her. Afterward the Lady tells the tale to her cousin, the Maid of Withering Winds, who notes every offense, while her brother, the Lord of Shadows and Thorns, contemplates vengeance.
 >
 > **People:** [[Aed]], [[Flann Mainistrech]], [[Jalen]], [[Laisren]], [[Leofric]], [[Sir Gwydion]], [[The Lady of Red Roses]], [[The Lord of Shadows and Thorns]], [[The Maid of Withering Winds]]
 >

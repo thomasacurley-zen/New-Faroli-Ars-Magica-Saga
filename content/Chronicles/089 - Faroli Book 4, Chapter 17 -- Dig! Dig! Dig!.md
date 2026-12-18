@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 89
+summary: "Seeking iron for Faroli's smith, Jalen finds a lost prospector's body in a deep shaft, then, urged on by digging goblins, uncovers an iron ring and trapdoor at the Burroo Ned."
+description: "Seeking iron for Faroli's smith, Jalen finds a lost prospector's body in a deep shaft, then, urged on by digging goblins, uncovers an iron ring and trapdoor at the Burroo Ned."
 seasons:
   - "1004-3 SUM"
 source: https://rpggeek.com/thread/3680517/faroli-book-4-chapter-17-dig-dig-dig
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3680517/faroli-book-4-chapter-17-dig-dig-dig
 
 > [!info] In this chapter
 > **Seasons:** [[1004-3 SUM]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3680517/faroli-book-4-chapter-17-dig-dig-dig)
+>
+> **Summary:** June 1004, told in Jalen's journal. Short of coin to buy iron for Tyvor, Jalen goes with Roland, Barnabas and Crispin to find Mick at the Rusty Nail. Two would-be miners want help finding their prospector Jakon, missing in the hills north of Arbory. Using a pendant made from his pickaxe, given by Ingvolda, Jalen finds the way north, and Nat tracks Jakon to a deep shaft where Barnabas finds his gnawed body. Jalen collapses the rock face to bury him, injuring Crispin, Roland and Nat, and a huge swarm of bats rises; Barnabas thinks he glimpsed horns and sickles. A week later in Port Erin, Mick brings hematite and says miners are leaving gifts for faeries heard shouting "Burroo!" At the Burroo Ned south of Port Erin, tiny excited figures in odd hats pop out of the ground crying "Dig!", eager for Jalen to dig into the mound but afraid of a "scary lady," and one bites a silver cross. Nat warns against digging in a faerie hill, and the ruins of old walls lie nearby. Jalen senses a ring of iron around the mound's crest, skims off the topsoil, and uncovers the ring and a rotten trapdoor leading down: perhaps a covenant where none was ever supposed to exist.
 >
 > **People:** [[Barnabas]], [[Crispin]], [[Gram]], [[Ingvolda]], [[Jakon]], [[Jalen]], [[Mick]], [[Natalia]], [[Roland]]
 >

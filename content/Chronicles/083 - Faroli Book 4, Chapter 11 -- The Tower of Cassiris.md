@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 83
+summary: "The redcap Old Hewitt brings word that the Tower of Cassiris has been emptied; Griffen and Ishaq find a summoning gone wrong and bring home books, vis and a quicksilver bowl."
+description: "The redcap Old Hewitt brings word that the Tower of Cassiris has been emptied; Griffen and Ishaq find a summoning gone wrong and bring home books, vis and a quicksilver bowl."
 seasons:
   - "1003-3 SUM"
 source: https://rpggeek.com/thread/3645004/faroli-book-4-chapter-11-the-tower-of-cassiris
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3645004/faroli-book-4-chapter-11-the-tower-of
 
 > [!info] In this chapter
 > **Seasons:** [[1003-3 SUM]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3645004/faroli-book-4-chapter-11-the-tower-of-cassiris)
+>
+> **Summary:** August 1003. The aged redcap Old Hewitt, who remembers Faroli from a century ago, tells Hotch, Ishaq and Griffen that he and Ashworth of Kent found the Tower of Cassiris abandoned when they came to collect vis it owed Blackthorn. Its people had fled in the night, many dying of burst hearts or falls, and Ashworth spent his time tracking the dead rather than investigating. Hewitt expects Blackthorn to seize everything once Ashworth reports, and thinks that unjust. Ishaq's Sight of the Transparent Motive confirms his honesty. Hewitt also tells Hotch that his old covenant is now run by the magus Lupus, once their fellow apprentice Randall, whom they had presumed dead. Griffen and Ishaq go with Alexios, Emeric, Fredrik, Roland, and Lester with his hound Talbot. Even the birds have left the nearby farmhold, and a dead man in a nightshirt tells Ishaq's Whispers through the Black Gate of a terrible scream and running. In the tower they find a nearly finished vis extraction and Intellego vis, which Ishaq and Griffen both pocket, Griffen taking books as well. In Tavonus's lab are a dozen silver mirrors and a huge bowl of quicksilver from the Cult of Mercury. Cassiris's own lab holds infernally tainted Vim vis. In the summoning chamber, burned-out vis shows that a powerful spell opened a door without binding what came through, perhaps at dawn as Parmas lapsed. They cart away books, mirrors and the bowl.
 >
 > **People:** [[Alexios]], [[Ashworth of Kent]], [[Aston]], [[Barnabas]], [[Cassiris the Magus]], [[Cyr]], [[Emeric]], [[Flynn]], [[Fredrik]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Lester]], [[Randall]], [[Natalia]], [[Old Hewitt]], [[Randall]], [[Rhodour]], [[Roland]], [[Salazar Blackthorn]], [[Sir Richard]], [[Talbot]], [[Tavonus]]
 >

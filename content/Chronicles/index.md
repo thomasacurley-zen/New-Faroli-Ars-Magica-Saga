@@ -178,16 +178,26 @@ Every posted chapter, in posting order.
   <span class="chapter-summary">In Ireland Jalen beats Cian of Flambeau at certamen to protect Riona of House Diedne; the Eventide Company visits Maia's new pub on the Calf.</span>
 - [[081 - Faroli Book 4, Chapter 9 -- The Accidentally Murderous Minstrel]]  
   <span class="chapter-summary">Hotch and Griffen investigate musicians' deaths in Jurby for the king and find a spirit-haunted pipe driving the minstrel Bartholomew to silence all other music.</span>
-- [[082 - Faroli Book 4, Chapter 10 -- The Lady of Red Roses and the False Knight]]
-- [[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris]]
-- [[084 - Faroli Book 4, Chapter 12 -- Mist and Thorns]]
-- [[085 - Faroli Book 4, Chapter 13 -- Ballaugh]]
-- [[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004]]
-- [[087 - Faroli Book 4, Chapter 15 -- Lezayre]]
-- [[088 - Faroli Book 4, Chapter 16 -- Fur Flies]]
-- [[089 - Faroli Book 4, Chapter 17 -- Dig! Dig! Dig!]]
-- [[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen]]
-- [[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned]]
+- [[082 - Faroli Book 4, Chapter 10 -- The Lady of Red Roses and the False Knight]]  
+  <span class="chapter-summary">A rose thorn puts Jalen to sleep in faerie; Laisren wins the Lady of Red Roses' favor, and Flann's rose-petal ruse frees Jalen, another sleeping magus and the cursed Sir Gwydion.</span>
+- [[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris]]  
+  <span class="chapter-summary">The redcap Old Hewitt brings word that the Tower of Cassiris has been emptied; Griffen and Ishaq find a summoning gone wrong and bring home books, vis and a quicksilver bowl.</span>
+- [[084 - Faroli Book 4, Chapter 12 -- Mist and Thorns]]  
+  <span class="chapter-summary">On Flynn's yearly visit to the Lord of Shadows and Thorns, the magi find him drained by his Lady's dancing men; Flynn takes the dancers back and wins the Lord's jug.</span>
+- [[085 - Faroli Book 4, Chapter 13 -- Ballaugh]]  
+  <span class="chapter-summary">Amergin gives Jalen a concealing cloak; Faroli's grogs keep watch at Ballaugh for Lord Phillip, kill a black wolf, and catch three orphans haunting an old manor, one of them Gifted.</span>
+- [[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004]]  
+  <span class="chapter-summary">Rhodour's statue hands Ishaq his orb; at the 1004 council Ishaq joins Faroli and Griffen becomes Disceptator, but Gram's severed head arrives and Chester is destroyed.</span>
+- [[087 - Faroli Book 4, Chapter 15 -- Lezayre]]  
+  <span class="chapter-summary">Warned by Bellicus of Blackthorn, Jalen and Griffen find the villagers of Lezayre replaced by enchanted cats guarded by black dogs, and an infernal sign on the old kirk.</span>
+- [[088 - Faroli Book 4, Chapter 16 -- Fur Flies]]  
+  <span class="chapter-summary">Crispin returns from the monastery; Faroli's grogs face the buggane at Cregneash twice, until Flynn summons it back and Alexios and Sir Richard kill it.</span>
+- [[089 - Faroli Book 4, Chapter 17 -- Dig! Dig! Dig!]]  
+  <span class="chapter-summary">Seeking iron for Faroli's smith, Jalen finds a lost prospector's body in a deep shaft, then, urged on by digging goblins, uncovers an iron ring and trapdoor at the Burroo Ned.</span>
+- [[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen]]  
+  <span class="chapter-summary">Jalen vanishes in a flash beneath the Burroo Ned; Griffen bargains with the Maid of Withering Winds for news of the Lezayre captives, and the magi explore Dael Kalash-Ned.</span>
+- [[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned]]  
+  <span class="chapter-summary">The magi plunder Dael Kalash-Ned, learning they descend from its founders, and Jalen returns from Twilight; faerie wives bound there marry Tyvor and King Ragnall.</span>
 - [[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth]]
 - [[093 - Faroli Book 4, Chapter 21 -- 1004-1005]]
 - [[094 - Faroli Book 4, Chapter 22 -- Bag o' Demon]]

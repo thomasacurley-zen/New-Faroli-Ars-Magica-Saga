@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 87
+summary: "Warned by Bellicus of Blackthorn, Jalen and Griffen find the villagers of Lezayre replaced by enchanted cats guarded by black dogs, and an infernal sign on the old kirk."
+description: "Warned by Bellicus of Blackthorn, Jalen and Griffen find the villagers of Lezayre replaced by enchanted cats guarded by black dogs, and an infernal sign on the old kirk."
 seasons:
   - "1004-1 WIN"
 source: https://rpggeek.com/thread/3668174/faroli-book-4-chapter-15-lezayre
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3668174/faroli-book-4-chapter-15-lezayre
 
 > [!info] In this chapter
 > **Seasons:** [[1004-1 WIN]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3668174/faroli-book-4-chapter-15-lezayre)
+>
+> **Summary:** Mid-January 1004. A letter to Ishaq from Bellicus of Blackthorn, Salazar's man of action, reports robed men chasing a child at Lezayre, much as the orphans described Fib's pursuers. Jalen and Griffen go with Alexios, Fredrik and Emeric; the people of Laxey shut them out, and Lezayre's folk are curt and let their pots burn. In a barn they find Bellicus and his grogs, including the huge Emrys, who clashes with Alexios. Jalen notices the villagers' evasive answers, like Sir Gwydion's under his curse, and his Perdo Vim shatters a man's horned-skull ring, turning him into a tailless cat. A mother and child prove to be a cat and a talking kitten, who explains that men with black dogs, led by a red-haired man in a green hood missing a little finger, brought them from their glade, enchanted them to impersonate the villagers, and left the dogs on guard. They kill three dogs, which turn into larger black wolf-like beasts. Jalen frees every villager, all of them cats, and Bellicus shows them the old kirk north of the village, branded with a horned, inverted pentagram.
 >
 > **People:** [[Aed]], [[Alexios]], [[Ashworth of Kent]], [[Bellicus ex Tremere]], [[Emeric]], [[Emrys]], [[Fib]], [[Fredrik]], [[Griffen]], [[Hotch]], [[Ishaq bar Ishodahd]], [[Jalen]], [[Rhosyn]], [[Roland]], [[Salazar Blackthorn]], [[Sir Gwydion]], [[The Maid of Withering Winds]], [[Valens]]
 >

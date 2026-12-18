@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 91
+summary: "The magi plunder Dael Kalash-Ned, learning they descend from its founders, and Jalen returns from Twilight; faerie wives bound there marry Tyvor and King Ragnall."
+description: "The magi plunder Dael Kalash-Ned, learning they descend from its founders, and Jalen returns from Twilight; faerie wives bound there marry Tyvor and King Ragnall."
 seasons:
   - "1004-3 SUM"
 played:
@@ -18,6 +20,8 @@ source: https://rpggeek.com/thread/3718984/faroli-book-4-chapter-19-dael-kalash-
 
 > [!info] In this chapter
 > **Seasons:** [[1004-3 SUM]] · **Played:** 4/30/26, 5/7/26, 5/14/26, 5/21/26, 5/28/26 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3718984/faroli-book-4-chapter-19-dael-kalash-ned)
+>
+> **Summary:** Summer 1004. Beneath the Burroo Ned, Flynn senses ghosts, Boll fights crabs disguised as ore crates whose enchanted iron spearpoints yield Terram vis, and a stream of water into the dragon's mouth opens a battle-scarred hall. A seneschal's note shows that the magi Gerrylt and Callychrowney defected to Praelix, and a mirrored maze briefly traps Griffen and then Boll. In Gerrylt's sanctum a shrieking ghost drives them out, and a beast of mismatched bones and hides that follows them out is killed on the mound. As Faroli mourns, Jalen wakes from Twilight below, naked and unable to make fire, and reaches home in time to interrupt Hotch's eulogy. Returning with skeleton guards and the dragon door now greeting them as children of Dael Kalash-Ned, Hotch, Griffen, Jalen and finally Aston each open a quarter of a treasure door, as heirs of Callychrowney, Nollick, Reynylt and Gerrylt. The bound faerie Alilainia lets them take the treasure but warns that it must be repaid double within seven years. Further sanctums yield books, a flood, a guardian stone hand, wolf pelts that turn Boll into a wolf, and another long Twilight for Jalen. Griffen frees the faerie wives Marin and Shailyn, bound to bear 88 children each, and marries Shailyn to Tyvor, while King Ragnall puts aside his queen to marry Marin. Aemelia offers a scribe who reads Ogham, and Blackthorn tells Faroli to leave the Lezayre captives to them.
 >
 > **People:** [[Aed]], [[Aemelia]], [[Alexios]], [[Alilainia]], [[Aston]], [[Bjorn]], [[Bollox]], [[Brother Cedric]], [[Callychrowney]], [[Captain Davey]], [[Crispin]], [[Emeric]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Gerard]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Jalen]], [[Jalen's Gnome]], [[John]], [[Jonny Rife]], [[Leofric]], [[Maldouen]], [[Marin]], [[Master Gerrylt]], [[Natalia]], [[Nollick]], [[Praelix]], [[Ragnall mac Gofraid]], [[Reynylt]], [[Shailyn]], [[Sir Richard]], [[Tyvor]]
 >
