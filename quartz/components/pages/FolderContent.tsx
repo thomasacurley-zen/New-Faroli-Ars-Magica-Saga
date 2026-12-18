@@ -102,10 +102,14 @@ export default ((opts?: Partial<FolderContentOptions>) => {
         : htmlToJsx(fileData.filePath!, tree)
     ) as ComponentChildren
 
+    // Faroli: a folder index that already lists its pages by hand can set
+    // `hideListing: true` in its frontmatter to drop the automatic list.
+    const hideListing = fileData.frontmatter?.hideListing === true
+
     return (
       <div class="popover-hint">
         <article class={classes}>{content}</article>
-        <div class="page-listing">
+        {!hideListing && <div class="page-listing">
           {options.showFolderCount && (
             <p>
               {i18n(cfg.locale).pages.folderContent.itemsUnderFolder({
@@ -116,7 +120,7 @@ export default ((opts?: Partial<FolderContentOptions>) => {
           <div>
             <PageList {...listProps} />
           </div>
-        </div>
+        </div>}
       </div>
     )
   }
