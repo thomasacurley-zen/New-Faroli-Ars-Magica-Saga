@@ -25,7 +25,7 @@ Long-serving grog of [[Faroli]] with a complicated history of drinking and curse
 - **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Breaks his usual abstinence to drink at [[Darkstone]].
 - **[[073 - Faroli Book 4, Chapter 1|Ch. 73]]** — [[Jalen]] lifted his donkey-braying curse at Darkstone; on the bean errand a crow turns into a lady, kin to the faerie queen who cursed him, and turns the grogs into animals — Emeric into a mouse.
 - **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — Buys [[Mick]] a drink for news of the mine; spears the rats that swarm Sir Richard.
-- **[[077 - Faroli Book 4, Chapter 5 -- Transirē|Ch. 77]]** — Bonds with the cart horse [[Jenny]]; at [[Sanctan Abbey|Sanctan]] tells the story of his curses and is remembered for the 'HEE-HAW!'
+- **[[077 - Faroli Book 4, Chapter 5 -- Transirē|Ch. 77]]** — Bonds with the cart horse [[Jenny]]; at [[Sanctan (town)|Sanctan]] tells the story of his curses and is remembered for the 'HEE-HAW!'
 - **[[080 - Faroli Book 4, Chapter 8 -- Jalen in Hibernia|Ch. 80]]** — Out-drinks [[Astrid]] for three fine pelts, then passes out.
 - **[[081 - Faroli Book 4, Chapter 9 -- The Accidentally Murderous Minstrel|Ch. 81]]** — Finds Horace's tracks from the shed; grabs for the pipe.
 - **[[087 - Faroli Book 4, Chapter 15 -- Lezayre|Ch. 87]]** — Asks around [[Laxey]] without luck; notes the villagers show no surprise when one turns into a cat.

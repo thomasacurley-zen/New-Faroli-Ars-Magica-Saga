@@ -21,7 +21,7 @@ source: https://rpggeek.com/thread/3553848/faroli-book-3-chapter-25-beltane
 >
 > **People:** [[Aed]], [[Alexios]], [[Barnabas]], [[Bjorn]], [[Bollox]], [[Brother Cedric]], [[Cyric]], [[Deirdriu]], [[Elmore]], [[Father Thibault]], [[Flann Mainistrech]], [[Flynn]], [[Fotios]], [[Gerard]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Laisren]], [[Lang]], [[Leofric]], [[Lester]], [[Mother Superior Helena]], [[Murdoch]], [[Ragnall mac Gofraid]], [[Roland]], [[Sir Dolrich]], [[Sir Dolyn]], [[Sir Richard]], [[Sister Cristory]], [[Sister Ealisaid]], [[The Phynnodderee]], [[William]]
 >
-> **Places:** [[Blackthorn]], [[Calf of Man]], [[Carlisle]], [[Cregneash]], [[Faroli]], [[Kirk St. Sanctan]]
+> **Places:** [[Blackthorn]], [[Calf of Man]], [[Carlisle]], [[Cregneash]], [[Faroli]], [[Sanctan Abbey]]
 >
 > **Groups:** [[Stonehenge Tribunal]]
 >

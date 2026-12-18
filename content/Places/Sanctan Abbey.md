@@ -1,15 +1,17 @@
 ---
 title: "Sanctan Abbey"
-aliases: []
+aliases:
+  - "Kirk St. Sanctan"
 tags:
   - place
   - isle-of-man
 ---
 
-Abbey and village near the east coast of the Isle of Man, on the road north from [[Castletown]], with a toll bridge over the river. Home of [[Andre the Smith]]. Not the faerie giant [[Sanctan]].
+Abbey at the town of [[Sanctan (town)|Sanctan]], also called Kirk St. Sanctan; the church of [[Father Thibault]], who kept [[Maughold's Bell]] there. Not the faerie giant [[Sanctan]].
 
 ## Timeline
 
-- **[[077 - Faroli Book 4, Chapter 5 -- Transirē|Ch. 77]]** — The Faroli party lodges there; Andre the Smith first tries to mend the bell in his forge.
+- **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Named in [[Brother Cedric|Father Cedric]]'s letter to [[Hotch]] as the place where the damaged bell is kept, in the rectory.
+- **[[077 - Faroli Book 4, Chapter 5 -- Transirē|Ch. 77]]** — Hotch's party collects the bell from Father Thibault's cellar.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*
