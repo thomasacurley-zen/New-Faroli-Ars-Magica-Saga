@@ -14,8 +14,8 @@ Manx smuggler and captain of the ship Peace Offering. Chapter 77 calls him Capta
 
 ## Timeline
 
-- **[[059 - Faroli Book 3, Chapter 14 -- Crates|Ch. 59]]** — Notorious Manx smuggler who hires Faroli's grogs in Port Soderick to get three sealed crates out of a warehouse onto his ship, the Peace Offering, and carries them to Wales for a lady of Blackthorn.
-- **[[077 - Faroli Book 4, Chapter 5 -- Transirē|Ch. 77]]** — As Captain Ridick, sails Hotch and Griffen in the Peace Offering to Saint Maughold's Point.
+- **[[059 - Faroli Book 3, Chapter 14 -- Crates|Ch. 59]]** — Notorious Manx smuggler who hires Faroli's grogs in [[Port Soderick]] to get three sealed crates out of a warehouse onto his ship, [[the Peace Offering]], and carries them to Wales for a lady of [[Blackthorn]].
+- **[[077 - Faroli Book 4, Chapter 5 -- Transirē|Ch. 77]]** — As Captain Ridick, sails [[Hotch]] and [[Griffen]] in the Peace Offering to [[Saint Maughold's Abbey|Saint Maughold's Point]].
 - **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Seen in Griffen's vision supervising prisoners landed at a hidden Welsh port and locked behind iron.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

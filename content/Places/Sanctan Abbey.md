@@ -6,7 +6,7 @@ tags:
   - isle-of-man
 ---
 
-Abbey and village near the east coast of the Isle of Man, on the road north from Castletown, with a toll bridge over the river. Home of [[Andre the Smith]]. Not the faerie giant [[Sanctan]].
+Abbey and village near the east coast of the Isle of Man, on the road north from [[Castletown]], with a toll bridge over the river. Home of [[Andre the Smith]]. Not the faerie giant [[Sanctan]].
 
 ## Timeline
 

@@ -5,6 +5,6 @@ tags:
   - isle-of-man
 ---
 
-Small port in the south of Mann.
+Small port in the south of [[Isle of Man|Mann]].
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

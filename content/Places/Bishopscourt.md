@@ -7,6 +7,6 @@ tags:
 
 ## Timeline
 
-- **[[094 - Faroli Book 4, Chapter 22 -- Bag o' Demon|Ch. 94]]** — The Balhare men find Father Cedric there.
+- **[[094 - Faroli Book 4, Chapter 22 -- Bag o' Demon|Ch. 94]]** — The [[Balhare]] men find [[Brother Cedric|Father Cedric]] there.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

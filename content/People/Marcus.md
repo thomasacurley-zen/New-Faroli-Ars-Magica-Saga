@@ -9,6 +9,6 @@ tags:
 
 ## Timeline
 
-- **[[050 - Faroli Book 3 Chapter 5 -- Caligo a Salus|Ch. 50]]** — Bulge-eyed, pointy-eared Hentworth boy, perhaps a changeling, who has grown fast lately; hints that nobody picked the mushrooms.
+- **[[050 - Faroli Book 3 Chapter 5 -- Caligo a Salus|Ch. 50]]** — Bulge-eyed, pointy-eared [[Hentworth]] boy, perhaps a changeling, who has grown fast lately; hints that nobody picked the mushrooms.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

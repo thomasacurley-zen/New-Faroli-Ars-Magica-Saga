@@ -12,17 +12,17 @@ Grog in charge of the [[Faroli]] grogs on the Sgoagh hunt; [[Jalen]]'s shield gr
 
 ## Timeline
 
-- **[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Ch. 51]]** — Hides his fear of dark forests; wins Sanctan's crow-throwing and, by downing a whole barrel of ale, the overall contest and a golden torc; overhears Lady Aalin planning to sacrifice the grogs as a distraction.
-- **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Joins Faroli; at Caer Lewellyn he releases the fire elemental Durus bound there, saying he came from Blackthorn. In a recovered memory he and Eric ran down fleeing men for Durus in 998.
+- **[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Ch. 51]]** — Hides his fear of dark forests; wins Sanctan's crow-throwing and, by downing a whole barrel of ale, the overall contest and a golden torc; overhears [[Lady Aalin]] planning to sacrifice the grogs as a distraction.
+- **[[052 - Faroli Book 3, Chapter 7 -- Admission|Ch. 52]]** — Joins Faroli; at [[Caer Lewellyn]] he releases the fire elemental [[Master Durus|Durus]] bound there, saying he came from Blackthorn. In a recovered memory he and [[Eric]] ran down fleeing men for Durus in 998.
 - **[[054 - Faroli Book 3 Chapter 9A&B -- Darkstone|Ch. 54]]** — Notices that flames brought into Darkstone's hall always go out.
 - **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Reads the burned tower: the fire began at the top and the west door was opened after the fire; at court he refuses to leave Griffen's side.
-- **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Comes to St. Runius's to guard Hotch.
-- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Reads the keep's rubble-filled walls and forces the doorway open with Emeric.
+- **[[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|Ch. 65]]** — Comes to St. Runius's to guard [[Hotch]].
+- **[[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge|Ch. 66]]** — Reads the keep's rubble-filled walls and forces the doorway open with [[Emeric]].
 - **[[070 - Faroli Book 3, Chapter 25 -- Beltane|Ch. 70]]** — Grapples the wild griffon and ties its legs with maypole ribbons.
 - **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — Misreads Nat's 'Bare! You get beast man!' as a warning of savages.
 - **[[077 - Faroli Book 4, Chapter 5 -- Transirē|Ch. 77]]** — Tells of his drinking contest in faerie; finds the zig-zag stepping-stone path to Maughold's sandbar.
-- **[[079 - Faroli Book 4, Chapter 7 -- The Bell and the Duke of Hell|Ch. 79]]** — Pulls Crispin from the well's pool; strikes Traehern in the regio.
-- **[[080 - Faroli Book 4, Chapter 8 -- Jalen in Hibernia|Ch. 80]]** — Blocks a shadow's blade aimed at Riona.
+- **[[079 - Faroli Book 4, Chapter 7 -- The Bell and the Duke of Hell|Ch. 79]]** — Pulls [[Crispin]] from the well's pool; strikes [[Traehern]] in the regio.
+- **[[080 - Faroli Book 4, Chapter 8 -- Jalen in Hibernia|Ch. 80]]** — Blocks a shadow's blade aimed at [[Riona ex Diedne|Riona]].
 - **[[082 - Faroli Book 4, Chapter 10 -- The Lady of Red Roses and the False Knight|Ch. 82]]** — Builds a travois for the sleeping Jalen and avoids the faerie food.
 - **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — Lands a light wound on the buggane.
 - **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Struck from behind by the unseen hag in the mist.

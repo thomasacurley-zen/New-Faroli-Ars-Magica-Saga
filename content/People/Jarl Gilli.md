@@ -7,6 +7,6 @@ tags:
   - deceased
 ---
 
-Danish usurper of Mann; killed by [[Ragnall mac Gofraid|Ragnall]] in single combat.
+Danish usurper of [[Isle of Man|Mann]]; killed by [[Ragnall mac Gofraid|Ragnall]] in single combat.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

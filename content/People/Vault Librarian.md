@@ -11,6 +11,6 @@ tags:
 
 ## Timeline
 
-- **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — Scholarly old man heard by each visitor in their own tongue; fetches books only by title, warns against wandering the library, and brings Jalen a powerful perdo book.
+- **[[048 - Faroli Book 3 Chapter 2 -- The Library|Ch. 48]]** — Scholarly old man heard by each visitor in their own tongue; fetches books only by title, warns against wandering the library, and brings [[Jalen]] a powerful perdo book.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

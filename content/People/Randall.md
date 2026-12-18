@@ -8,7 +8,7 @@ tags:
 
 *Magus (formerly an apprentice).*
 
-A woodcutter's son who was an apprentice at [[Rileh]]. Played by Jon. Later known as Lupus, the name he goes by when the Misthaven magi visit in ch. 58. As Lupus he leads [[Rileh]], the covenant where he apprenticed, now a prosperous Diedne covenant.
+A woodcutter's son who was an apprentice at [[Rileh]]. Played by Jon. Later known as Lupus, the name he goes by when the [[Misthaven]] magi visit in ch. 58. As Lupus he leads [[Rileh]], the covenant where he apprenticed, now a prosperous [[House Diedne|Diedne]] covenant.
 
 ## Timeline
 
@@ -17,7 +17,7 @@ A woodcutter's son who was an apprentice at [[Rileh]]. Played by Jon. Later know
 - **[[004 - Apprenticeship Hell Chronicles, Chapter 6|Ch. 4]]** — Begins secretly tracking the 'missing days'; finds [[Kennard]]'s body and takes some of his things.
 - **[[007 - Apprenticeship Hell Chronicles, Chapter 9|Ch. 7]]** — In the ruined keep he is forced to cast a powerful spell to free his friends, and collapses sobbing as [[Master Dunrich]] gloats.
 - **[[011 - Apprenticeship Hell Chronicles, Chapter 13|Ch. 11]]** — Barred from the gauntlet 'because of what I did' at the keep.
-- **[[058 - Faroli Book 3 Chapter 13A&B -- Service|Ch. 58]]** — As Lupus, a magus of a prosperous, nameless Diedne covenant in the north that guards another bound entity, he welcomes Marius warmly and lets Ogden and Edgar stay to extract vis; Marius calls him Randall.
-- **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — Old Hewitt says the covenant where the Faroli magi apprenticed is now prosperous, with vineyards, and led by Lupus, 'originally known as Randall'.
+- **[[058 - Faroli Book 3 Chapter 13A&B -- Service|Ch. 58]]** — As Lupus, a magus of a prosperous, nameless Diedne covenant in the north that guards another bound entity, he welcomes [[Marius]] warmly and lets [[Ogden]] and [[Edgar]] stay to extract vis; Marius calls him Randall.
+- **[[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris|Ch. 83]]** — [[Old Hewitt]] says the covenant where the Faroli magi apprenticed is now prosperous, with vineyards, and led by Lupus, 'originally known as Randall'.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

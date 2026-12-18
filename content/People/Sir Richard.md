@@ -14,29 +14,29 @@ Dispossessed knight who has sworn allegiance to [[Faroli]] and is its Captain of
 
 ## Timeline
 
-- **[[010 - Drusenburgh Chronicles, Chapters 12A and 12B|Ch. 10]]** — A dispossessed knight from the north, he meets Abraxas on the road and travels with him to the Earl's.
+- **[[010 - Drusenburgh Chronicles, Chapters 12A and 12B|Ch. 10]]** — A dispossessed knight from the north, he meets [[Derlith|Abraxas]] on the road and travels with him to the Earl's.
 - **[[012 - Drusenburgh Chronicles, Chapter 14A|Ch. 12]]** — Learns magic is real and swears allegiance to Drusenburgh for a year.
 - **[[013 - Drusenburgh Chronicles, Chapter 14B|Ch. 13]]** — Made castellan of Drusenburgh.
-- **[[017 - Faroli Chapter 2 (Book Two, Sequel to Apprenticeship Hell - Drusenburgh)|Ch. 17]]** — Travels west with Flynn and the apprentices.
+- **[[017 - Faroli Chapter 2 (Book Two, Sequel to Apprenticeship Hell - Drusenburgh)|Ch. 17]]** — Travels west with [[Flynn]] and the apprentices.
 - **[[018 - Faroli Chapter 3|Ch. 18]]** — Knocked senseless in the shipwreck.
-- **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Spars with Emeric and Fredrik and takes them on as Faroli's first hired guards.
-- **[[027 - Faroli Chapter 9A -- Who can resist a glowing crystal|Ch. 27]]** — Escorts Gram's party to Arbory.
-- **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Explains he serves the young magi, swaps war stories with Sir Aedan, and drags Sir Dolyn off the landing.
-- **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Strikes a trial-season bargain with a dozen landless peasants who come to work the Calf; escorts Hotch and Aston to the king.
-- **[[038 - Faroli Chapter 19 -- There and back Again|Ch. 38]]** — Notices the runaways' tracks vanish just after they turn to look back; vanishes into the regio with Brother Cedric and is later rescued.
-- **[[046 - Faroli Book 3 Chapter 1 -- Behind the Waterfall|Ch. 46]]** — Furious when Roland takes his Captain's Badge to the vault.
-- **[[062 - Faroli Book 3, Chapter 17 -- Held|Ch. 62]]** — Passes Sir Osbern's burned toll tower on the way to Castletown to have his helmet mended; defends Faroli's name in the taverns; summoned by King Ragnall and held 'as a guest' under guard while the burning is investigated, he signals Bjorn to fetch help.
-- **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Held at the king's castle while Isolda, Griffen and Flynn come to answer the charge; Constable Craig finds the witnesses' stories don't match.
+- **[[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant|Ch. 26]]** — Spars with [[Emeric]] and [[Fredrik]] and takes them on as Faroli's first hired guards.
+- **[[027 - Faroli Chapter 9A -- Who can resist a glowing crystal|Ch. 27]]** — Escorts Gram's party to [[Arbory]].
+- **[[030 - Faroli Chapter 12 -- Who's in Charge Here|Ch. 30]]** — Explains he serves the young magi, swaps war stories with [[Sir Aedan]], and drags [[Sir Dolyn]] off the landing.
+- **[[033 - Faroli Chapter 15 -- Oaths|Ch. 33]]** — Strikes a trial-season bargain with a dozen landless peasants who come to work [[Calf of Man|the Calf]]; escorts Hotch and [[Aston]] to the king.
+- **[[038 - Faroli Chapter 19 -- There and back Again|Ch. 38]]** — Notices the runaways' tracks vanish just after they turn to look back; vanishes into the regio with [[Brother Cedric]] and is later rescued.
+- **[[046 - Faroli Book 3 Chapter 1 -- Behind the Waterfall|Ch. 46]]** — Furious when [[Roland]] takes his [[Captain's Badge]] to the vault.
+- **[[062 - Faroli Book 3, Chapter 17 -- Held|Ch. 62]]** — Passes Sir Osbern's burned toll tower on the way to Castletown to have his helmet mended; defends Faroli's name in the taverns; summoned by [[Ragnall mac Gofraid|King Ragnall]] and held 'as a guest' under guard while the burning is investigated, he signals [[Bjorn]] to fetch help.
+- **[[063 - Faroli Book 3, Chapter 18 -- Escape|Ch. 63]]** — Held at the king's castle while [[Isolda of Chelsea|Isolda]], [[Griffen]] and Flynn come to answer the charge; [[Mungo Craig|Constable Craig]] finds the witnesses' stories don't match.
 - **[[068 - Faroli Book 3, Chapter 23 -- Noctis|Ch. 68]]** — Pinned by the giant spider's web, he hacks it apart twice with Emeric's help and Ishaq's flaming blade.
-- **[[069 - Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark|Ch. 69]]** — Wears his new surcoat with the Faroli griffon and talks the bishop's guards into letting the magi see Jonny.
-- **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Follows Jalen into the cairn's regio — 'it's basically our job'.
+- **[[069 - Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark|Ch. 69]]** — Wears his new surcoat with the Faroli griffon and talks the bishop's guards into letting the magi see [[Jonny Rife|Jonny]].
+- **[[072 - Faroli Book 3, Chapter 27 -- The Cairn|Ch. 72]]** — Follows [[Jalen]] into the cairn's regio — 'it's basically our job'.
 - **[[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003|Ch. 74]]** — Asks at council for better arms and armour for the poorly equipped turb, and for a smith.
 - **[[075 - Faroli, Book 4, Chapter 3 -- For Angus|Ch. 75]]** — Refuses Dory's demand to be trained as a warrior, but looks thoughtful afterwards.
 - **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — Finally strikes the second lion, which bursts into black spray; in the mine he resists the ghost's command and stops the panicked Jalen.
-- **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Rides the griffon Theia over the Isle to search for John and tows his capsized boat home.
-- **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — Reports the grogs' training is going well and that he has let Dory try out.
-- **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — Beats Alexios in sparring; on the buggane hunt drives his sword into it twice, sharing the kill with Alexios.
-- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Goes to the Maid's realm and down into Dael Kalash-Ned; tries to explain opposed powers to Alastair.
+- **[[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|Ch. 78]]** — Rides the griffon [[Theia]] over the Isle to search for [[John]] and tows his capsized boat home.
+- **[[086 - Faroli Book 4, Chapter 14 -- Council Meeting 1004|Ch. 86]]** — Reports the grogs' training is going well and that he has let [[Dory]] try out.
+- **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — Beats [[Alexios]] in sparring; on the buggane hunt drives his sword into it twice, sharing the kill with Alexios.
+- **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Goes to the Maid's realm and down into [[Dael Kalash-Ned]]; tries to explain opposed powers to [[Alastair]].
 - **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Guards the magi through the lower covenant, helps kill the crabs and the bone construct, and accompanies Griffen to free the faerie maidens.
 - **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Vanishes into Jenny Greenteeth's regio after rebuffing her advances; held bound in her cottage until rescued.
 - **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Dismissive of the young grogs' drilling; leads the night search after Ilwan's alarm, calling it off at the woods; at council raises retirement for older grogs.

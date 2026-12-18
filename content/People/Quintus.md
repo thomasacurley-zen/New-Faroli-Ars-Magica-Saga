@@ -14,6 +14,6 @@ Senior magus and last founding member of [[Drusenburgh]], declining in health. [
 
 ## Timeline
 
-- **[[010 - Drusenburgh Chronicles, Chapters 12A and 12B|Ch. 10]]** — Killed in the courtyard by Barret in ogre form.
+- **[[010 - Drusenburgh Chronicles, Chapters 12A and 12B|Ch. 10]]** — Killed in the courtyard by [[Barret]] in ogre form.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

@@ -8,6 +8,6 @@ tags:
 
 ## Timeline
 
-- **[[032 - Faroli Chapter 14 -- Sacrifices|Ch. 32]]** — Slaver and murderer of passengers; strangled with a chain by Alec when his ship reaches Kent.
+- **[[032 - Faroli Chapter 14 -- Sacrifices|Ch. 32]]** — Slaver and murderer of passengers; strangled with a chain by [[Alec]] when his ship reaches Kent.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

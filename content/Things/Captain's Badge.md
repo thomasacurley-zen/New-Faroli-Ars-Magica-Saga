@@ -4,7 +4,7 @@ tags:
   - item
 ---
 
-Badge of the Captain of Faroli's Shields, the magi's bodyguards; it also opens the gate. Lost when Roland revealed himself.
+Badge of the Captain of Faroli's Shields, the magi's bodyguards; it also opens the gate. Lost when [[Roland]] revealed himself.
 
 ## Timeline
 

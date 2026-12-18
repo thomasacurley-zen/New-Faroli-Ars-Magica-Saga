@@ -5,7 +5,7 @@ tags:
   - isle-of-man
 ---
 
-Village on the east coast of Mann, robbed bare by bandits in 1005.
+Village on the east coast of [[Isle of Man|Mann]], robbed bare by bandits in 1005.
 
 ## Timeline
 

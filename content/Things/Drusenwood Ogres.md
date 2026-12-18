@@ -9,6 +9,6 @@ Ogres near [[Drusenburgh]] that turn back into starved boys when killed; one wor
 
 ## Timeline
 
-- **[[009 - Drusenburgh Chronicles, Chapter 11|Ch. 9]]** — Two are killed by Callum's party; the second kills Callum.
+- **[[009 - Drusenburgh Chronicles, Chapter 11|Ch. 9]]** — Two are killed by Callum's party; the second kills [[Callum]].
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*
