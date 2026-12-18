@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 52
+summary: "Four ex-Blackthorn grogs arrive at Faroli; Elemyr of Guernicus says Faroli needs Caer Lewellyn's signatures, and Flynn breaks the spell holding that covenant asleep."
+description: "Four ex-Blackthorn grogs arrive at Faroli; Elemyr of Guernicus says Faroli needs Caer Lewellyn's signatures, and Flynn breaks the spell holding that covenant asleep."
 seasons:
   - "1001-3 SUM"
 played:
@@ -15,6 +17,8 @@ source: https://rpggeek.com/thread/3463343/faroli-book-3-chapter-7-admission
 
 > [!info] In this chapter
 > **Seasons:** [[1001-3 SUM]] · **Played:** 2/6/25, 2/13/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3463343/faroli-book-3-chapter-7-admission)
+>
+> **Summary:** Summer 1001. Leofric, Alastair, Ratter and Aed come down the stairs to nowhere on the Calf, where Flynn and Bollox meet them just as two griffons attack; Flynn enlarges the grogs, and they rope one griffon and drive off the other. Flynn invites them to Faroli. Elemyr of House Guernicus arrives to say there is no record that Faroli was ever a recognized covenant, so it cannot be readmitted. Faroli must wait for the 1004 Tribunal or get 47 of the 62 Hibernian magi to sign an exception, which is impossible while the covenant of Caer Lewellyn has been out of contact for three years in its regio. Flynn, Bollox and the new grogs go to Ireland with Captain Davey to find it. At its ring of standing stones Aed, who shrugged off Master Durus's forgetting spell, remembers coming here in 998, when Durus had his grogs ambush a group outside the castle and had those who fled, a wizard among them, killed. Flynn conjures a missing stone, and they weave around the ring into the regio. Leofric, as a man from Blackthorn, releases a fire elemental Durus had bound there. They find the vine-covered castle full of sleepers who wake only when carried out to the stones, and the grateful Caer Lewellyn magi sign for Faroli.
 >
 > **People:** [[Aed]], [[Alastair]], [[Bollox]], [[Captain Davey]], [[Elemyr of House Guernicus]], [[Emeric]], [[Eric]], [[Flynn]], [[Fredrik]], [[Hotch]], [[Ilwan]], [[John]], [[Leofric]], [[Master Durus]], [[Rhodour]]
 >

@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 54
+summary: "At King Ragnall's request, Jalen and Griffen investigate ghostly lights at Darkstone in Northumbria, gather vis, find a fiery cairn, and uncover a buried stone eagle."
+description: "At King Ragnall's request, Jalen and Griffen investigate ghostly lights at Darkstone in Northumbria, gather vis, find a fiery cairn, and uncover a buried stone eagle."
 seasons:
   - "1001-3 SUM"
 played:
@@ -15,6 +17,8 @@ source: https://rpggeek.com/thread/3494472/faroli-book-3-chapter-9a-and-b-darkst
 
 > [!info] In this chapter
 > **Seasons:** [[1001-3 SUM]] · **Played:** 3/27/25, 4/3/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3494472/faroli-book-3-chapter-9a-and-b-darkstone)
+>
+> **Summary:** Summer 1001, as Jalen tells it. At King Ragnall's court in Castletown, Kieran Craig of Darkstone, a village in Northumbria, asks for help with glowing orbs that appear on new-moon nights and whisper in strange tongues, and the king sends Jalen as Faroli's annual service. Jalen and Griffen sail with Sir Richard, Alastair, Leofric and William to Carlisle and walk along Hadrian's Wall, where Jalen finds an old Roman wax-tablet letter. Darkstone's settlers of a dozen years are a mix of outcasts. Mary Lloryn, who has some craft of her own and whose Gifted daughter was taken by wizards, says the lights began when a new field was plowed, and the stones piled from it prove to be grave markers. On the new-moon night Jalen gathers five pawns of vis from the orbs, hearing cries of fire and giants. Griffen follows ghostly figures fleeing a burned cairn ringed with stones, sees a wicker giant with scythe claws, and hears a voice promise protection if he returns at the summer solstice. The villagers rebury the bones. Under their hall, where every flame dies at the threshold, the magi find a sealed church cellar, Father Dennelith's coffin, a priest's journal from the village of Egmund, and a glowing stone eagle inscribed "Aquila Eormenhildae."
 >
 > **People:** [[Alastair]], [[Aoife]], [[Eormenhild]], [[Father Dennelith]], [[Griffen]], [[Ines Lauchlan]], [[Jalen]], [[Jonny Rife]], [[Kieran Craig]], [[Leofric]], [[Lloryn]], [[Mary Lloryn]], [[Mungo Craig]], [[Ragnall mac Gofraid]], [[Sir Richard]], [[William]]
 >

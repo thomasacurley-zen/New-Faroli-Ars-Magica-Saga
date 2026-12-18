@@ -112,16 +112,26 @@ Every posted chapter, in posting order.
   <span class="chapter-summary">Hotch and three grogs help a tiny village whose spring piglet offering went wrong, kill a giant red-eyed boar, and meet a mysterious girl in the fields.</span>
 - [[050 - Faroli Book 3 Chapter 5 -- Caligo a Salus]]  
   <span class="chapter-summary">In 997, Ogden of Salus a Caligo goes to Cornwall for vis mushrooms that have vanished, and his party fights off swarms of silver-speared pixies.</span>
-- [[051 - Faroli Book 3 Chapter 6 -- Old Grogs]]
-- [[052 - Faroli Book 3, Chapter 7 -- Admission]]
-- [[053 - Faroli Book 3 Chapter 8 -- Peregrination]]
-- [[054 - Faroli Book 3 Chapter 9A&B -- Darkstone]]
-- [[055 - Faroli Book 3, Chapter 10 -- Before the Storm]]
-- [[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds]]
-- [[057 - Faroli Book 3, Chapter 12 -- Wolves]]
-- [[058 - Faroli Book 3 Chapter 13A&B -- Service]]
-- [[059 - Faroli Book 3, Chapter 14 -- Crates]]
-- [[060 - Faroli Book 3 Chapter 15 -- Old Faerie Bridge]]
+- [[051 - Faroli Book 3 Chapter 6 -- Old Grogs]]  
+  <span class="chapter-summary">Lady Aalin uses her grogs as a distraction to rob the giant Sanctan's hall; caught, she is thrown off a cliff, and Leofric wins Sanctan's contests.</span>
+- [[052 - Faroli Book 3, Chapter 7 -- Admission]]  
+  <span class="chapter-summary">Four ex-Blackthorn grogs arrive at Faroli; Elemyr of Guernicus says Faroli needs Caer Lewellyn's signatures, and Flynn breaks the spell holding that covenant asleep.</span>
+- [[053 - Faroli Book 3 Chapter 8 -- Peregrination]]  
+  <span class="chapter-summary">Isolda hires the animal trainer Lester to tame Faroli's griffon, and Ishaq bar Ishodahd, who looks exactly like Rhodour's statue, travels from the Levant to Faroli.</span>
+- [[054 - Faroli Book 3 Chapter 9A&B -- Darkstone]]  
+  <span class="chapter-summary">At King Ragnall's request, Jalen and Griffen investigate ghostly lights at Darkstone in Northumbria, gather vis, find a fiery cairn, and uncover a buried stone eagle.</span>
+- [[055 - Faroli Book 3, Chapter 10 -- Before the Storm]]  
+  <span class="chapter-summary">Told by Thurson: Captain Davey reports to a hidden island covenant in Wales, arranges library access for a Faroli magus, and outruns two unnatural storms crossing the Channel.</span>
+- [[056 - Faroli Book 3, Chapter 11 -- The Maid of Withering Winds]]  
+  <span class="chapter-summary">Nat, Lester and Aed follow a faerie messenger beneath Faroli to the Maid of Withering Winds, kill a diabolist hunter and his black wolf, and bring home golden eggshells.</span>
+- [[057 - Faroli Book 3, Chapter 12 -- Wolves]]  
+  <span class="chapter-summary">A wolf appears on the Calf and ravens vanish from the stairs to nowhere; a forged letter lures Hotch and Ishaq into a wolf ambush, and Ishaq teaches Hotch certamen.</span>
+- [[058 - Faroli Book 3 Chapter 13A&B -- Service]]  
+  <span class="chapter-summary">Faroli's 1002 council assigns seasons of service and sets patrols; Misthaven's magi seek vis from a sister Diedne covenant, whose magus Lupus Marius calls Randall.</span>
+- [[059 - Faroli Book 3, Chapter 14 -- Crates]]  
+  <span class="chapter-summary">At Epiphany 1002, four Faroli grogs steal three crates for the smuggler Rhyddech and see them delivered to a lady of Blackthorn; one crate holds a sleeping man.</span>
+- [[060 - Faroli Book 3 Chapter 15 -- Old Faerie Bridge]]  
+  <span class="chapter-summary">A watchtower near Port St. Mary is burned and its guards slaughtered; Hotch crosses the Old Faerie Bridge into a regio of an old man robbed of his rule.</span>
 - [[061 - Faroli Book 3, Chapter 16 -- Of Farms and Felines]]
 - [[062 - Faroli Book 3, Chapter 17 -- Held]]
 - [[063 - Faroli Book 3, Chapter 18 -- Escape]]

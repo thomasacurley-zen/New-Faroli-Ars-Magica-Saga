@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 59
+summary: "At Epiphany 1002, four Faroli grogs steal three crates for the smuggler Rhyddech and see them delivered to a lady of Blackthorn; one crate holds a sleeping man."
+description: "At Epiphany 1002, four Faroli grogs steal three crates for the smuggler Rhyddech and see them delivered to a lady of Blackthorn; one crate holds a sleeping man."
 seasons:
   - "1002-2 SPR"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3512045/faroli-book-3-chapter-14-crates
 
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Played:** 5/9/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3512045/faroli-book-3-chapter-14-crates)
+>
+> **Summary:** Epiphany 1002. While Isolda attends church at Port Soderick, the grogs Alexios, Barnabas, Laisren and Ratter are offered good pay by the smuggler Rhyddech to fetch three tar-sealed crates from a dockside warehouse to his ship, the Peace Offering. The guards reject Rhyddech's papers, so Barnabas climbs in a back window and passes the smallest crate out. A guard wakes when he tries for the long one, but Ratter's cry of fire sends all four guards running to the shore, and the grogs wheel all three crates to the ship. Barnabas pries a corner of the biggest crate and sees a sleeping man's face inside. They sail with Rhyddech to Wales, where a veiled lady and her knight, both as unsettling as the Gifted, open the smallest crate to reveal two iron-bound tomes and a sealed bowl of three silver fish with crown-like growths over their eyes. She thanks them on behalf of Blackthorn. On the way back Ratter tells the others how he, Leofric, Alastair and Aed left Lady Aalin and Sir Pheric to be thrown off a cliff.
 >
 > **People:** [[Alexios]], [[Barnabas]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Laisren]], [[Leofric]], [[Rhyddech]], [[Sir Pheric]]
 >

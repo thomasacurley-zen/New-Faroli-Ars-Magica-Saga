@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 60
+summary: "A watchtower near Port St. Mary is burned and its guards slaughtered; Hotch crosses the Old Faerie Bridge into a regio of an old man robbed of his rule."
+description: "A watchtower near Port St. Mary is burned and its guards slaughtered; Hotch crosses the Old Faerie Bridge into a regio of an old man robbed of his rule."
 seasons:
   - "1002-2 SPR"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3514598/faroli-book-3-chapter-15-old-faerie-b
 
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Played:** 05/15/2025 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3514598/faroli-book-3-chapter-15-old-faerie-bridge)
+>
+> **Summary:** March 1002. At sundown a ragged band with two robed men approaches the new watchtower by the bridge north of Port St. Mary; one robed man sets its roof ablaze with a gout of flame, and the guards who climb to the darkened guardroom are killed by something with tendrils. Meanwhile Hotch, on his season of service surveying the Isle of Man's magical places, travels toward Brother Cedric at Kirk Rushen with the grogs Gerard and Crispin. Children take him to the Old Faerie Bridge on the Silverburn, warning him to greet the faeries before crossing. Halfway across, each of them, Crispin without greeting, steps into a regio where an ancient, half-addled old man says someone took something from him, perhaps his rule or his memory. A band of savages who speak a strange Gaelic admit they took his rulership but lost it to others. Hotch subdues their leaders with Creeping Oil and Spasms of the Uncontrolled Hand. Those others, black-haired warriors led by Wulfric, say the Danes took it from them. The dream fades, and Hotch and the grogs find themselves back on the bridge.
 >
 > **People:** [[Brother Cedric]], [[Crispin]], [[Gerard]], [[Hotch]], [[Old man]], [[Wulfric]]
 >

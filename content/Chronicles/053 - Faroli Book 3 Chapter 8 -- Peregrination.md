@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 53
+summary: "Isolda hires the animal trainer Lester to tame Faroli's griffon, and Ishaq bar Ishodahd, who looks exactly like Rhodour's statue, travels from the Levant to Faroli."
+description: "Isolda hires the animal trainer Lester to tame Faroli's griffon, and Ishaq bar Ishodahd, who looks exactly like Rhodour's statue, travels from the Levant to Faroli."
 seasons:
   - "1001-3 SUM"
 played:
@@ -15,6 +17,8 @@ source: https://rpggeek.com/thread/3485731/faroli-book-3-chapter-8-peregrination
 
 > [!info] In this chapter
 > **Seasons:** [[1001-3 SUM]] · **Played:** 2/20/25, 3/13/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3485731/faroli-book-3-chapter-8-peregrination)
+>
+> **Summary:** Summer 1001. In a quick catch-up, Gram leaves for Hibernia to seek books to copy, Ratter fails to train the young griffon, and Flynn fails to trap Jalen's gnome, which may be a Gnome Lord. Isolda of Chelsea, Faroli's new steward, brings Lester, an animal trainer who talks about himself in the third person, back from Castletown; the griffon lets him scratch its head, and he calms Aston's kitten. Flynn and Davey bring the Lady of Mist and Ice her dancing boys, delighting her and infuriating the Lord of Shadows and Thorns. Meanwhile Ishaq bar Ishodahd of Mount Ida, seeking the meaning of the "slumbering scourge" Cyr and old mentions of Faroli, travels west with Fotios, Leser, Alexios and the faerie-raised huntress Natalia. Fotios catches a thief in the caravan, Natalia shoots a giant bat that turns to mist, and Ishaq heals a crippled beggar. At Durenmar the Librarian confirms that Faroli was never a recognized covenant and tells him where it lies. At Faroli, Hotch takes Ishaq for Rhodour, so exactly does he match Rhodour's statue in the vault. Ishaq explains that Cyr killed his uncle and was bound by his parens, and he is invited to stay a season, with a long list of warnings.
 >
 > **People:** [[Alastair]], [[Alexios]], [[Aston]], [[Captain Davey]], [[Crispin]], [[Cyr]], [[Flynn]], [[Fotios]], [[Gram]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Jalen's Gnome]], [[Leser]], [[Lester]], [[Natalia]], [[Petros]], [[Rhodour]], [[Seros]], [[Sir Richard]], [[The Lord of Shadows and Thorns]]
 >

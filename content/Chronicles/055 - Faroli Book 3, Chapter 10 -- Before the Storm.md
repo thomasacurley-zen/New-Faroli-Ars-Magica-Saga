@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 55
+summary: "Told by Thurson: Captain Davey reports to a hidden island covenant in Wales, arranges library access for a Faroli magus, and outruns two unnatural storms crossing the Channel."
+description: "Told by Thurson: Captain Davey reports to a hidden island covenant in Wales, arranges library access for a Faroli magus, and outruns two unnatural storms crossing the Channel."
 seasons:
   - "1001-3 SUM"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3496440/faroli-book-3-chapter-10-before-the-s
 
 > [!info] In this chapter
 > **Seasons:** [[1001-3 SUM]] · **Played:** 4/10/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3496440/faroli-book-3-chapter-10-before-the-storm)
+>
+> **Summary:** Summer 1001, as Thurson tells John. Captain Davey takes Nelson and Sven inland in Wales to a fogbound lake whose tiny island grows larger once they land, with a white-paved path and buildings that appear as they walk. Davey's old contact Ilbert has died of the pox, and his successor Alwin agrees that Davey now answers to Ireland, though he should keep sending news. Davey tells him about Faroli, and Alwin mentions a new covenant at St. Evans founded by magi from the east. Davey also arranges, for faerie cloth, for a Faroli magus to work for a season in the library there, while Sven spends the night with the kitchen girl Efa. Crossing the Channel, a storm springs from a clear sky and follows the ship; Davey runs before it onto a beach and prays to the spirits of the water, and it stops. In Bruges he trades cloth and apples for Baltic furs, spice and candles, and hires Ranulf, a drunken scribe and gifted illuminator. A second storm chases them back across until they round the point toward the Thames.
 >
 > **People:** [[Alwin]], [[Captain Davey]], [[Efa]], [[Ilbert]], [[Jenson]], [[John]], [[Nelson]], [[Ranulf]], [[Sigurd]], [[Sven]], [[Thurson]]
 >

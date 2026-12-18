@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 58
+summary: "Faroli's 1002 council assigns seasons of service and sets patrols; Misthaven's magi seek vis from a sister Diedne covenant, whose magus Lupus Marius calls Randall."
+description: "Faroli's 1002 council assigns seasons of service and sets patrols; Misthaven's magi seek vis from a sister Diedne covenant, whose magus Lupus Marius calls Randall."
 seasons:
   - "1002-1 WIN"
   - "1001-4 AUT"
@@ -15,6 +17,8 @@ source: https://rpggeek.com/thread/3507165/faroli-book-3-chapter-13a-and-b-servi
 
 > [!info] In this chapter
 > **Seasons:** [[1002-1 WIN]], [[1001-4 AUT]] · **Played:** 5/1/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3507165/faroli-book-3-chapter-13a-and-b-service)
+>
+> **Summary:** January 1002 and autumn 1001. At Faroli's 1002 council meeting, run by Jalen as Disceptator, the magi deal with John ferrying visitors over without warning by posting a grog with him and setting patrols of the island. They send Flynn and the scribe Ranulf to the library Davey arranged, review Isolda's trade deals, and assign seasons of service: a warning system for Aston, copying for Flynn, the dead magus's staff for Griffen, a survey of the Isle's magical sites for Hotch, spells for Ishaq to scribe, and Jalen as Disceptator again. Ishaq is shocked to learn of their oath to King Ragnall. In autumn 1001, Marius, now senior magus of Salus a Caligo (Misthaven), travels with Ogden, Edgar and Finley to a sister House Diedne covenant in the north of England. Both covenants hold an ancient malevolent being bound beneath them, and Misthaven's vis is now tainted. A troop with a holy monk questions them on the road. At the prosperous nameless covenant, the magus Lupus welcomes them and offers lab space for extracting vis, so Ogden and Edgar stay. As Marius leaves, he thanks Lupus by the name Randall.
 >
 > **People:** [[Aston]], [[Captain Davey]], [[Edgar]], [[Elthradur]], [[Finley]], [[Flynn]], [[Gram]], [[Griffen]], [[Hotch]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Randall]], [[Marius]], [[Ogden]], [[Randall]], [[Ranulf]], [[Sir Richard]]
 >

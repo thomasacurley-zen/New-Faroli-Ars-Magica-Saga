@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 51
+summary: "Lady Aalin uses her grogs as a distraction to rob the giant Sanctan's hall; caught, she is thrown off a cliff, and Leofric wins Sanctan's contests."
+description: "Lady Aalin uses her grogs as a distraction to rob the giant Sanctan's hall; caught, she is thrown off a cliff, and Leofric wins Sanctan's contests."
 played:
   - "1/30/25"
 source: https://rpggeek.com/thread/3456847/faroli-book-3-chapter-6-old-grogs
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3456847/faroli-book-3-chapter-6-old-grogs
 
 > [!info] In this chapter
 > **Played:** 1/30/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3456847/faroli-book-3-chapter-6-old-grogs)
+>
+> **Summary:** Picking up where Lady Aalin's expedition from Blackthorn left off: Gordon reappears at the rope bridge, and Lady Aalin hurries the rest across, leaving the vanished grogs behind. Through a silent forest they come out on a stormy shore, where Gordon goes missing and a gray sea cat attacks Sir Pheric before Alastair kills it and it dissolves into the surf. Lady Aalin floats them up a waterfall where fish swim upward, and they reach the palisaded hall of Sanctan, a huge misshapen giant who welcomes the grogs to a feast. Leofric overhears Aalin tell Pheric that the grogs are only a distraction so the two of them can get away. During Sanctan's contests of strength a brawl breaks out, and Sanctan reappears holding Lady Aalin, caught with Pheric stealing from him. Feeling used, Alastair offers to fight as their champion and holds Sanctan off long enough to impress him, but Aalin and Pheric are thrown off the cliff anyway. Leofric wins the tiebreaker by draining a whole barrel of ale and is given a golden torc, and after another night of feasting Sanctan sends the grogs home down a ruined tower's stairs.
 >
 > **People:** [[Aed]], [[Alastair]], [[Gordon]], [[Ilwan]], [[Lady Aalin]], [[Leofric]], [[Sanctan]], [[Sir Pheric]]
 >

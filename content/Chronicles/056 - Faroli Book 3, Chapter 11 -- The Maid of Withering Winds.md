@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 56
+summary: "Nat, Lester and Aed follow a faerie messenger beneath Faroli to the Maid of Withering Winds, kill a diabolist hunter and his black wolf, and bring home golden eggshells."
+description: "Nat, Lester and Aed follow a faerie messenger beneath Faroli to the Maid of Withering Winds, kill a diabolist hunter and his black wolf, and bring home golden eggshells."
 seasons:
   - "1001-3 SUM"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3500355/faroli-book-3-chapter-11-the-maid-of-
 
 > [!info] In this chapter
 > **Seasons:** [[1001-3 SUM]] · **Played:** 4/17/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3500355/faroli-book-3-chapter-11-the-maid-of-withering-win)
+>
+> **Summary:** Late summer 1001. In Faroli's courtyard a tiny faerie, Zalaf, emissary of Taygete who nourished the oak, pricks Nat's wrist with a sliver that lets her understand everyone. Zalaf invites her to meet the one who sent her mysterious yew bow, with companions who understand beasts. Nat, Lester with his dog Talbot, and Aed use enchanted acorns to drop safely down the griffon's cliff, then pass through the rock to a chamber beneath a black-leaved, many-leaved twin of Faroli's oak. A door opens onto autumn woods and the pink-haired Maid of Withering Winds, who sets them to slay a monster and no others. Lester frees a giant snake from its stuck skin and pulls a thorned spear from a giant wolverine, which names itself Cheese. By a lake, cow-sized geese guard golden eggs from a hunter with a bow. Nat shoots him down, and the snake helps kill his smoking black wolf. The goslings hatch, leaving 30 pounds of golden eggshell. The hunter's journal names him Malachi, a lycanthrope and diabolist of the Circle of Gloomstalkers. They return to find they have been gone nine days, and Ratter has been hurt by the griffon.
 >
 > **People:** [[Aed]], [[Alastair]], [[Ilwan]], [[Lester]], [[Malachi]], [[Natalia]], [[Sir Richard]], [[Talbot]], [[The Maid of Withering Winds]], [[Zalaf]]
 >
