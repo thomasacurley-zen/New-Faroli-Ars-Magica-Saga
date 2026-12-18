@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 72
+summary: "At Darkstone, Jalen and Griffen raise Eormenhild's eagle, meet Mary Lloryn's apprentice daughter Aemelia, and face the bound demon Uckobach, who badly burns Griffen."
+description: "At Darkstone, Jalen and Griffen raise Eormenhild's eagle, meet Mary Lloryn's apprentice daughter Aemelia, and face the bound demon Uckobach, who badly burns Griffen."
 seasons:
   - "1002-2 SPR"
   - "1002-3 SUM"
@@ -16,6 +18,8 @@ source: https://rpggeek.com/thread/3570254/faroli-book-3-chapter-27-the-cairn
 
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]], [[1002-3 SUM]] · **Played:** 8/21/25, 8/28/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3570254/faroli-book-3-chapter-27-the-cairn)
+>
+> **Summary:** Summer solstice 1002, as Jalen writes to Samuel the Learned. Back at Darkstone, the magi find the cairn's door slab pushed aside with fire glowing within, and Jonny Rife's burned cask and melted knife nearby; peering in burns Griffen's eyebrow. The ghost Dordalus calls them Latralanders and speaks of the flame-bearing Trahern, and Jalen draws his vis into a coin. Mary Lloryn's daughter Aemelia, an apprentice of the northern covenant Dachaigh Eòlais, has come home with a copy of the cairn's inscription binding the spirit UCKOBACH by Eormenhild's hand. With her Terram vis the magi raise the stone eagle from under the hall without collapsing it, and it now draws in fire across the village's raised center. At the solstice the cairn's door shatters and fire spreads through the woods. Inside, Griffen restores the inscription's worn name, cooling the place. Jalen finds a wicker-man lab text, then leads the way down a burning well into a regio of ash and self-burning pines, to a tower guarded by the hollow-chested druid Trahern. At its top the six-armed Uckobach, whom Griffen recognizes as a duke of hell, tries to turn them against Faroli and then burns Griffen nearly to death with hot coals. Jalen drags him out. Father Cedric arrives and urges them to repair the bell, Jalen restores the inscriptions, and the cairn is sealed again. Aemelia gives each of them a crystal flower.
 >
 > **People:** [[Aemelia]], [[Alastair]], [[Brigid Cintyre]], [[Brother Cedric]], [[Byrum]], [[Dordalus]], [[Emeric]], [[Eormenhild]], [[Fredrik]], [[Gram]], [[Griffen]], [[Ilvitch]], [[Jalen]], [[Jonny Rife]], [[Lloryn]], [[Mary Lloryn]], [[Sir Richard]], [[Traehern]], [[UCKOBACH]]
 >

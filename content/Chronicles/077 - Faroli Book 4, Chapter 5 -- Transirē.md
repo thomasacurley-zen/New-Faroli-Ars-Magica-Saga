@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 77
+summary: "Hotch and Griffen take Saint Maughold's cracked bell to the saint's sea cave, where Conner's old ritual and the smith Andre reforge it; Griffen is healed at Maughold's Well."
+description: "Hotch and Griffen take Saint Maughold's cracked bell to the saint's sea cave, where Conner's old ritual and the smith Andre reforge it; Griffen is healed at Maughold's Well."
 seasons:
   - "1003-3 SUM"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3640463/faroli-book-4-chapter-5-transire
 
 > [!info] In this chapter
 > **Seasons:** [[1003-3 SUM]] · **Played:** 10/16/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3640463/faroli-book-4-chapter-5-transire)
+>
+> **Summary:** April 1003. On Father Cedric's letter, Hotch, now Disceptator, holds a meeting of magi and grogs and sets out with Griffen, Leofric, William, Fredrik and Emeric, hiring a cart and the old horse Jenny in Castletown. At an inn by Sanctan Abbey the grogs trade tales, Fredrik's ending in a loud "HEE-HAW," and an unseen hand leaves Hotch a note warning wizards to take care and recommending the ship Peace Offering. Father Tibble gives Hotch the bell, but in Andre the Smith's forge it stays cool to the touch and won't reshape. Its captain, Rhyddech (Ridick here), sails them to Saint Maughold's Point, crowded with pilgrims. At Saint Maughold's Well, a pool with a stone throne carved with serpents, a limping old man nobody can later identify coaches Griffen into drinking, and his burns from Darkstone partly heal. Hotch realizes the saint's book says Maughold went across to his cave, and finds stepping stones to a sandbar. The cave holds a Bible inscribed from Patrick to Maughold, a bricked-up laboratory with a red-robed skeleton, likely Conner, a ring holding Ignem vis, and a ritual for making the bell, which Hotch and Griffen perform while Andre reforges it. Cedric takes the bell toward Darkstone, Hotch hopes the Bible may win a church on the Calf, and Andre's apprentice Tyvor, his apprenticeship just completed, joins Faroli.
 >
 > **People:** [[Andre the Smith]], [[Ashworth of Kent]], [[Bishop Stirbjorn]], [[Brother Cedric]], [[Brother Sylvanus]], [[Conner]], [[Emeric]], [[Father Tibble]], [[Fredrik]], [[Griffen]], [[Hotch]], [[Jalen]], [[Leofric]], [[Maughold]], [[Rhyddech]], [[Sanctan Abbey]], [[Tyvor]], [[William]]
 >

@@ -155,19 +155,29 @@ Every posted chapter, in posting order.
   <span class="chapter-summary">At Beltane the Phynnodderee plows Faroli's fields and sends a black ram, a wild griffon attacks the revels, and Sir Dolyn and Sir Dolrich are found broken at the gate.</span>
 - [[071 - Faroli Book 3, Chapter 26 -- Resolved]]  
   <span class="chapter-summary">A horned figure gives Griffen the Graeg family's diabolic journal; Hotch executes Dolyn and Dolrich, and at Blackthorn, Salazar defeats Ishaq at certamen and makes him a spy.</span>
-- [[072 - Faroli Book 3, Chapter 27 -- The Cairn]]
+- [[072 - Faroli Book 3, Chapter 27 -- The Cairn]]  
+  <span class="chapter-summary">At Darkstone, Jalen and Griffen raise Eormenhild's eagle, meet Mary Lloryn's apprentice daughter Aemelia, and face the bound demon Uckobach, who badly burns Griffen.</span>
 
 ## Book 4
 
-- [[073 - Faroli Book 4, Chapter 1]]
-- [[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003]]
-- [[075 - Faroli, Book 4, Chapter 3 -- For Angus]]
-- [[076 - Faroli Book 4, Chapter 4 -- Inky Blackness]]
-- [[077 - Faroli Book 4, Chapter 5 -- Transirē]]
-- [[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald]]
-- [[079 - Faroli Book 4, Chapter 7 -- The Bell and the Duke of Hell]]
-- [[080 - Faroli Book 4, Chapter 8 -- Jalen in Hibernia]]
-- [[081 - Faroli Book 4, Chapter 9 -- The Accidentally Murderous Minstrel]]
+- [[073 - Faroli Book 4, Chapter 1]]  
+  <span class="chapter-summary">Griffen sells Aemelia's crystal flower to buy Jonny Rife out of the Bishop's mines; a faerie lady turns four grogs into animals for Jalen's lifting of Emeric's curse.</span>
+- [[074 - Faroli Book 4, Chapter 2 -- Winter Solstice 1003]]  
+  <span class="chapter-summary">A hibernating bear appears in Faroli's courtyard, and at the solstice council Hotch is elected Disceptator and the magi assign their seasons of service.</span>
+- [[075 - Faroli, Book 4, Chapter 3 -- For Angus]]  
+  <span class="chapter-summary">Samuel the Learned writes from Hibernia; four grogs secretly rescue the farmer Anghus's family from slavery in Naas after Brian Boru burns Kilcullen.</span>
+- [[076 - Faroli Book 4, Chapter 4 -- Inky Blackness]]  
+  <span class="chapter-summary">Two inky-black lions attack Faroli; Jalen and Ishaq brave the haunted iron mine for Mentem crystals, and Ishaq and Griffen finally gather enough vis to trade.</span>
+- [[077 - Faroli Book 4, Chapter 5 -- Transirē]]  
+  <span class="chapter-summary">Hotch and Griffen take Saint Maughold's cracked bell to the saint's sea cave, where Conner's old ritual and the smith Andre reforge it; Griffen is healed at Maughold's Well.</span>
+- [[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald]]  
+  <span class="chapter-summary">Ranulf's drawings turn out to come alive, explaining the lions and bear; Nat bargains John the ferryman free from the sea lady Esmarina by making him her herald.</span>
+- [[079 - Faroli Book 4, Chapter 7 -- The Bell and the Duke of Hell]]  
+  <span class="chapter-summary">Maughold's Well restores Crispin's foot and the Bishop claims him for the abbey; Father Cedric and the reforged bell banish Uckobach from the Darkstone cairn.</span>
+- [[080 - Faroli Book 4, Chapter 8 -- Jalen in Hibernia]]  
+  <span class="chapter-summary">In Ireland Jalen beats Cian of Flambeau at certamen to protect Riona of House Diedne; the Eventide Company visits Maia's new pub on the Calf.</span>
+- [[081 - Faroli Book 4, Chapter 9 -- The Accidentally Murderous Minstrel]]  
+  <span class="chapter-summary">Hotch and Griffen investigate musicians' deaths in Jurby for the king and find a spirit-haunted pipe driving the minstrel Bartholomew to silence all other music.</span>
 - [[082 - Faroli Book 4, Chapter 10 -- The Lady of Red Roses and the False Knight]]
 - [[083 - Faroli Book 4, Chapter 11 -- The Tower of Cassiris]]
 - [[084 - Faroli Book 4, Chapter 12 -- Mist and Thorns]]

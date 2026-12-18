@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 81
+summary: "Hotch and Griffen investigate musicians' deaths in Jurby for the king and find a spirit-haunted pipe driving the minstrel Bartholomew to silence all other music."
+description: "Hotch and Griffen investigate musicians' deaths in Jurby for the king and find a spirit-haunted pipe driving the minstrel Bartholomew to silence all other music."
 seasons:
   - "1003-3 SUM"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3641047/faroli-book-4-chapter-9-the-accidenta
 
 > [!info] In this chapter
 > **Seasons:** [[1003-3 SUM]] · **Played:** 12/11/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3641047/faroli-book-4-chapter-9-the-accidentally-murderous)
+>
+> **Summary:** July 1003. Constable Kieran Craig and Brother Alfonse arrive, Craig with the king's request that his wizards look into two deaths at Jurby, and Alfonse with news that Novice Crispin is happy at the abbey; Alfonse stays the night and wakes everyone with off-key psalms. In Jurby, Hotch, Griffen, Alastair, Emeric, Fredrik and Nat learn that the minstrel Paul was found with his neck snapped on the road, and that Lord Phillip's favorite minstrel Inen died among his smashed instruments while his daughter Olivia vanished. Nat and Fredrik track Olivia to the hermit Thomas, who has been caring for her as she hums a discordant tune, and she is brought to Father Taig's church. Next morning the psalm singer Horace is found dead on the church steps, having run headlong into the stone arch. Tracks lead from his shed toward the minstrel Bartholomew, who had been drinking with him. Hotch confronts Bartholomew over a pipe in his pocket, a scuffle follows, and Hotch spends his life-linked magic on Posing the Silent Question before passing out. Bartholomew denies killing anyone, but the pipe itself cries that it must silence all other music. Thrown in a fire, it begins to play the same discordant tune, so Hotch douses it and they pack it with mud. Lord Phillip's man Gustav takes Bartholomew, mentions the promised Faroli bean soup, and Hotch hides the pipe at Faroli.
 >
 > **People:** [[Alastair]], [[Bartholomew]], [[Brother Alfonse]], [[Creeney]], [[Crispin]], [[Emeric]], [[Father Taig]], [[Fredrik]], [[Gerard]], [[Griffen]], [[Gustav]], [[Hotch]], [[Inen]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Jonny Rife]], [[Kieran Craig]], [[Lord Phillip]], [[Mungo Craig]], [[Natalia]], [[Olivia]], [[Otto]], [[Paul]], [[Rhodour]], [[Sir Richard]], [[Thomas]]
 >

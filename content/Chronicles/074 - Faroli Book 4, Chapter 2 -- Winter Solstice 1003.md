@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 74
+summary: "A hibernating bear appears in Faroli's courtyard, and at the solstice council Hotch is elected Disceptator and the magi assign their seasons of service."
+description: "A hibernating bear appears in Faroli's courtyard, and at the solstice council Hotch is elected Disceptator and the magi assign their seasons of service."
 seasons:
   - "1002-4 AUT"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3588937/faroli-book-4-chapter-2-winter-solsti
 
 > [!info] In this chapter
 > **Seasons:** [[1002-4 AUT]] · **Played:** 9/11/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3588937/faroli-book-4-chapter-2-winter-solstice-1003)
+>
+> **Summary:** December 1002. Nat finds a bear asleep under the courtyard oak, though no one saw it pass the gate. Lester coaxes it with meat into the old griffon watchroom, where it settles in to hibernate. At the winter solstice the magi cast the Aegis, with vis hard to come by, and hold the 1003 council meeting. Jalen is nominated for a third term, but Ishaq suggests Hotch, and Hotch is elected Disceptator. Jalen will travel to Hibernia and perhaps England to arrange regular vis trades, Flynn will extract vis for the next Aegis, and Griffen will transcribe his formulaic spells. Isolda and Sir Richard then list the covenant's needs, including staff, gatesmen's uniforms, armor, weapons and smiths, while Captain Davey's trades for copying privileges have left funds short. Hotch crams the notes onto one scrap of vellum. Afterward Jalen wonders whether his own terms were a missed opportunity.
 >
 > **People:** [[Aed]], [[Captain Davey]], [[Flynn]], [[Griffen]], [[Hotch]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Laisren]], [[Leofric]], [[Lester]], [[Natalia]], [[Sir Richard]]
 >

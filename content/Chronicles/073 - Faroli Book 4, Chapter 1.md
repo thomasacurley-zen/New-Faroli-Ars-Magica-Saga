@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 73
+summary: "Griffen sells Aemelia's crystal flower to buy Jonny Rife out of the Bishop's mines; a faerie lady turns four grogs into animals for Jalen's lifting of Emeric's curse."
+description: "Griffen sells Aemelia's crystal flower to buy Jonny Rife out of the Bishop's mines; a faerie lady turns four grogs into animals for Jalen's lifting of Emeric's curse."
 seasons:
   - "1002-3 SUM"
   - "1002-4 AUT"
@@ -15,6 +17,8 @@ source: https://rpggeek.com/thread/3573483/faroli-book-4-chapter-1
 
 > [!info] In this chapter
 > **Seasons:** [[1002-3 SUM]], [[1002-4 AUT]] · **Played:** 9/4/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3573483/faroli-book-4-chapter-1)
+>
+> **Summary:** Summer and November 1002. On the way home from Darkstone, Griffen asks the Bishop of Carlisle to spare Jonny Rife his sentence in the Bishop's mines. With Father Cedric's help the bishop lets Griffen buy it out, and Griffen sells Aemelia's crystal flower to pay the first installment. In November, as Fredrik tells it, Roland, Ratter, Emeric and Fredrik carry beans as Isolda's return gift to a noble near Peel. A crow from inland England becomes a tall lady with the eyes of the faerie queen who once cursed Emeric. Angry that Jalen lifted the curse at Darkstone, she blows fur in their faces and turns them into a fox, a rat, a mouse and a rabbit. They leave the beans, meet frightened bark-skinned faeries, and flee farmers, with Roland eating a shrew on the way. Near Rushen, Ratter holds out his arm to a diving hawk, which becomes a girl named Hilda who kisses him, and they are both restored. They reach Faroli, where Jalen changes the others back the next day. That night a crow watches Emeric enjoying his ale.
 >
 > **People:** [[Aemelia]], [[Alastair]], [[Brother Cedric]], [[Emeric]], [[Fredrik]], [[Gram]], [[Griffen]], [[Hilda]], [[Ilwan]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Jonny Rife]], [[Leofric]], [[Roland]], [[Sir Richard]]
 >

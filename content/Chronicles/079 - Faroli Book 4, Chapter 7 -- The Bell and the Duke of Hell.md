@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 79
+summary: "Maughold's Well restores Crispin's foot and the Bishop claims him for the abbey; Father Cedric and the reforged bell banish Uckobach from the Darkstone cairn."
+description: "Maughold's Well restores Crispin's foot and the Bishop claims him for the abbey; Father Cedric and the reforged bell banish Uckobach from the Darkstone cairn."
 seasons:
   - "1003-2 SPR"
   - "1003-3 SUM"
@@ -13,6 +15,8 @@ source: https://rpggeek.com/thread/3608439/faroli-book-4-chapter-7-the-bell-and-
 
 > [!info] In this chapter
 > **Seasons:** [[1003-2 SPR]], [[1003-3 SUM]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3608439/faroli-book-4-chapter-7-the-bell-and-the-duke-of-h)
+>
+> **Summary:** Late April and early June 1003. The grogs take Crispin, whose foot the Graegs cut off, to Saint Maughold's Well. He slips into the pool, dreams of a grizzled old man who calls him worthy, and wakes with a small, tender new foot. Bishop Stirbjorn arrives, hails the miracle, bars Jalen from the pool, and carries Crispin off to the abbey for a year or so of grateful monastic service. In June, as Jalen writes to Samuel the Learned, Jalen, Griffen and Hotch take five grogs and the reforged bell with Father Cedric and Father Dougal to Darkstone, where Father Gallant has been sent by the Bishop of Carlisle. Pinecones from the regio are leaking out through gaps between the cairn's stones, which villagers have weakened by carving initials into them, so Griffen smooths the carvings with Alter Stone. In the regio, Griffen speaks the demon's name and the antlered souls of the damned charge, held off by Hotch's Mighty Torrent of Water. At the tower Traehern wounds Griffen but flees with a great gash into Jalen's Pit of the Gaping Earth. With Traehern's staff Griffen opens the door, and as Cedric chants, the clapperless bell tolls twice and Uckobach recedes into the distance and is gone. Cedric collapses, and falling rocks break Fredrik's bow on the way out.
 >
 > **People:** [[Alexios]], [[Bishop Stirbjorn]], [[Brother Cedric]], [[Crispin]], [[Emeric]], [[Father Dougal]], [[Father Gallant]], [[Fotios]], [[Fredrik]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[John]], [[Leofric]], [[Maughold]], [[Traehern]], [[UCKOBACH]], [[William]]
 >

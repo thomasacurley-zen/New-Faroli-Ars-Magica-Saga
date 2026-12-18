@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 75
+summary: "Samuel the Learned writes from Hibernia; four grogs secretly rescue the farmer Anghus's family from slavery in Naas after Brian Boru burns Kilcullen."
+description: "Samuel the Learned writes from Hibernia; four grogs secretly rescue the farmer Anghus's family from slavery in Naas after Brian Boru burns Kilcullen."
 source: https://rpggeek.com/thread/3589441/faroli-book-4-chapter-3-for-angus
 seasons:
   - "1003-1 WIN"
@@ -14,6 +16,8 @@ played:
 
 > [!info] In this chapter
 > **Posted:** [RPGGeek](https://rpggeek.com/thread/3589441/faroli-book-4-chapter-3-for-angus) · **Seasons:** [[1003-1 WIN]] · **Played:** 9/18/25
+>
+> **Summary:** Winter 1003. A letter from Samuel the Learned (Gram) describes eighteen months in Hibernia: a season at the covenant of Loch na Faolchu, one among the Druids of the Sacred Oak, and the copying of Aedan's Boundless Connections, a tractatus on Vim, at Leth Cuinn, sent on to Faroli. He has heard of Faroli's provisional acceptance and plans to visit covenants in Munster. As Barnabas tells John, news comes that Brian Boru, new King of all Ireland, has burned the farmer Anghus's home of Kilcullen and taken its people as slaves to Naas. Laisren tells Isolda his sister is marrying, and he, Aed, Barnabas and Jonny Rife sail for Ireland. In Naas, Barnabas talks his way into the keep with sacks of grass he calls herbs. Lady Lyla sets Jonny to find her stolen silver bracelet, which he finds on Anghus's fierce daughter Dory. Barnabas steals the quartermaster's keys and frees Anghus's wife Maia the alewife, her apprentices and her daughter Nevaeh; her son Keelan joins them as a porter. At the gate Jonny turns the guards with the reminder that they are all Irish, and they escort the party out, while Maia's doctored ale keeps the keep busy. Back on the Calf, Dory demands to train as a warrior.
 >
 > **People:** [[Aed]], [[Anghus]], [[Barnabas]], [[Brian Boru]], [[Captain Whithik]], [[Dory]], [[Gram]], [[Griffen]], [[Isolda of Chelsea]], [[John]], [[Jonny Rife]], [[Keelan]], [[Lady Lyla]], [[Laisren]], [[Maia]], [[Nevaeh]], [[Sir Aedan]], [[Sir Richard]]
 >

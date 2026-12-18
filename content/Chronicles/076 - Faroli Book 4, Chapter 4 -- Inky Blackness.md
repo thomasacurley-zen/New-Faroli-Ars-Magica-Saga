@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 76
+summary: "Two inky-black lions attack Faroli; Jalen and Ishaq brave the haunted iron mine for Mentem crystals, and Ishaq and Griffen finally gather enough vis to trade."
+description: "Two inky-black lions attack Faroli; Jalen and Ishaq brave the haunted iron mine for Mentem crystals, and Ishaq and Griffen finally gather enough vis to trade."
 seasons:
   - "1003-2 SPR"
 played:
@@ -15,6 +17,8 @@ source: https://rpggeek.com/thread/3591031/faroli-book-4-chapter-4-inky-blacknes
 
 > [!info] In this chapter
 > **Seasons:** [[1003-2 SPR]] · **Played:** 9/25/25, 10/2/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3591031/faroli-book-4-chapter-4-inky-blackness)
+>
+> **Summary:** Spring 1003. A horse-sized lion stalks Aed through Faroli and dies on his sword, spraying black ink instead of blood. A second lion bowls over Bjorn at the gate and bursts into ink when Sir Richard finally strikes it. No one can explain how they got inside the Aegis. In April the redcap Fedelmid brings a Hibernian covenant's offer to trade 10 pawns of Vim vis for 10 of Mentem, just after Faroli sent its Mentem vis away with Captain Davey. Jalen and Ishaq take Sir Richard, Emeric, Roland and Jonny back to the iron mine, where the foreman Mick, drunk at the Rusty Nail, says the mine is closed and haunted. Floating down a shaft, they fight off rats, hear knocking that may be knockers, and Jalen dries a flooded passage. In the crystal chamber a voice shouts "Leave!", sending everyone but Ishaq fleeing in panic. Ishaq makes a ghostly old miner visible. The ghost pelts Jalen with stones and collapses the ceiling on him, and Ishaq transfers only part of the vis. The next day Ishaq and Griffen return undisturbed and gather enough for the trade.
 >
 > **People:** [[Aed]], [[Alastair]], [[Bjorn]], [[Captain Davey]], [[Emeric]], [[Fedelmid]], [[Gram]], [[Griffen]], [[Hotch]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Jonny Rife]], [[Laisren]], [[Mick]], [[Roland]], [[Sir Richard]]
 >

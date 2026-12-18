@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 80
+summary: "In Ireland Jalen beats Cian of Flambeau at certamen to protect Riona of House Diedne; the Eventide Company visits Maia's new pub on the Calf."
+description: "In Ireland Jalen beats Cian of Flambeau at certamen to protect Riona of House Diedne; the Eventide Company visits Maia's new pub on the Calf."
 seasons:
   - "1003-3 SUM"
 played:
@@ -15,6 +17,8 @@ source: https://rpggeek.com/thread/3618855/faroli-book-4-chapter-8-jalen-in-hibe
 
 > [!info] In this chapter
 > **Seasons:** [[1003-3 SUM]] · **Played:** 11/13/25, 11/20/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3618855/faroli-book-4-chapter-8-jalen-in-hibernia)
+>
+> **Summary:** Summer 1003, as Jalen writes to Samuel the Learned. Seeking vis trades in Hibernia with Aed, Leofric, Laisren and the poet Flann, Jalen meets the hostile Cian of House Flambeau near Dublin. Cian shows him that Ranulf's copies of Faroli's books are full of nonsensical errors. At the Killgobbin High Cross they find the wounded Riona of House Diedne, attacked by shadows. Cian follows, accusing her of diabolism for drawing strength from a dying grog who offered it, and when he threatens her, Jalen challenges him to certamen in Perdo Ignem and knocks him senseless in two strikes. At the inn Geata na Slighe, Aed wins the serving girl's favor. On the Brosia, shadows from the campfire attack until Jalen's Perdo Vim holds them off and Flann suggests putting out the fire. Riona says Jalen casts spontaneous spells the way House Diedne does. At her covenant, Aedan's Barrow, a door that answers only to Diedne blood opens for Jalen too. Everyone has fled to Salmon's Run after a vision, Riona speaks to her sodalis Keiron through a corpse, and she gives Jalen three pawns of Perdo vis before leaving by Seven League Stride. Jalen's gnome then drops a stolen Diedne scroll at his feet: a spell that draws fatigue from someone other than the caster. In June, on the Calf, the Eventide Company visit Maia's alehouse, lose drinking and wit contests, give Fredrik a new longbow and Ranulf a tractatus on the Maid of Withering Winds, and sail off in a boat pulled from thin air.
 >
 > **People:** [[Aed]], [[Astrid]], [[Bjorn]], [[Bran]], [[Cian ex Flambeau]], [[Crispin]], [[Emeric]], [[Flann Mainistrech]], [[Flynn]], [[Fredrik]], [[Gaius]], [[Gerard]], [[Gram]], [[Hotch]], [[Ilwan]], [[Jalen]], [[Jalen's Gnome]], [[John]], [[Jonny Rife]], [[Keiron]], [[Laisren]], [[Leofric]], [[Maia]], [[Orla]], [[Ranulf]], [[Riona ex Diedne]], [[Sir Richard]], [[The Maid of Withering Winds]], [[Tyvor]], [[Xavier]]
 >

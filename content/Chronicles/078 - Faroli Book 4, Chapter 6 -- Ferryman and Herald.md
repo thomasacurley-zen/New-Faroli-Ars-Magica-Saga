@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 78
+summary: "Ranulf's drawings turn out to come alive, explaining the lions and bear; Nat bargains John the ferryman free from the sea lady Esmarina by making him her herald."
+description: "Ranulf's drawings turn out to come alive, explaining the lions and bear; Nat bargains John the ferryman free from the sea lady Esmarina by making him her herald."
 seasons:
   - "1003-2 SPR"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3601012/faroli-book-4-chapter-6-ferrymanheral
 
 > [!info] In this chapter
 > **Seasons:** [[1003-2 SPR]] · **Played:** 10/23/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3601012/faroli-book-4-chapter-6-ferrymanherald)
+>
+> **Summary:** May 1003. Isolda asks Hotch where the scribe Ranulf gets so much wine. Questioned, Ranulf admits he simply draws wine jugs and they become real, and that his drawings have included a small gargoyle, a bear and a pair of lions. John the ferryman then vanishes with his boat. Sir Richard rides the griffon Theia along the Isle's coast and tows the overturned boat home. Flynn, Bollox, Roland, Nat and Sir Richard go up the coast toward Port Erin, and Nat finds John's hat in the rocks. Something in the sea yanks Nat's rope away, and Flynn draws up green, shark-toothed mermen, whom he feeds with fish. They show him a seabed cave, and he parts the water to make a tunnel down. A haunting song drives the mermen off, and Nat walks down alone to a vast hall where the lonely sea lady Esmarina says she saved John from the mermen and claimed his life. Nat persuades her that a ferryman would make an ideal herald to summon folk to her empty halls, and Esmarina releases John on those terms. Nat takes a trident from the rocks, leaving her hatchet. John realizes he has only ever made offerings to the sea folk on the Calf side of the strait.
 >
 > **People:** [[Aed]], [[Barnabas]], [[Bollox]], [[Captain Davey]], [[Esmarina]], [[Flynn]], [[Hotch]], [[Isolda of Chelsea]], [[John]], [[Lester]], [[Natalia]], [[Ranulf]], [[Roland]], [[Sir Richard]]
 >
