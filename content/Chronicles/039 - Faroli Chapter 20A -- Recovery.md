@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 39
+summary: "Told by Fredrik: the apprentices sail to Chester, meet a sinister rat man, and travel to the box they buried near Rileh, but find it disturbed and leave it."
+description: "Told by Fredrik: the apprentices sail to Chester, meet a sinister rat man, and travel to the box they buried near Rileh, but find it disturbed and leave it."
 played:
   - "08/10/2024"
 source: https://rpggeek.com/thread/3349611/faroli-chapter-20a-recovery
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3349611/faroli-chapter-20a-recovery
 
 > [!info] In this chapter
 > **Played:** 08/10/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3349611/faroli-chapter-20a-recovery)
+>
+> **Summary:** As Fredrik tells Roland: Captain Davey's patched-together new ship carries the apprentices, Gram now calling himself Samuel the Learned and seasick the whole way, to Chester. Fredrik lodges them at the Drunken Tuna by the docks, where rats swarm at night. At the trading house of the House of the Griffon, a clerk tells Griffen coldly that his parents had nothing to do with the house, but offers a slow caravan toward the villages they seek. Davey stays behind to recruit men. One night Fredrik sees a very tall man in the street collect rats into his coat, look straight at him, and send rats toward the inn; by morning they have half eaten the blanket stuffed under the door. The party takes the Roman roads to Jorvik and on to Gram's birth village, then to the stone box buried by an old tree. A priest is leaving a nearby farmhouse, refusing the farmer's payment. Griffen opens the box, which holds a big book, a ring and rabbits' feet, but sees its contents have been moved. After long debate they reseal it, Aston regrows the grass, and they return to Chester empty-handed.
 >
 > **People:** [[Aston]], [[Captain Davey]], [[Fredrik]], [[Gram]], [[Griffen]], [[Hotch]], [[Roland]]
 >

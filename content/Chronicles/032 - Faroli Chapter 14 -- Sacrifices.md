@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 32
+summary: "Oar slaves Knox, Alec and Lliam escape a murderous ship's crew with the help of the druid Cerlin, who sacrifices the crew to a Darkness in a Kentish wood."
+description: "Oar slaves Knox, Alec and Lliam escape a murderous ship's crew with the help of the druid Cerlin, who sacrifices the crew to a Darkness in a Kentish wood."
 played:
   - "05/09/2024"
 source: https://rpggeek.com/thread/3312654/faroli-chapter-14-sacrifices
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3312654/faroli-chapter-14-sacrifices
 
 > [!info] In this chapter
 > **Played:** 05/09/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3312654/faroli-chapter-14-sacrifices)
+>
+> **Summary:** Approaching the winter solstice of 999. Knox, Alec and Lliam are chained oar slaves on Captain Meyer's merchant ship off Northumbria, where Meyer murders passengers for their fares and the first mate Rolf whips the rowers. The druid-like Cerlin and his bodyguard Brock hire passage to Kent, and an unusually steady wind gets them there in four days. On the beach Cerlin leaves Rolf and three crewmen witless, Alec breaks his weakened chain and strangles Meyer, and Cerlin crumbles the slaves' manacles in return for two days' service. In a forest clearing he builds a great bonfire, sets the four entranced crewmen at the compass points, and calls up a congealed Darkness, sealing an agreement with drops of blood from himself, Brock and the slaves who agree to take part. A rival Cold intrudes, and as the crewmen walk into the fire Knox shoves Ellis in and falls in with him; the Darkness triumphs and the flames burn the surrounding woods to ash. At dawn Cerlin releases them with thanks, and Alec and Lliam leave together.
 >
 > **People:** [[Alec]], [[Brock]], [[Captain Meyer]], [[Cerlin]], [[Charlie]], [[Dawson]], [[Donel]], [[Ellis]], [[Knox]], [[Lliam]], [[Markus]], [[Owen]], [[Rolf]]
 >

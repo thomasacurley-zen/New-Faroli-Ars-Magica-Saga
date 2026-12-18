@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 36
+summary: "While Hotch and Aston are away, Griffen's group watches the King's ship fail to round the Calf, finds a thief held by an invisible guardian, and helps hunt runaway serfs."
+description: "While Hotch and Aston are away, Griffen's group watches the King's ship fail to round the Calf, finds a thief held by an invisible guardian, and helps hunt runaway serfs."
 played:
   - "07/11/2024"
 source: https://rpggeek.com/thread/3335444/faroli-chapter-18-seen-and-unseen
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3335444/faroli-chapter-18-seen-and-unseen
 
 > [!info] In this chapter
 > **Played:** 07/11/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3335444/faroli-chapter-18-seen-and-unseen)
+>
+> **Summary:** With Hotch and Aston gone to King Ragnall, Griffen is left in charge with Roland, William and John. John watches the King's ship stall against the wind off the Calf, and when he throws back a fish with his grandmother's charm a mermaid surfaces; the ship finally turns and sails around the other way. Back at Faroli, the new worker Bug hangs upside down above the gate, being smashed against the roof tiles by something unseen, which they come to suspect caught him breaking in; it drops him in the courtyard. They lock him in the crypt, but by morning he is gone, and they swear William and John to secrecy. The next day the reeve Harris comes looking for four runaway serfs among the newcomers. Jack and Mort are caught, and the others turn against the runaways once it emerges they lied to everyone. Lefty and Squints flee into the woods, where their footprints vanish for a few paces at a time, and the reeve leaves to fetch more searchers.
 >
 > **People:** [[Aston]], [[Bug]], [[Griffen]], [[Harris]], [[Hotch]], [[Jack]], [[John]], [[Lefty]], [[Mort]], [[Ned]], [[Ragnall mac Gofraid]], [[Roland]], [[Sir Richard]], [[Squints]], [[William]]
 >

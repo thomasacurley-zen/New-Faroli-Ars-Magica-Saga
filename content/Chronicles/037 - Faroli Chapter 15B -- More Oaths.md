@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 37
+summary: "Told by Jalen: Gram, Griffen and Jalen swear fealty to King Ragnall with deliberately modest magic, then hide invisibly from Sir Dolyn's vengeful kin."
+description: "Told by Jalen: Gram, Griffen and Jalen swear fealty to King Ragnall with deliberately modest magic, then hide invisibly from Sir Dolyn's vengeful kin."
 played:
   - "07/18/2024"
 source: https://rpggeek.com/thread/3345144/faroli-chapter-15b-more-oaths
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3345144/faroli-chapter-15b-more-oaths
 
 > [!info] In this chapter
 > **Played:** 07/18/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3345144/faroli-chapter-15b-more-oaths)
+>
+> **Summary:** As Jalen tells the shepherd Davis: back from the mine with Mentem crystals, Gram and Jalen find Sir Aedan waiting to take them and Griffen to King Ragnall, since Hotch and Aston have already sworn. Gram has them leave at once so they arrive after midnight. On the road he plans that they should seem promising but not yet useful. In a private audience Gram charms the king and makes a hound walk in a circle and fall asleep, and Griffen fills a bowl with conjured water, but the king sours when Gram speaks of his heirs benefiting. Jalen, worried the king will think them worthless, turns a rock to dust with Fist of Shattering, which pleases the king most. They swear their oaths and receive land and protection, but Gram's requests for books and reports annoy the king. On the way home armed men follow them; Jalen makes them all invisible with Veil of Invisibility, they overhear that the men are Sir Dolyn's kin seeking revenge, and they stumble home hand on shoulder, Jalen scraping his palm in a fall.
 >
 > **People:** [[Aston]], [[Davis]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[John]], [[Ragnall mac Gofraid]], [[Sir Aedan]], [[Sir Dolyn]]
 >

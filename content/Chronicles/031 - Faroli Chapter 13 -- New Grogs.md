@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 31
+summary: "Blackthorn's grogs follow Lady Aalin into a faerie realm on the Isle of Man, kill the giant Illiam with a talking rabbit's help, and lose her at a rope bridge."
+description: "Blackthorn's grogs follow Lady Aalin into a faerie realm on the Isle of Man, kill the giant Illiam with a talking rabbit's help, and lose her at a rope bridge."
 played:
   - "04/04/2024"
 source: https://rpggeek.com/thread/3307519/faroli-chapter-13-new-grogs
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3307519/faroli-chapter-13-new-grogs
 
 > [!info] In this chapter
 > **Played:** 04/04/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3307519/faroli-chapter-13-new-grogs)
+>
+> **Summary:** On the Isle of Man. Lady Aalin of the covenant of Blackthorn and her companion Sir Pheric lead a band of grogs, among them Silas, Robert and Pieter, through a cave near the Isle's southern tip into a sunny faerie meadow with a village of giant huts. Silas hangs a cloak on a talking rabbit, which turns invisible. A hunchbacked giant drives Aalin and Pheric out of a hut and kills two grogs, Joe among them, and maims another until the invisible rabbit tells Silas the giant can only be hurt once he is called by name, Illiam; Lady Aalin's fire then burns him up. At a rope bridge over a gorge, a gust of wind makes everyone who has crossed vanish, including Lady Aalin and Gordon, who goes back to look. Silas, Pieter and Robert find no trace, take the rabbit's advice, and make their way back through the cave, now able to see in the dark. After waiting more than a week, they leave food and a note and sail home to Blackthorn.
 >
 > **People:** [[Gordon]], [[Joe]], [[Lady Aalin]], [[Pieter]], [[Robert]], [[Silas]], [[Sir Pheric]]
 >

@@ -69,16 +69,26 @@ Every posted chapter, in posting order.
   <span class="chapter-summary">In Eire, Flynn wins Cliffheart's support for recognizing Faroli, trades for Vim vis, and pays a faerie to banish the invisible meddler scaring off dancing girls.</span>
 - [[030 - Faroli Chapter 12 -- Who's in Charge Here]]  
   <span class="chapter-summary">Sir Aedan's knights confront Faroli for not presenting itself at court; Sir Dolyn is badly wounded by the guardian statue, and the magi are summoned to the King.</span>
-- [[031 - Faroli Chapter 13 -- New Grogs]]
-- [[032 - Faroli Chapter 14 -- Sacrifices]]
-- [[033 - Faroli Chapter 15 -- Oaths]]
-- [[034 - Faroli Chapter 16 -- Oaths Violated]]
-- [[035 - Faroli Chapter 17 -- The Code Enforced]]
-- [[036 - Faroli Chapter 18 -- Seen and Unseen]]
-- [[037 - Faroli Chapter 15B -- More Oaths]]
-- [[038 - Faroli Chapter 19 -- There and back Again]]
-- [[039 - Faroli Chapter 20A -- Recovery]]
-- [[040 - Faroli Chapter 21 -- To Castle Town]]
+- [[031 - Faroli Chapter 13 -- New Grogs]]  
+  <span class="chapter-summary">Blackthorn's grogs follow Lady Aalin into a faerie realm on the Isle of Man, kill the giant Illiam with a talking rabbit's help, and lose her at a rope bridge.</span>
+- [[032 - Faroli Chapter 14 -- Sacrifices]]  
+  <span class="chapter-summary">Oar slaves Knox, Alec and Lliam escape a murderous ship's crew with the help of the druid Cerlin, who sacrifices the crew to a Darkness in a Kentish wood.</span>
+- [[033 - Faroli Chapter 15 -- Oaths]]  
+  <span class="chapter-summary">New tenants arrive at Faroli, the apprentices find the griffon's nest of young, and Hotch and Aston swear fealty to King Ragnall for ten days' service each year.</span>
+- [[034 - Faroli Chapter 16 -- Oaths Violated]]  
+  <span class="chapter-summary">Constantine of Blackthorn renews a pact with the Parrett marsh bog hags, finds Elthradur of Misthaven holding fae captive, and defeats him at certamen.</span>
+- [[035 - Faroli Chapter 17 -- The Code Enforced]]  
+  <span class="chapter-summary">Sent to arrest Elthradur, Constantine's party survives an ambush, breaks through Misthaven's hiding spell, and Constantine kills Elthradur with lightning.</span>
+- [[036 - Faroli Chapter 18 -- Seen and Unseen]]  
+  <span class="chapter-summary">While Hotch and Aston are away, Griffen's group watches the King's ship fail to round the Calf, finds a thief held by an invisible guardian, and helps hunt runaway serfs.</span>
+- [[037 - Faroli Chapter 15B -- More Oaths]]  
+  <span class="chapter-summary">Told by Jalen: Gram, Griffen and Jalen swear fealty to King Ragnall with deliberately modest magic, then hide invisibly from Sir Dolyn's vengeful kin.</span>
+- [[038 - Faroli Chapter 19 -- There and back Again]]  
+  <span class="chapter-summary">Searching for runaway serfs, Hotch and Emeric follow vanished men into a regio and kill three korreds holding them in a cottage of lab gear and vis.</span>
+- [[039 - Faroli Chapter 20A -- Recovery]]  
+  <span class="chapter-summary">Told by Fredrik: the apprentices sail to Chester, meet a sinister rat man, and travel to the box they buried near Rileh, but find it disturbed and leave it.</span>
+- [[040 - Faroli Chapter 21 -- To Castle Town]]  
+  <span class="chapter-summary">Calf farmers take wool to Castletown, win a toll dispute with the King's men's help, and drive off a buggane with a tailless cat, a pitchfork and a hoe.</span>
 - [[041 - Faroli Chapter 20B -- Pestilence in Chester]]
 - [[042 - Faroli Chapter 22 -- Strangeness in Exeter]]
 - [[043 - Faroli Chapter 23 -- Where's Flynn Been All This Time]]

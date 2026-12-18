@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 38
+summary: "Searching for runaway serfs, Hotch and Emeric follow vanished men into a regio and kill three korreds holding them in a cottage of lab gear and vis."
+description: "Searching for runaway serfs, Hotch and Emeric follow vanished men into a regio and kill three korreds holding them in a cottage of lab gear and vis."
 played:
   - "08/01/2024"
 source: https://rpggeek.com/thread/3346760/faroli-chapter-19-there-and-back-again
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3346760/faroli-chapter-19-there-and-back-agai
 
 > [!info] In this chapter
 > **Played:** 08/01/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3346760/faroli-chapter-19-there-and-back-again)
+>
+> **Summary:** A few days after the reeve's first visit, Harris returns to search the woods, and the Lagman wants Faroli to send men and a wizard, so Sir Richard, Emeric and Hotch join in. Brother Cedric of the kirk at Rushen questions Hotch about whether his magic is infernal and is reassured. Searchers start vanishing, Sir Richard and Cedric among them. Hotch strains to pierce the faerie veil and sees that the missing were walking forward while turning clockwise. He and Emeric follow into a regio, where a lantern-lit cottage stands in the rain. Ropes of braided hair attack them, and they kill three wild-haired, bearded little korreds, one at a time, with Mighty Torrent of Water and Emeric's spear. In the attic they find the search party and the last two runaways bound with the hair ropes, and in three crude laboratories plenty of vis and lab equipment, which they take. Hotch strains again to find the way out, walking backward while turning, and they reach Faroli at midnight. Cedric reveals he belongs to an order guarding the Isle of Man from infernal threats with holy relics, and he and Hotch agree to work together.
 >
 > **People:** [[Brother Cedric]], [[Emeric]], [[Harris]], [[Hotch]], [[Korreds]], [[Sir Richard]]
 >

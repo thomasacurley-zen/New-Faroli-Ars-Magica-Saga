@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 35
+summary: "Sent to arrest Elthradur, Constantine's party survives an ambush, breaks through Misthaven's hiding spell, and Constantine kills Elthradur with lightning."
+description: "Sent to arrest Elthradur, Constantine's party survives an ambush, breaks through Misthaven's hiding spell, and Constantine kills Elthradur with lightning."
 played:
   - "06/26/2024"
 source: https://rpggeek.com/thread/3327222/faroli-chapter-17-the-code-enforced
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3327222/faroli-chapter-17-the-code-enforced
 
 > [!info] In this chapter
 > **Played:** 06/26/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3327222/faroli-chapter-17-the-code-enforced)
+>
+> **Summary:** A couple of weeks later the Stonehenge Tribunal's head Quaesitor orders Constantine to return to Misthaven and apprehend Elthradur, whose crimes merit death; Old Hewitt again guides them, and Robert is made lieutenant. In a dry ravine a lordling's men ambush them with a hail of spears, killing Huw; Robert leads a charge up the slope, Constantine puts the attackers to sleep, and the grogs cut them down. Pieter spares the decoy carter and recruits him as a grog. After a pleasant night in Reed, they find Misthaven hidden until Constantine unravels The Shrouded Glen, then cross the lake on a conjured bridge. Lightning from the tower fails to get through Constantine's Parma. He offers freedom to everyone else if Elthradur is surrendered, and the door turns out to be unbarred. Pieter's shield takes the fire from Elthradur's warded sanctum door, and Constantine's ring kills Elthradur with a long blast of lightning. Constantine explains Elthradur's crimes to the rest of Misthaven, forbids looting, and leads the party home.
 >
 > **People:** [[Constantine]], [[Elthradur]], [[Huw]], [[Kellen]], [[Old Hewitt]], [[Pieter]], [[Robert]]
 >

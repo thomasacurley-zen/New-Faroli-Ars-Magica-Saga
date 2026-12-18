@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 33
+summary: "New tenants arrive at Faroli, the apprentices find the griffon's nest of young, and Hotch and Aston swear fealty to King Ragnall for ten days' service each year."
+description: "New tenants arrive at Faroli, the apprentices find the griffon's nest of young, and Hotch and Aston swear fealty to King Ragnall for ten days' service each year."
 played:
   - "06/13/2024"
 source: https://rpggeek.com/thread/3320142/faroli-chapter-15-oaths
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3320142/faroli-chapter-15-oaths
 
 > [!info] In this chapter
 > **Played:** 06/13/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3320142/faroli-chapter-15-oaths)
+>
+> **Summary:** The day after Sir Dolyn's injury, while Gram and Jalen are at the mine and Flynn is away, a dozen landless young men arrive asking for land to work, and Sir Richard settles terms with them for a trial season. Lambs keep disappearing, and Aston and Hotch track the griffon to a cliff cave on the northeast shore, where they hear the squawks of young griffons; they agree to keep a pen of sheep stocked nearby. Sir Aedan returns with three dozen spearmen: King Ragnall wants them now, not at harvest. Hotch, Aston and Sir Richard go north, Aston catching and killing two huge green frogs on the road and drawing Animal vis from them. At the king's hall Hotch shows Palm of Flame, and after bargaining he and Aston swear fealty on behalf of all five, agreeing to ten days of military service from each wizard each year. Some in the hall are clearly unhappy with the arrangement.
 >
 > **People:** [[Aston]], [[Flynn]], [[Gram]], [[Hotch]], [[Jalen]], [[John]], [[Ragnall mac Gofraid]], [[Roland]], [[Sir Aedan]], [[Sir Dolyn]], [[Sir Finlo]], [[Sir Richard]], [[William]]
 >

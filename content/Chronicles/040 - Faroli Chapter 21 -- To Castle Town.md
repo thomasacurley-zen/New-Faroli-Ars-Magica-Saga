@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 40
+summary: "Calf farmers take wool to Castletown, win a toll dispute with the King's men's help, and drive off a buggane with a tailless cat, a pitchfork and a hoe."
+description: "Calf farmers take wool to Castletown, win a toll dispute with the King's men's help, and drive off a buggane with a tailless cat, a pitchfork and a hoe."
 seasons:
   - "1000-3 SUM"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3361546/faroli-chapter-21-to-castle-town
 
 > [!info] In this chapter
 > **Seasons:** [[1000-3 SUM]] · **Played:** 08/29/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3361546/faroli-chapter-21-to-castle-town)
+>
+> **Summary:** Several weeks into summer 1000, as Elmore tells Lang: farmers from the Calf, among them Quisten, Anghus, Stiurt, Cyric, Hugh and Elmore, ferry a load of wool across with John and borrow a creaky wagon and horses in Cregneash. At a new tower by the bridge south of Arbory, guards demand half the wool as toll until a troop of the King's men, hearing they are from the wizards of the Calf, makes them settle for much less. A tailless gray cat that Stiurt names Princess adopts him but hisses furiously at Cyric. The wagon loses a wheel, and Hugh and Elmore wait with it; Hugh checks a noise in the brush and returns oddly quiet. In Castletown, Cyric sells wool to a weaver and a dyer, a carpenter rebuilds the wheel, and they buy seed, tools and pigs. Heading home late in a storm, the cat attacks Hugh, who turns into a buggane; Stiurt's pitchfork, Cyric's hoe and the cat drive it into the hills, and they reach the Calf in the middle of the night.
 >
 > **People:** [[Agatha]], [[Anghus]], [[Bernice of Castle Town]], [[Cyric]], [[Elmore]], [[Hugh]], [[John]], [[Lang]], [[Quisten]], [[Stiurt]]
 >

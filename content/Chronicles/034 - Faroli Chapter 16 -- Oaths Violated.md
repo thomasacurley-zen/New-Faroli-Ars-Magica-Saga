@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 34
+summary: "Constantine of Blackthorn renews a pact with the Parrett marsh bog hags, finds Elthradur of Misthaven holding fae captive, and defeats him at certamen."
+description: "Constantine of Blackthorn renews a pact with the Parrett marsh bog hags, finds Elthradur of Misthaven holding fae captive, and defeats him at certamen."
 played:
   - "06/20/2024"
 source: https://rpggeek.com/thread/3323486/faroli-chapter-16-oaths-violated
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3323486/faroli-chapter-16-oaths-violated
 
 > [!info] In this chapter
 > **Played:** 06/20/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3323486/faroli-chapter-16-oaths-violated)
+>
+> **Summary:** About three months after losing Lady Aalin, Silas, Robert and Pieter have learned that Blackthorn treats grogs as expendable. Constantine of House Guernicus leads them, with the old redcap Hewitt as guide, to the River Parrett marshes, where children are vanishing, to renew the pact his master Certimus made with the bog hags. On the way he faces down Lord Alwyrd's 80 riders with Air of Rightful Authority. At the village of Reed they hear of many missing children, and at dusk Silas and Robert pull Gordon back from the marsh lights. At Misthaven, reached by walking on enchanted water, the senior magus Elthradur grudgingly lets them sleep in the entry hall. The bog hags say a wizard has been crossing their bounds and taking fae, and from Constantine's conjured faces they pick Elthradur. Back at Misthaven, Elthradur dodges Constantine's lie-detecting questions and challenges him to certamen; Constantine chooses Mentem and wins easily, a dozen captive fae are released, and Constantine heads home to bring charges.
 >
 > **People:** [[Certimus]], [[Constantine]], [[Elthradur]], [[Gordon]], [[Lady Aalin]], [[Lord Alwyrd]], [[Old Hewitt]], [[Pieter]], [[Robert]], [[Silas]]
 >
