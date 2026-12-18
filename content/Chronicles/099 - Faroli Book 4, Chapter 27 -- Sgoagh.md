@@ -24,7 +24,7 @@ source: https://rpggeek.com/thread/3762839/faroli-book-4-chapter-27-sgoagh
 >
 > **People:** [[Aed]], [[Alastair]], [[Bjorn]], [[Boyd]], [[Ciaran]], [[Connla]], [[Cormac]], [[Daire]], [[Domnal]], [[Dory]], [[Fotios]], [[Griffen]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Jalen]], [[John]], [[Jonny Rife]], [[Kaithlyn]], [[Laisren]], [[Leofric]], [[Natalia]], [[Orla]], [[Rhodour]], [[Riona ex Diedne]], [[Tyvor]]
 >
-> **Places:** [[Aedan's Barrow]], [[Calf of Man]], [[Curragh Mooar]], [[Dael Kalash-Ned]], [[Faroli]], [[Isle of Man]], [[Laimbaird]], [[Malew]], [[Marown]], [[Salmon's Eye]], [[South Barrule]], [[Sulby]]
+> **Places:** [[Aedan's Barrow]], [[Calf of Man]], [[Curragh Malau]], [[Curragh Mooar]], [[Dael Kalash-Ned]], [[Faroli]], [[Isle of Man]], [[Laimbaird]], [[Malew]], [[Marown]], [[Salmon's Eye]], [[South Barrule]], [[Sulby]]
 >
 > **Groups:** [[Hibernian Tribunal]], [[House Diedne]]
 >

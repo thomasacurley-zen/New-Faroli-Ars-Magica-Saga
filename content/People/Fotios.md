@@ -20,7 +20,7 @@ Grog of [[Faroli]], enormously strong; shield grog to [[Ishaq bar Ishodahd|Ishaq
 - **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Forms the grogs into a spear line and strikes the bone construct.
 - **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Bursts open Jenny Greenteeth's door with a flaming mace and strikes her head.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Kills the charging griffon on his set spear.
-- **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Drags the others out of the clinging muck of the Curragh.
+- **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Drags the others out of the clinging muck of the [[Curragh Malau]].
 
 ## Background
 
