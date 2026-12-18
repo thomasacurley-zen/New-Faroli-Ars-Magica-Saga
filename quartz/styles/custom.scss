@@ -1,3 +1,11 @@
 @use "./base.scss";
 
 // put your custom CSS here!
+
+// one-line chapter summaries on the Chronicles list
+.chapter-summary {
+  display: block;
+  font-size: 0.9em;
+  color: var(--gray);
+  margin: 0.1em 0 0.4em;
+}

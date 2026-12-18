@@ -80,7 +80,8 @@ Every posted chapter, in posting order.
 - [[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge]]
 - [[067 - Faroli Book 3, Chapter 22 -- Bug's Fate]]
 - [[068 - Faroli Book 3, Chapter 23 -- Noctis]]
-- [[069 - Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark]]
+- [[069 - Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark]]  
+  <span class="chapter-summary">Faroli's magi go to Carlisle to quiet Jonny Rife, learn Darkstone's long history from church records, and wake his friends left unconscious at the cairn.</span>
 - [[070 - Faroli Book 3, Chapter 25 -- Beltane]]
 - [[071 - Faroli Book 3, Chapter 26 -- Resolved]]
 - [[072 - Faroli Book 3, Chapter 27 -- The Cairn]]
