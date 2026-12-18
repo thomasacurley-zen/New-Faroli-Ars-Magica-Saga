@@ -77,6 +77,8 @@ def main():
     ap.add_argument("--title", required=True)
     ap.add_argument("--image", action="append", default=[])
     ap.add_argument("--season", action="append", default=[], help='e.g. "1005-4 AUT" if the text has no season tag')
+    ap.add_argument("--short", default="", help="one-line chapter summary (frontmatter summary + description)")
+    ap.add_argument("--summary", default="", help="paragraph summary shown in the In this chapter box")
     a = ap.parse_args()
     if not re.search(r"https://rpggeek\.com/thread/", open(a.raw, encoding="utf-8").read()):
         print("WARNING: no RPGGeek link found. Ask Tom for it before publishing.")
@@ -112,6 +114,9 @@ def main():
     if bk and ch:
         fm.append(f'  - "Book {bk.group(1)}, Chapter {ch.group(1)}"')
     fm += ["tags:", "  - chronicle", f"number: {int(num)}"]
+    if a.short:
+        q = a.short.replace('"', '\\"')
+        fm += [f'summary: "{q}"', f'description: "{q}"']
     if seasons:
         fm += ["seasons:"] + [f'  - "{s}"' for s in seasons]
     if played:
@@ -130,6 +135,8 @@ def main():
         line.append(f"**Posted:** [RPGGeek]({url.group(0)})")
     if line:
         box.append("> " + " · ".join(line))
+    if a.summary:
+        box += [">", "> **Summary:** " + a.summary]
     for folder, label in SECTIONS:
         pages = [p for p, f in found.items() if f == folder]
         if pages:

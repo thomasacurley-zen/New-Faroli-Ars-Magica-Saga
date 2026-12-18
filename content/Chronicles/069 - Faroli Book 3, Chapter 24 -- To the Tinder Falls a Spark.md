@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 69
+summary: "Faroli's magi go to Carlisle to quiet Jonny Rife, learn Darkstone's long history from church records, and wake his friends left unconscious at the cairn."
+description: "Faroli's magi go to Carlisle to quiet Jonny Rife, learn Darkstone's long history from church records, and wake his friends left unconscious at the cairn."
 seasons:
   - "1002-2 SPR"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3549976/faroli-book-3-chapter-24-to-the-tinde
 
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Played:** 7/24/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3549976/faroli-book-3-chapter-24-to-the-tinder-falls-a-spa)
+>
+> **Summary:** Spring 1002. At The Twisted Trunk in Carlisle, the huntsman Duncan Blackpool puts an arrow in Jonny Rife's leg when he holds a knife to Tatiana for the till. Constable Mungo Craig asks Faroli to keep the trouble from drawing notice to Darkstone, so Jalen, Griffen, Sir Richard and their grogs sail to Carlisle, where Craig's man Braddok meets them. In the church cells, Jalen's *Unraveling the Fabric of Mentem* frees Jonny to speak: he and two friends pulled a stone from the cairn north of Darkstone and saw visions of fire. Deacon Naymuth Porter's diocese records trace the village, once Aranon and then Egmund, back to AD 700, including the stone eagle Father Theodore buried under the church threshold and the fires that followed. At Darkstone, Jalen wakes Jonny's friends Archer and a girl; Griffen has a vision of flame in which the eagle cracks, and his Parma drops. The magi think the cairn is tied to an Ignem regio and plan to return at the Solstice, still deciding whether to raise the eagle.
 >
 > **People:** [[Alastair]], [[Aoife]], [[Braddok]], [[Brother Cedric]], [[Bug]], [[Duncan Blackpool]], [[Emeric]], [[Eormenhild]], [[Father Dennelith]], [[Fredrik]], [[Gram]], [[Griffen]], [[Isolda of Chelsea]], [[Jalen]], [[Jonny Rife]], [[Mary Lloryn]], [[Mungo Craig]], [[Naymuth Porter]], [[Norwen Leary]], [[Sir Dolyn]], [[Sir Richard]], [[Tatiana]], [[Wendell Feathrow]]
 >

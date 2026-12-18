@@ -36,6 +36,8 @@ Tom has approved light corrections to chapter text for consistency: the creature
    linked heading).
 2. Run `python3 tools/ingest_chapter.py RAW.md --number N --title "Faroli Book B, Chapter C -- Title"`
    (add `--image "old name.png=new-name.png"` for any images saved into `content/attachments/`).
+   Once the chapter is read in full, add `--short "one line"` and `--summary "one paragraph"`
+   (see "Chapter summaries" below) and re-run.
 3. Read the "unmatched capitalised words" it prints. For each real new person, place, group or thing,
    create a page (or add an alias to an existing page), then re-run step 2.
 4. Add timeline lines to the pages of anyone with a notable development; update summaries if a
@@ -68,6 +70,17 @@ Tom has approved light corrections to chapter text for consistency: the creature
 - Tag pages with `open-thread` when the chronicles leave a mystery unresolved.
 - Keep the site out of search engines: the `robots` noindex meta tag in `quartz/components/Head.tsx`
   must stay.
+
+## Chapter summaries
+
+Each chapter page carries two summaries, written only from the posted text (no dice or Whimsy Card
+notes in braces, no speculation), after reading the chapter in full:
+- `summary:` (and the same text as `description:`) in the frontmatter: one line, for lists and the
+  Faroli Saga Manager's History search.
+- `> **Summary:**` in the "In this chapter" box, after the Seasons line: one paragraph, starting with
+  the season (e.g. "Spring 1002.").
+
+Sample done and shown to Tom for approval: ch. 69 (18 Dec 2026). Other chapters wait for his go-ahead.
 
 ## Summary progress
 
