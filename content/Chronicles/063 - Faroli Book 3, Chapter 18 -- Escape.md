@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 63
+summary: "Isolda, Griffen and a disguised Flynn clear Faroli before the King, while Hotch, Crispin and Gerard escape the Graeg keep with water, oil and rotted wood."
+description: "Isolda, Griffen and a disguised Flynn clear Faroli before the King, while Hotch, Crispin and Gerard escape the Graeg keep with water, oil and rotted wood."
 seasons:
   - "1002-2 SPR"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3525620/faroli-book-3-chapter-18-escape
 
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Played:** 6/5/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3525620/faroli-book-3-chapter-18-escape)
+>
+> **Summary:** March 1002. Bjorn brings word that Sir Richard is held, and the magi send Isolda to speak for them, with Griffen as the official magus and Flynn disguised as a servant, since he has never sworn to the king. Leofric reads the burned tower and sees the fire began at the top. Sir Aedan escorts them to King Ragnall, whose advisor Constable Craig is friendly after Darkstone. A surviving guard points at Griffen as the fire-thrower, so the king has everyone questioned separately, and Craig announces that the witnesses' stories don't match: Faroli is innocent. Meanwhile Hotch, Crispin and Gerard are carried to a fortified keep, where Hotch is wrapped in an iron-and-lead chain, Crispin's wound festers, and their captors talk of holding them until Beltane. The poet Flann, a guest at dinner, whispers that he will help. Locked in the cellar, Hotch rots their ropes, binds Crispin's wound, and floods and oils the way out; Gerard kills two guards and bowls over the man at the door. Hotch warps the door open, Gerard takes the only two horses, and with a last, life-draining spell Hotch rots the barred gate to splinters as they ride out into the night.
 >
 > **People:** [[Aston]], [[Barnabas]], [[Bjorn]], [[Bollox]], [[Brother Cedric]], [[Crispin]], [[Cyr]], [[Emeric]], [[Flann Mainistrech]], [[Flynn]], [[Fredrik]], [[Gerard]], [[Gram]], [[Griffen]], [[Hotch]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[Leofric]], [[Mungo Craig]], [[Ragnall mac Gofraid]], [[Sir Aedan]], [[Sir Osbern]], [[Sir Richard]]
 >

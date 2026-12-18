@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 70
+summary: "At Beltane the Phynnodderee plows Faroli's fields and sends a black ram, a wild griffon attacks the revels, and Sir Dolyn and Sir Dolrich are found broken at the gate."
+description: "At Beltane the Phynnodderee plows Faroli's fields and sends a black ram, a wild griffon attacks the revels, and Sir Dolyn and Sir Dolrich are found broken at the gate."
 seasons:
   - "1002-2 SPR"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3553848/faroli-book-3-chapter-25-beltane
 
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Played:** 7/31/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3553848/faroli-book-3-chapter-25-beltane)
+>
+> **Summary:** Beltane Eve 1002. The farmers Elmore and Lang wake to find every field weeded and furrowed perfectly overnight and a huge six-horned black ram in the pasture. The ram resists Hotch's magic, bows to him, and wears a collar reading "To the island of the Hotch." Lester, who now rides the young griffon, asks Isolda who should ride it. At the May Day celebration, Flann and his bondsman Murdoch arrive; Hotch accepts that Flann tried to help him escape, and Flann brings a letter from Father Cedric. Cedric has moved the cracked bell to Kirk St. Sanctan, helped Jalen in Carlisle's archive, and expects Sister Cristory to replace Mother Superior Helena. Drunken Ratter lets the young griffon out, and Lester's whistle stops it but draws its wild sister, which badly wounds Flynn before Leofric, Roland, Bollox, maypole ribbons and Flynn's Hands of the Grasping Earth bring it down alive. At the gate lie Sir Dolyn and Sir Dolrich, broken as if dropped from the roof; the Aegis bars them even without their amulets, so they are held in a barn. Days later William and Bjorn fight three black wolves alongside griffon vultures, one wearing a collar. Ishaq recognizes them as Tremere spy birds and resolves to report to Blackthorn.
 >
 > **People:** [[Aed]], [[Alexios]], [[Barnabas]], [[Bjorn]], [[Bollox]], [[Brother Cedric]], [[Cyric]], [[Deirdriu]], [[Elmore]], [[Father Thibault]], [[Flann Mainistrech]], [[Flynn]], [[Fotios]], [[Gerard]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Laisren]], [[Lang]], [[Leofric]], [[Lester]], [[Mother Superior Helena]], [[Murdoch]], [[Ragnall mac Gofraid]], [[Roland]], [[Sir Dolrich]], [[Sir Dolyn]], [[Sir Richard]], [[Sister Cristory]], [[Sister Ealisaid]], [[The Phynnodderee]], [[William]]
 >

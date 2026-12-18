@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 71
+summary: "A horned figure gives Griffen the Graeg family's diabolic journal; Hotch executes Dolyn and Dolrich, and at Blackthorn, Salazar defeats Ishaq at certamen and makes him a spy."
+description: "A horned figure gives Griffen the Graeg family's diabolic journal; Hotch executes Dolyn and Dolrich, and at Blackthorn, Salazar defeats Ishaq at certamen and makes him a spy."
 seasons:
   - "1002-2 SPR"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3557739/faroli-book-3-chapter-26-resolved
 
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Played:** 8/7/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3557739/faroli-book-3-chapter-26-resolved)
+>
+> **Summary:** May 1002, just after Beltane. Ishaq keeps the captive Sir Dolyn and Sir Dolrich magically asleep. Returning from Darkstone, Griffen is offered a book by the antlered, glowing-eyed figure Flynn met at the Graeg keep, seen by no one else, and buys it for a single silver coin. It is the Graeg family's journal since 866: a pact with the Horned One in return for sacrifices and the power to turn their men into asps, ravens and wolves. It records the destruction of Rector Maris in 866 and Rector Novus in 938, the burning of Sir Osbern's tower to frame the wizards, the wolf ambush in which the elder Dolrych burned, Hotch's abduction, and Crispin's maiming. At Faroli, Flynn catches a little stone gargoyle that came out of the bindery leading the guardian statue around the upper floor, and takes it to his lab with the ritual Faerie Chains of the Familiar Slave in mind. The magi agree that the knights deserve death, and Hotch cuts both their throats as thunder rolls. Flann later notes that the knights' amulets bear a reversed, infernal star. Ishaq leaves a lock of his hair with Faroli and goes to Blackthorn, where Salazar Blackthorn tells him to spy on Faroli, then defeats him at certamen in Rego to compel it.
 >
 > **People:** [[Alastair]], [[Alexios]], [[Bollox]], [[Constantine]], [[Crispin]], [[Cyr]], [[Flann Mainistrech]], [[Flynn]], [[Fotios]], [[Gerard]], [[Graeg family]], [[Griffen]], [[Hotch]], [[Ishaq bar Ishodahd]], [[Jalen]], [[Natalia]], [[Ragnall mac Gofraid]], [[Ranulf]], [[Salazar Blackthorn]], [[Sir Dolrich]], [[Sir Dolyn]]
 >

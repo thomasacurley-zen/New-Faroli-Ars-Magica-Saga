@@ -1,5 +1,6 @@
 ---
 title: "Chronicles"
+hideListing: true
 ---
 
 Every posted chapter, in posting order.
@@ -132,18 +133,28 @@ Every posted chapter, in posting order.
   <span class="chapter-summary">At Epiphany 1002, four Faroli grogs steal three crates for the smuggler Rhyddech and see them delivered to a lady of Blackthorn; one crate holds a sleeping man.</span>
 - [[060 - Faroli Book 3 Chapter 15 -- Old Faerie Bridge]]  
   <span class="chapter-summary">A watchtower near Port St. Mary is burned and its guards slaughtered; Hotch crosses the Old Faerie Bridge into a regio of an old man robbed of his rule.</span>
-- [[061 - Faroli Book 3, Chapter 16 -- Of Farms and Felines]]
-- [[062 - Faroli Book 3, Chapter 17 -- Held]]
-- [[063 - Faroli Book 3, Chapter 18 -- Escape]]
-- [[064 - Faroli Book 3, Chapter 19 -- Pursued]]
-- [[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!]]
-- [[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge]]
-- [[067 - Faroli Book 3, Chapter 22 -- Bug's Fate]]
-- [[068 - Faroli Book 3, Chapter 23 -- Noctis]]
+- [[061 - Faroli Book 3, Chapter 16 -- Of Farms and Felines]]  
+  <span class="chapter-summary">Traveling to find Father Cedric, Hotch delivers medicine to the Cintyre farm, meets the Phynnodderee, last giant of Mann, and a clowder of faerie cats.</span>
+- [[062 - Faroli Book 3, Chapter 17 -- Held]]  
+  <span class="chapter-summary">A priest's prayers save the King's ship from a demonic sea; King Ragnall detains Sir Richard over the burned toll tower, and Sir Dolrich's men capture Hotch in Douglas.</span>
+- [[063 - Faroli Book 3, Chapter 18 -- Escape]]  
+  <span class="chapter-summary">Isolda, Griffen and a disguised Flynn clear Faroli before the King, while Hotch, Crispin and Gerard escape the Graeg keep with water, oil and rotted wood.</span>
+- [[064 - Faroli Book 3, Chapter 19 -- Pursued]]  
+  <span class="chapter-summary">In 938, magic-resistant asps drive back Lambert of Rector Novus; in 1002, Crispin leads wolves away so Gerard can get Hotch to St. Runius's Abbey.</span>
+- [[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!]]  
+  <span class="chapter-summary">At St. Runius's Abbey, Hotch nurses Gerard, learns of the pagan Graegs, looks into the abbess dispute and Maughold's cracked bell, and hears Crispin will be sacrificed.</span>
+- [[066 - Faroli Book 3, Chapter 21 -- Rescue and Revenge]]  
+  <span class="chapter-summary">Flynn, Griffen and Ishaq storm the Graeg keep, rescue the maimed Crispin, refuse Cernunnos's help, and leave the keep burning; Ishaq answers Constantine's charge.</span>
+- [[067 - Faroli Book 3, Chapter 22 -- Bug's Fate]]  
+  <span class="chapter-summary">In a letter to Samuel the Learned, Jalen tells how Hotch wrote to the King and how a hidden stair under Cyr's tomb led to Bug's walking corpse.</span>
+- [[068 - Faroli Book 3, Chapter 23 -- Noctis]]  
+  <span class="chapter-summary">Exploring the tunnels under Faroli, the magi meet Noctis, Cyr's undead apprentice, destroy a reforming undead spider, and find a sea cave entrance.</span>
 - [[069 - Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark]]  
   <span class="chapter-summary">Faroli's magi go to Carlisle to quiet Jonny Rife, learn Darkstone's long history from church records, and wake his friends left unconscious at the cairn.</span>
-- [[070 - Faroli Book 3, Chapter 25 -- Beltane]]
-- [[071 - Faroli Book 3, Chapter 26 -- Resolved]]
+- [[070 - Faroli Book 3, Chapter 25 -- Beltane]]  
+  <span class="chapter-summary">At Beltane the Phynnodderee plows Faroli's fields and sends a black ram, a wild griffon attacks the revels, and Sir Dolyn and Sir Dolrich are found broken at the gate.</span>
+- [[071 - Faroli Book 3, Chapter 26 -- Resolved]]  
+  <span class="chapter-summary">A horned figure gives Griffen the Graeg family's diabolic journal; Hotch executes Dolyn and Dolrich, and at Blackthorn, Salazar defeats Ishaq at certamen and makes him a spy.</span>
 - [[072 - Faroli Book 3, Chapter 27 -- The Cairn]]
 
 ## Book 4

@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 64
+summary: "In 938, magic-resistant asps drive back Lambert of Rector Novus; in 1002, Crispin leads wolves away so Gerard can get Hotch to St. Runius's Abbey."
+description: "In 938, magic-resistant asps drive back Lambert of Rector Novus; in 1002, Crispin leads wolves away so Gerard can get Hotch to St. Runius's Abbey."
 seasons:
   - "1002-2 SPR"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3528108/faroli-book-3-chapter-19-pursued
 
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Played:** 6/12/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3528108/faroli-book-3-chapter-19-pursued)
+>
+> **Summary:** In 938, Lambert, a Merinita magus of Rector Novus, a would-be covenant on Colby Mountain near Douglas, finds his Flambeau colleague Hew missing and beyond the reach of The Inexorable Search. Setting out with the former Blackthorn grog Colum, he finds the road blocked by a spilled woodpile full of asps, and the snakes chase them all the way home, each time they slow, until the Aegis of the Hearth stops them. The woodsman sucks black ichor from Lambert's bites. In March 1002, Gerard and Crispin ride the keep's only two horses bareback toward Douglas, Gerard holding the unconscious Hotch. Huge wolves close in, and the badly hurt Crispin turns his horse west across the moor to draw them away. Pursuers on foot catch Gerard within a stone's throw of St. Runius's Abbey and drag him down, gravely wounded, as people rush out of the gate. Hotch wakes in the abbey's infirmary with Gerard pale beside him.
 >
 > **People:** [[Colum]], [[Crispin]], [[Gerard]], [[Hew]], [[Hotch]], [[Lambert]]
 >

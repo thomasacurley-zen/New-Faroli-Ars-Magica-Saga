@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 68
+summary: "Exploring the tunnels under Faroli, the magi meet Noctis, Cyr's undead apprentice, destroy a reforming undead spider, and find a sea cave entrance."
+description: "Exploring the tunnels under Faroli, the magi meet Noctis, Cyr's undead apprentice, destroy a reforming undead spider, and find a sea cave entrance."
 seasons:
   - "1002-2 SPR"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3546122/faroli-book-3-chapter-23-noctis
 
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Played:** 7/17/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3546122/faroli-book-3-chapter-23-noctis)
+>
+> **Summary:** April 1002, as Jalen writes to Samuel the Learned. With grogs and an enchanted lantern, Jalen, Griffen and Ishaq return beneath the crypt. A finished hallway leads to a sanctum lit by enchanted torches, where a withered man with glowing blue eyes lifts his head from a desk and mistakes Ishaq for Rhodaur. He is Noctis, apprentice to Cyr, who died in an accident long ago and was brought back by his master, and who never finished his apprenticeship. They part on good terms, though he is weary and his rest is a struggle. In a web-choked chamber a huge undead spider pins Sir Richard. Jalen dissolves the webs, and Emeric and Sir Richard cut it down, but it reforms until Ishaq's Blade of Virulent Flame on Sir Richard's sword cuts it nearly in half, Jalen turns it to dust, and Griffen's wind scatters the dust. Emeric's lantern has vanished. The last stairway leads down to a sea cave on the Calf's southern shore with a rotted boat, so Griffen seals the passage at the foot of the crypt stair with a conjured stone wall that must be renewed each month.
 >
 > **People:** [[Alastair]], [[Bug]], [[Cyr]], [[Emeric]], [[Flynn]], [[Fredrik]], [[Gram]], [[Griffen]], [[Ishaq bar Ishodahd]], [[Jalen]], [[Noctis]], [[Rhodour]], [[Sir Richard]]
 >

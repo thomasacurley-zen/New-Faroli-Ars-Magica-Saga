@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 61
+summary: "Traveling to find Father Cedric, Hotch delivers medicine to the Cintyre farm, meets the Phynnodderee, last giant of Mann, and a clowder of faerie cats."
+description: "Traveling to find Father Cedric, Hotch delivers medicine to the Cintyre farm, meets the Phynnodderee, last giant of Mann, and a clowder of faerie cats."
 seasons:
   - "1002-2 SPR"
 source: https://rpggeek.com/thread/3526142/faroli-book-3-chapter-16-of-farms-and-felines
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3526142/faroli-book-3-chapter-16-of-farms-and
 
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Posted:** [RPGGeek](https://rpggeek.com/thread/3526142/faroli-book-3-chapter-16-of-farms-and-felines)
+>
+> **Summary:** March 1002. At Rushen Abbey, Brother Sylvanus tells Hotch that Brother Cedric, now Father Cedric, has gone to St. Runius's Abbey near Douglas, and sends Hotch, Crispin and Gerard on with St. Ninian's Braid for the Cintyre farmstead up the Silverburn. There the medicine is for wee Seamus, born early, and the family keeps a shrine to Freya; their chatty daughter Calypatric insists Hotch is a faerie. Through the Whitestone Circle, Hotch shrinks into a field of endless wheat where the Phynnodderee, an eight-foot horned plowman who calls himself the last giant of the island, says Cedric and the poet Flann passed recently. He tells how he serves forever to atone for wronging a king, asks to cultivate the Calf, which Hotch carefully welcomes, and warns them away from the Curragh Mooar, where sheep and shepherds have vanished. In the woods beyond, a circle of cats sings over two kittens whose tails they have bitten off, and their leader, a tailless cat who becomes a woman, thanks Hotch for not disturbing them, asks for fish next time, and promises to speak well of him to the Congress of Autumn. At the Convent of St. Runius, Hotch finds Cedric and Flann Mainistrech, poet to the exiled Irish king, just as the convent's bell rings, then cracks. Flann explains the quarrel over the new Norse-backed abbess, and Hotch invites him to Faroli.
 >
 > **People:** [[Brigid Cintyre]], [[Brother Cedric]], [[Brother Sylvanus]], [[Calypatric Cintyre]], [[Crispin]], [[Ealish Cintyre]], [[Flann Mainistrech]], [[Flynn]], [[Gerard]], [[Hotch]], [[Lugh Cintyre]], [[Mael Sechnail MacDomnail]], [[Sanctan Abbey]], [[Seamus Cintyre]], [[Sorley Cintyre]], [[The Phynnodderee]]
 >

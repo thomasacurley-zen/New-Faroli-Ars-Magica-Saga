@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 65
+summary: "At St. Runius's Abbey, Hotch nurses Gerard, learns of the pagan Graegs, looks into the abbess dispute and Maughold's cracked bell, and hears Crispin will be sacrificed."
+description: "At St. Runius's Abbey, Hotch nurses Gerard, learns of the pagan Graegs, looks into the abbess dispute and Maughold's cracked bell, and hears Crispin will be sacrificed."
 seasons:
   - "1002-2 SPR"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3535240/faroli-book-3-chapter-20-get-thee-to-
 
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Played:** 6/26/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3535240/faroli-book-3-chapter-20-get-thee-to-a-nunnery-hot)
+>
+> **Summary:** March 1002. At St. Runius's Abbey, Hotch's healing magic helps the gravely wounded Gerard pull through, and Gerard tells how Crispin led the wolves away. Father Cedric sends for more grogs, absolves them of horse theft, and explains that the Graegs are favorites of King Ragnall who openly follow the old ways and are said to sacrifice people to Cernunnos. He lends Hotch a book on Saint Maughold, said to have helped make the abbey's ancient bell. Roland, Leofric, Fredrik and Emeric arrive. Cedric explains that the Bishop passed over Sister Ealisaid and Sister Cristory to make Mother Superior Helena of Norway abbess, that she had the bell taken down, and that it cracked when rehung, killing a boy. Helena refuses to let Hotch see the bell, Ealisaid wants Cedric's book back, and the blunt Sister Cristory points him to the cloister fountain, the Bishop's Well, which holds traces of Rego vis. Sneaking into the cellar, Hotch finds the crushed bell, inscribed as forged in the fires of Connor, with a remnant of vis. Cedric suggests Connor may have been Gifted, and Hotch plans to seek Maughold's sites. Two days later Flann arrives: the Graegs recaptured Crispin and mean to sacrifice him at Beltane.
 >
 > **People:** [[Bishop Stirbjorn]], [[Brother Cedric]], [[Crispin]], [[Emeric]], [[Flann Mainistrech]], [[Fredrik]], [[Gerard]], [[Graeg family]], [[Hotch]], [[Leofric]], [[Maughold]], [[Mother Superior Helena]], [[Ragnall mac Gofraid]], [[Roland]], [[Sir Dolyn]], [[Sister Cristory]], [[Sister Ealisaid]], [[Sister Isot]]
 >

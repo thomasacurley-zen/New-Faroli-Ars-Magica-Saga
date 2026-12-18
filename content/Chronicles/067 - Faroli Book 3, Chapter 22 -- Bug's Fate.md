@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 67
+summary: "In a letter to Samuel the Learned, Jalen tells how Hotch wrote to the King and how a hidden stair under Cyr's tomb led to Bug's walking corpse."
+description: "In a letter to Samuel the Learned, Jalen tells how Hotch wrote to the King and how a hidden stair under Cyr's tomb led to Bug's walking corpse."
 seasons:
   - "1002-2 SPR"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3542477/faroli-book-3-chapter-22-bugs-fate
 
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Played:** 7/10/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3542477/faroli-book-3-chapter-22-bugs-fate)
+>
+> **Summary:** April 1002, as Jalen writes to Samuel the Learned. Deirdriu the cook won't live in the lower quarters because of moaning from the crypts, where Griffen once locked up Bug, who then vanished. Jalen encloses Hotch's letter asking King Ragnall to rein in Sir Dolyn's family, whom Hotch blames for his abduction and for the burned toll tower. Jalen, Griffen and Ishaq, who is setting up a lab at Faroli, open the crypt. Ishaq finds Cyr's name on a tomb, and a smudged stone in the wall makes the tomb slide aside, revealing a stair cut by Perdo magic and passages whose cobwebs someone broke long ago. In a chamber they meet Bug's animated corpse, which resists Perdo spells and wounds Jalen. Ishaq lifts it with Rego Corpus, and Griffen binds it in vines. Outside the Aegis, Ishaq's Whispers through the Black Gate lets it say it stumbled on the stair, was killed by something with glowing blue eyes, and was forced to move stones. At its request Jalen destroys the body, and they conclude the moaning is only wind rising from the tunnels.
 >
 > **People:** [[Bug]], [[Cyr]], [[Deirdriu]], [[Gram]], [[Griffen]], [[Hotch]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Ragnall mac Gofraid]], [[Sir Dolyn]], [[Sir Richard]], [[William]]
 >

@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 62
+summary: "A priest's prayers save the King's ship from a demonic sea; King Ragnall detains Sir Richard over the burned toll tower, and Sir Dolrich's men capture Hotch in Douglas."
+description: "A priest's prayers save the King's ship from a demonic sea; King Ragnall detains Sir Richard over the burned toll tower, and Sir Dolrich's men capture Hotch in Douglas."
 seasons:
   - "1002-2 SPR"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3521689/faroli-book-3-chapter-17-held
 
 > [!info] In this chapter
 > **Seasons:** [[1002-2 SPR]] · **Played:** 5/29/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3521689/faroli-book-3-chapter-17-held)
+>
+> **Summary:** March 1002. Off the Calf, the King's ship The King's Right, secretly carrying silver, is driven back by hundreds of leering faces in the water and then a giant wave, until Father Jerome of Chester exorcises the faces and the wave splits around the ship. Sir Richard, taking wool and a broken helmet to Castletown with Bjorn and Aed, finds Sir Osbern's toll tower burned. Castletown gossip blames the wizards of the Calf, since witnesses saw a robed figure throwing fire. King Ragnall asks Sir Richard where Faroli's magi were; Hotch and Samuel the Learned are away, and he keeps Flynn's existence quiet. The king detains him in the castle under guard, and Bjorn limps home to Faroli for help. Meanwhile in a Douglas tavern, Sir Dolyn's nephew Sir Dolrich and his men come for Hotch over Sir Dolyn's injury at Faroli. An amulet protects Dolrich from Hotch's Spasms of the Uncontrolled Hand, an adder bites Hotch, and his oil spell goes wrong and leaves him dazed. A knight runs Crispin through from behind, Dolrich knocks Hotch senseless, and Crispin surrenders.
 >
 > **People:** [[Aed]], [[Bjorn]], [[Brother Cedric]], [[Captain Edwulf]], [[Crispin]], [[Father Jerome]], [[Flynn]], [[Gerard]], [[Gram]], [[Hotch]], [[Ragnall mac Gofraid]], [[Sir Dolrich]], [[Sir Dolyn]], [[Sir Osbern]], [[Sir Richard]]
 >

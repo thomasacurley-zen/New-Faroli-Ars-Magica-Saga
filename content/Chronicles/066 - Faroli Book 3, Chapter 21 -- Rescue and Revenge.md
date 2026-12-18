@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 66
+summary: "Flynn, Griffen and Ishaq storm the Graeg keep, rescue the maimed Crispin, refuse Cernunnos's help, and leave the keep burning; Ishaq answers Constantine's charge."
+description: "Flynn, Griffen and Ishaq storm the Graeg keep, rescue the maimed Crispin, refuse Cernunnos's help, and leave the keep burning; Ishaq answers Constantine's charge."
 source: https://rpggeek.com/thread/3540258/faroli-book-3-chapter-21-rescue-and-revenge
 seasons:
   - "1002-2 SPR"
@@ -14,6 +16,8 @@ played:
 
 > [!info] In this chapter
 > **Posted:** [RPGGeek](https://rpggeek.com/thread/3540258/faroli-book-3-chapter-21-rescue-and-revenge) · **Seasons:** [[1002-2 SPR]] · **Played:** 7/3/25
+>
+> **Summary:** March 1002. As the magi plan to rescue Crispin, a redcap brings a note from Constantine of Guernicus, of Blackthorn, demanding that Faroli explain its oath to a mundane lord. Ishaq drafts the answer everyone adopts: Faroli answers to the Hibernian Tribunal and will accept its quaesitor, and Ishaq, a visiting Tremere, will submit to questioning. Flynn, unusually serious, leads Griffen, Ishaq (formally Hotch's second) and the best grogs; Isolda hires a ship to Port Groudie. At the Graeg keep, Flynn and Ishaq pose as a jester and a poet, rot the new gate, and refuse a horned figure calling himself Cernunnos who offers to throw down the walls for a silver coin. Griffen softens the stone to tunnel through the far wall for Alexios, Leofric and Emeric. Inside, Flynn finds Crispin, chewed by wolves and with one foot cut off, binds his wounds, and Bollox carries him. Ishaq sets the great timbers ablaze but takes a sword in the side, Flynn brings down the stairway, and Fredrik shoots defender after defender from the wall. Griffen's Stench of the Twenty Corpses and Flynn's Turb of Giants break the last resistance, two wolves flee, and Flynn collapses the gate behind them as the keep burns. They head to Douglas to fetch Gerard.
 >
 > **People:** [[Alastair]], [[Alexios]], [[Bollox]], [[Brother Cedric]], [[Constantine]], [[Crispin]], [[Emeric]], [[Flann Mainistrech]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Gerard]], [[Graeg family]], [[Griffen]], [[Hotch]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Leofric]], [[Sir Dolrich]], [[Sir Richard]]
 >
