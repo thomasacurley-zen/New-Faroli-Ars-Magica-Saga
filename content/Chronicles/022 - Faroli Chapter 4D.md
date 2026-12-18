@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 22
+summary: "The apprentices move into Faroli, find its old labs, library list and ledgers, and Roland reveals himself as Gatekeeper with Rhodour's message."
+description: "The apprentices move into Faroli, find its old labs, library list and ledgers, and Roland reveals himself as Gatekeeper with Rhodour's message."
 played:
   - "12/14/2024"
 source: https://rpggeek.com/thread/3213221/faroli-chapter-4d
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3213221/faroli-chapter-4d
 
 > [!info] In this chapter
 > **Played:** 12/14/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3213221/faroli-chapter-4d)
+>
+> **Summary:** On the Calf of Man. Learning that the statue ignores them inside any room, the apprentices explore the second floor: six dusty laboratories, four tower sancta (two marked RHODOUR and LUNGOLD), a council chamber with a chandelier that lights for the Gifted, and a wrecked library whose surviving catalog scrap lists books by Aerigerius, Nemnogenus, Gerges, Eremere and Rhodour. They move in, Hotch and Sir Richard taking ground-floor rooms and John and William deciding to stay on. William picks the locked office, which holds 32 ledgers covering a century of Faroli's daily life up to its closing some 200 years ago, after Rhodour died. Aston follows Roland about and learns his family has long lived on the Calf. Then Roland walks in through the gate, revealing he is the Gatekeeper and wears the Gatekeeper's Badge. He explains the old Seneschal, Captain and Gatekeeper and delivers Rhodour's message: at the Blue Moon a way will open beneath the cataracts at the head of the Claimew river in Foxdale, below Mount Dauby, to Faroli's hidden library. Roland moves in as Gatekeeper.
 >
 > **People:** [[Allister]], [[Aston]], [[Cathal]], [[Devon]], [[Flynn]], [[Geoffrey]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[John]], [[Rhodour]], [[Roland]], [[Sir Richard]], [[William]]
 >

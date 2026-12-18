@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 27
+summary: "A farmer brings Faroli a crystal of Mentem vis; in Arbory, Emeric's curse strikes, and the miner Mick offers a map to the haunted caverns of Skeller's Pit."
+description: "A farmer brings Faroli a crystal of Mentem vis; in Arbory, Emeric's curse strikes, and the miner Mick offers a map to the haunted caverns of Skeller's Pit."
 seasons:
   - "1000-3 SUM"
 played:
@@ -14,6 +16,8 @@ source: https://rpggeek.com/thread/3247368/faroli-chapter-9a-who-can-resist-a-gl
 
 > [!info] In this chapter
 > **Seasons:** [[1000-3 SUM]] · **Played:** 01/25/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3247368/faroli-chapter-9a-who-can-resist-a-glowing-crystal)
+>
+> **Summary:** Early to mid-summer 1000. The farmer Fergus brings the apprentices a softly glowing blue crystal he traded for in Arbory, which proves to hold a pawn of Mentem vis. Gram and Jalen go to Arbory with Sir Richard, William and Emeric, selling wool as a cover story. In the Rusty Nail tavern, Emeric finds the miner Mick but absentmindedly drinks, and his faerie curse, which makes him bray like a donkey until dawn whenever he drinks, forces him to flee without a word. William takes him home and comes back with Roland to translate. Mick, foreman of the silver mine at Skeller's Pit, says they broke into natural caverns where they dug out the crystal and found a few more, but strange sounds, moved tools and thrown pebbles drove the miners out, and the entrance is now boarded up. For silver he offers a map and a way past the guards at night, and Gram agrees to meet him the following week.
 >
 > **People:** [[Aston]], [[Emeric]], [[Fergus]], [[Fredrik]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[John]], [[Mick]], [[Roland]], [[Sir Richard]], [[William]]
 >

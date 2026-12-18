@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 21
+summary: "The apprentices defeat the cistern's water creature, find a Daylight Lantern and a guardroom, and recover a dead magus's staff from the statue's floor."
+description: "The apprentices defeat the cistern's water creature, find a Daylight Lantern and a guardroom, and recover a dead magus's staff from the statue's floor."
 played:
   - "11/30/2023"
 source: https://rpggeek.com/thread/3207487/faroli-chapter-4c
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3207487/faroli-chapter-4c
 
 > [!info] In this chapter
 > **Played:** 11/30/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3207487/faroli-chapter-4c)
+>
+> **Summary:** On the Calf of Man. The column of water from Faroli's cistern strikes John and Aston before collapsing into puddles, and Aston concentrates a little vis from the spilled water into a waterskin. Exploring the cellars, the apprentices find a barracks for 32 men and a commander's suite, where John takes a griffon shield and Gram works out how to light a Daylight Lantern. There is also a sand-floored training room, servants' quarters, and a storeroom hiding a barrel of sling stones and six more lanterns. They debate whether the water creature is an elemental or the vis itself. Dashing up to the second floor and back before the guardian statue can reach them, they recover three skeletons: two crushed men-at-arms and a magus, perhaps a woman, killed by a chunk of rock in her skull, who carried an enchanted staff. They list the place's dangers but, with nowhere else to go, decide to stay.
 >
 > **People:** [[Aston]], [[Gram]], [[Griffen]], [[John]], [[William]]
 >

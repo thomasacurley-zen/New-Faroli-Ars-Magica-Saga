@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 23
+summary: "Flynn, Bollox and Captain Davey face the Lord of Shadows and Thorns, bargain over Flynn's broken promise, free a creature of shadow, and wake near Faroli."
+description: "Flynn, Bollox and Captain Davey face the Lord of Shadows and Thorns, bargain over Flynn's broken promise, free a creature of shadow, and wake near Faroli."
 played:
   - "12/19/2023"
 source: https://rpggeek.com/thread/3214972/faroli-chapter-5-wrath-of-the-lord-of-shadows-and
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3214972/faroli-chapter-5-wrath-of-the-lord-of
 
 > [!info] In this chapter
 > **Played:** 12/19/2023 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3214972/faroli-chapter-5-wrath-of-the-lord-of-shadows-and)
+>
+> **Summary:** After the shipwreck. Flynn, Bollox and Captain Davey wake in the court of the Lord of Shadows and Thorns, who rebukes Flynn for being years late on his promise to return within a year and a day and bring others. As punishment he turns Flynn into a hare and has his hounds run him down twenty times, then feeds him a feast. Flynn agrees to return yearly for a score and one years with grain, hops and two dancing girls, and Davey turns the tribute into trade for faerie apples and cloth. The lord also sends Flynn to free his Creature of Shadow and Cold from a cave guarded by a Creature of Fire and Might; Flynn has Bollox and Davey shield the shadows out under a conjured cloth, and the flame, released, dwindles away cursing Rhodaur for his trickery. Bollox smashes a creature of roots in the woods, and Flynn takes vis from its skull. Everything goes dark, and they wake in the field before Faroli a week after the apprentices arrived; beans soon sprout overnight in the fields, and shadows begin to haunt the halls.
 >
 > **People:** [[Bollox]], [[Captain Davey]], [[Flynn]], [[Rhodour]], [[The Lord of Shadows and Thorns]]
 >

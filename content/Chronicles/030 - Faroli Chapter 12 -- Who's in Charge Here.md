@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 30
+summary: "Sir Aedan's knights confront Faroli for not presenting itself at court; Sir Dolyn is badly wounded by the guardian statue, and the magi are summoned to the King."
+description: "Sir Aedan's knights confront Faroli for not presenting itself at court; Sir Dolyn is badly wounded by the guardian statue, and the magi are summoned to the King."
 played:
   - "03/21/2024"
 source: https://rpggeek.com/thread/3285851/faroli-chapter-12-whos-in-charge-here
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3285851/faroli-chapter-12-whos-in-charge-here
 
 > [!info] In this chapter
 > **Played:** 03/21/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3285851/faroli-chapter-12-whos-in-charge-here)
+>
+> **Summary:** While Gram and Jalen prepare to raid the mine and Flynn is in Eire, John brings warning that armed men have crossed to the Calf. Sir Richard, Aston and Hotch meet Sir Aedan, speaking for the lagman of the south of the Isle of Man, with three knights and two dozen spearmen, who rebukes them for not presenting themselves at the King's court. Tense talk about rents, hospitality and the island's haunted reputation eases into a shared midday meal and a tour. Sir Finlo is curious about everything, but Sir Dolyn takes the warnings as a challenge and climbs the main stairs. The guardian statue comes for him, and he touches it and freezes it, only for it to break free and smash his shoulder. Aston pulls him clear with Rego Corpus, Sir Richard drags him off the landing, and Hotch binds his wound. The young magi confess their magic, which Sir Finlo and then Sir Aedan accept, and the soldiers leave with orders to plead their case at court. Sir Dolyn leaves with barely veiled rage.
 >
 > **People:** [[Aston]], [[Captain Davey]], [[Flynn]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[John]], [[Roland]], [[Sir Aedan]], [[Sir Dolyn]], [[Sir Finlo]], [[Sir Richard]]
 >

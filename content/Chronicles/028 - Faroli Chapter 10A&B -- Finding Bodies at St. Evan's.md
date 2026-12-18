@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 28
+summary: "Villagers loot the slaughtered covenant at St. Evans; returning magi Rostov and Stanislav raise an ancient blue stone and crush the killer Marius under a wall."
+description: "Villagers loot the slaughtered covenant at St. Evans; returning magi Rostov and Stanislav raise an ancient blue stone and crush the killer Marius under a wall."
 played:
   - "02/22/2024"
   - "02/29/2024"
@@ -15,6 +17,8 @@ played:
 
 > [!info] In this chapter
 > **Played:** 02/22/2024, 02/29/2024, 03/07/2024
+>
+> **Summary:** Fall and winter 999. Young villagers from St. Evans, burned out by Danes two years earlier, explore the restored monastery, find bodies, smash one of two running grey carrot-like roots, and carry off books, jars and a winter's food; Matte buries the carrot's remains. Rostov, a Terram magus from the Novgorod Tribunal, returns from copying books at Durenmar with his brother Dubrov and the Flambeau Stanislav to the covenant they founded there in spring 999. They find their companions Rex, Timothy and Cyril murdered, but Rostov's underground lab untouched and Cyril's hidden cache of books and vis intact. Dubrov's second sight shows a spirit who speaks of three warriors led by a false priest, and Rostov raises a five-thousand-year-old blue boulder from under the churchyard, doubling the aura. Dubrov tames two wild dogs that had been digging there. At the solstice a shapeshifting stranger, Marius, demands vis; Rostov lures him beside the church and crushes him by collapsing its wall. They recast the Aegis and find on Marius a purple-and-orange mushroom and the glowing red gem, which had once been in Cyril's lab.
 >
 > **People:** [[Anson]], [[Charlotte]], [[Cyril]], [[Dubrov]], [[Marius]], [[Matte]], [[Rex]], [[Ridley]], [[Rostov]], [[Stanislav]], [[Timothy]]
 >

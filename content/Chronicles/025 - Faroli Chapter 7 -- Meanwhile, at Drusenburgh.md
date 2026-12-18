@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 25
+summary: "At Drusenburgh, Father Shawley helps the grogs defeat two assassins hunting Albrecht's hound Samson and invites them to return the dog to Eire."
+description: "At Drusenburgh, Father Shawley helps the grogs defeat two assassins hunting Albrecht's hound Samson and invites them to return the dog to Eire."
 played:
   - "01/11/2024"
 source: https://rpggeek.com/thread/3227721/faroli-chapter-7-meanwhile-at-drusenburgh
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3227721/faroli-chapter-7-meanwhile-at-drusenb
 
 > [!info] In this chapter
 > **Played:** 01/11/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3227721/faroli-chapter-7-meanwhile-at-drusenburgh)
+>
+> **Summary:** Three months after Flynn, Sir Richard and Abraxas left Drusenburgh, nothing has been heard of them, and Wyclif holds the covenant with a few grogs, short of food and coin. Peter Longfellow's troupe of entertainers camps in the old bailey as they do each year, bringing two strangers, Ned and Oswald. A tall robed traveler, Father Shawley, arrives and quietly warns Wyclif that the pair have come to kill Albrecht and his great hound Samson; Simon sees Shawley as green and magical. Ned and Oswald prove to be skilled swordsmen, but the grogs wear them down while Albrecht distracts them with magically boosted whistles. Ned sets his own leg on fire trying to light a smoke bomb, and Shawley clubs Oswald down with his staff. Shawley explains that Samson descends from Finn Mac Cumhaill's hounds, that the pair's allies slaughtered the rest of the litter, and that he has come to take the dog home to Eire. He invites them to come along, and Wyclif is inclined to go.
 >
 > **People:** [[Albrecht]], [[Derlith]], [[Dyson]], [[Earl Dunstan]], [[Edwin]], [[Father Shawley]], [[Flynn]], [[Giles]], [[Harold]], [[Helen of Longfellow's Fellows]], [[Jeremy Johnson]], [[Longfellow's Fellows]], [[Ned and Oswald]], [[Peter Longfellow]], [[Samson]], [[Simon]], [[Sir Richard]], [[Wyclif]]
 >

@@ -49,16 +49,26 @@ Every posted chapter, in posting order.
   <span class="chapter-summary">Shipwrecked on the Calf of Man, the apprentices meet a brownie and the hermit Roland, learn of a griffon, and find their way into Faroli's courtyard.</span>
 - [[020 - Faroli Chapter 4B]]  
   <span class="chapter-summary">Exploring Faroli, the apprentices find a looted strong room, a classroom library, an enchanted oven, a vis-rich cistern, a guardian statue and a water creature.</span>
-- [[021 - Faroli Chapter 4C]]
-- [[022 - Faroli Chapter 4D]]
-- [[023 - Faroli Chapter 5 -- Wrath of the Lord of Shadows and Thorns]]
-- [[024 - Faroli Chapter 6 -- Against the Diabolists]]
-- [[025 - Faroli Chapter 7 -- Meanwhile, at Drusenburgh]]
-- [[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant]]
-- [[027 - Faroli Chapter 9A -- Who can resist a glowing crystal]]
-- [[028 - Faroli Chapter 10A&B -- Finding Bodies at St. Evan's]]
-- [[029 - Faroli Chapter 11 -- Flynn's Quest in Eire]]
-- [[030 - Faroli Chapter 12 -- Who's in Charge Here]]
+- [[021 - Faroli Chapter 4C]]  
+  <span class="chapter-summary">The apprentices defeat the cistern's water creature, find a Daylight Lantern and a guardroom, and recover a dead magus's staff from the statue's floor.</span>
+- [[022 - Faroli Chapter 4D]]  
+  <span class="chapter-summary">The apprentices move into Faroli, find its old labs, library list and ledgers, and Roland reveals himself as Gatekeeper with Rhodour's message.</span>
+- [[023 - Faroli Chapter 5 -- Wrath of the Lord of Shadows and Thorns]]  
+  <span class="chapter-summary">Flynn, Bollox and Captain Davey face the Lord of Shadows and Thorns, bargain over Flynn's broken promise, free a creature of shadow, and wake near Faroli.</span>
+- [[024 - Faroli Chapter 6 -- Against the Diabolists]]  
+  <span class="chapter-summary">Three of Earl Rodstadt's knights follow an abbot to St. Evans, kill its occupants as diabolists, and hand him a glowing red gem before he vanishes.</span>
+- [[025 - Faroli Chapter 7 -- Meanwhile, at Drusenburgh]]  
+  <span class="chapter-summary">At Drusenburgh, Father Shawley helps the grogs defeat two assassins hunting Albrecht's hound Samson and invites them to return the dog to Eire.</span>
+- [[026 - Faroli Chapter 8 -- Scenes from a Spring Covenant]]  
+  <span class="chapter-summary">Faroli settles in: John becomes ferryman, Jalen and Aston help the new villagers, Emeric and Fredrik are hired, and Hotch shadows a visiting magus.</span>
+- [[027 - Faroli Chapter 9A -- Who can resist a glowing crystal]]  
+  <span class="chapter-summary">A farmer brings Faroli a crystal of Mentem vis; in Arbory, Emeric's curse strikes, and the miner Mick offers a map to the haunted caverns of Skeller's Pit.</span>
+- [[028 - Faroli Chapter 10A&B -- Finding Bodies at St. Evan's]]  
+  <span class="chapter-summary">Villagers loot the slaughtered covenant at St. Evans; returning magi Rostov and Stanislav raise an ancient blue stone and crush the killer Marius under a wall.</span>
+- [[029 - Faroli Chapter 11 -- Flynn's Quest in Eire]]  
+  <span class="chapter-summary">In Eire, Flynn wins Cliffheart's support for recognizing Faroli, trades for Vim vis, and pays a faerie to banish the invisible meddler scaring off dancing girls.</span>
+- [[030 - Faroli Chapter 12 -- Who's in Charge Here]]  
+  <span class="chapter-summary">Sir Aedan's knights confront Faroli for not presenting itself at court; Sir Dolyn is badly wounded by the guardian statue, and the magi are summoned to the King.</span>
 - [[031 - Faroli Chapter 13 -- New Grogs]]
 - [[032 - Faroli Chapter 14 -- Sacrifices]]
 - [[033 - Faroli Chapter 15 -- Oaths]]

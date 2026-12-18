@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 26
+summary: "Faroli settles in: John becomes ferryman, Jalen and Aston help the new villagers, Emeric and Fredrik are hired, and Hotch shadows a visiting magus."
+description: "Faroli settles in: John becomes ferryman, Jalen and Aston help the new villagers, Emeric and Fredrik are hired, and Hotch shadows a visiting magus."
 played:
   - "01/08/2024"
 source: https://rpggeek.com/thread/3237030/faroli-chapter-8-scenes-from-a-spring-covenant
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3237030/faroli-chapter-8-scenes-from-a-spring
 
 > [!info] In this chapter
 > **Played:** 01/08/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3237030/faroli-chapter-8-scenes-from-a-spring-covenant)
+>
+> **Summary:** Early summer 1000. After nearly two months at Faroli, families from the Isle of Man are culling the sheep and tending the beans, and Flynn has gone with Bollox and Captain Davey to seek Vim vis for the Aegis and dancing girls. John asks to become ferryman, and Jalen lightens the wrecked ship's boat with Unseen Porter so it can be dragged to the pier, then clears the farmer Coby's field of boulders. Aston turns logs into planks for the villagers and asks for a kitten in return. Roland reveals that the badges let their wearers pass the guardian statue. Emeric and Fredrik arrive looking for work, and Sir Richard hires them after a sparring match full of mishaps; Emeric keeps to himself that he is seeking a wizard to lift his curse. Hotch follows a well-dressed magus who climbs stairs to nowhere in the woods, casts a spell from a crock, gathers purple-and-orange mushrooms, is thrown back by an unseen force when he tries to float onto Faroli's roof, and leaves John and a shepherd dazed, each sure for a moment that he was an old friend.
 >
 > **People:** [[Aston]], [[Bollox]], [[Captain Davey]], [[Coby]], [[Emeric]], [[Flynn]], [[Fredrik]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[John]], [[Renald]], [[Roland]], [[Sam the Brownie]], [[Sir Richard]], [[William]]
 >

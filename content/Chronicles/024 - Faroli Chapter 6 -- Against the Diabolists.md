@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 24
+summary: "Three of Earl Rodstadt's knights follow an abbot to St. Evans, kill its occupants as diabolists, and hand him a glowing red gem before he vanishes."
+description: "Three of Earl Rodstadt's knights follow an abbot to St. Evans, kill its occupants as diabolists, and hand him a glowing red gem before he vanishes."
 played:
   - "01/04/2024"
 source: https://rpggeek.com/thread/3222702/faroli-chapter-6-against-the-diabolists
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3222702/faroli-chapter-6-against-the-diabolis
 
 > [!info] In this chapter
 > **Played:** 01/04/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3222702/faroli-chapter-6-against-the-diabolists)
+>
+> **Summary:** Fall 999. On the western coast of Northumbria, Earl Rodstadt sends his knights Sir Llywen, Sir Sigmar and Sir Conwyn with Abbot Simplicius, who brings word that something diabolical has taken over the burned monastery of St. Evans. The abbot hurries them past suspicious travelers and an injured reeve, banishes a ghost that tries to warn them, and his horse is struck by an asp. They find the monastery mysteriously rebuilt, with corpses draped over the church altar. At the abbot's command they kill an armed man, two wolves (one becomes a naked man in death), an old man reading in a workroom full of strange equipment, and an invisible man in a cobwebbed room that turns into a workshop when he dies; two fleeing peasants are later found dead outside. The abbot, who says he cannot enter the desecrated place, has them fetch a carved case holding a glowing red gem, then disappears while they burn the bodies. Back at the keep, the Earl realizes that the King's missive was blank.
 >
 > **People:** [[Earl Rodstadt]], [[Marius]], [[Sir Conwyn]], [[Sir Llywen]], [[Sir Sigmar]]
 >

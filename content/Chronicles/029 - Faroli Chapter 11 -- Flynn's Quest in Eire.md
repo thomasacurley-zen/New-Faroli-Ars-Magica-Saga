@@ -5,6 +5,8 @@ aliases:
 tags:
   - chronicle
 number: 29
+summary: "In Eire, Flynn wins Cliffheart's support for recognizing Faroli, trades for Vim vis, and pays a faerie to banish the invisible meddler scaring off dancing girls."
+description: "In Eire, Flynn wins Cliffheart's support for recognizing Faroli, trades for Vim vis, and pays a faerie to banish the invisible meddler scaring off dancing girls."
 played:
   - "03/14/2024"
 source: https://rpggeek.com/thread/3269463/faroli-chapter-11-flynns-quest-in-eire
@@ -12,6 +14,8 @@ source: https://rpggeek.com/thread/3269463/faroli-chapter-11-flynns-quest-in-eir
 
 > [!info] In this chapter
 > **Played:** 03/14/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3269463/faroli-chapter-11-flynns-quest-in-eire)
+>
+> **Summary:** In Eire. Hoping to win a tribunal's sponsorship for Faroli under the old agreement over the Isle of Man, Flynn sails with Captain Davey to Eire. At Cliffheart he trades 3 pawns of Herbam vis for 3 of Vim, and the covenant agrees to back Faroli at the Hibernian Tribunal, accepting 100 sheep in place of the usual 100 cattle. In Cork every girl he invites to travel with him screams and runs. On the road to Dublin a voice from a faerie ring offers to rid him of an invisible follower for a pot of gold. Flynn turns a patch of road into salt with Muto Terram and trades it in Cork, before it fades at the new moon, for a tiny iron pot and scraps of gold. The faerie accepts, a tiny man is dragged into the ring and vanishes, and Flynn gathers the ring's mushrooms for vis. In Dublin the first dancing girl he asks is merely curious.
 >
 > **People:** [[Bollox]], [[Captain Davey]], [[Flynn]], [[The Lord of Shadows and Thorns]]
 >
