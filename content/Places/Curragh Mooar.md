@@ -5,7 +5,7 @@ tags:
   - isle-of-man
 ---
 
-'Big marsh' in the north of [[Isle of Man|Mann]], off the King's Road; lair of [[Sgoagh]]. Not the [[Curragh Malau]], near Sulby.
+'Big marsh' in the middle of [[Isle of Man|Mann]], off the King's Road near [[Marown]]; lair of [[Sgoagh]]. Not the [[Curragh Malau]], near Sulby.
 
 ## Timeline
 
