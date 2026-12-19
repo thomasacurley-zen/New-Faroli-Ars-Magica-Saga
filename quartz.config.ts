@@ -11,7 +11,7 @@ const config: QuartzConfig = {
     pageTitle: "The New Chronicles of Faroli",
     pageTitleSuffix: "",
     enableSPA: true,
-    enablePopovers: true,
+    enablePopovers: false,
     analytics: null,
     locale: "en-US",
     baseUrl: "thomasacurley-zen.github.io/New-Faroli-Ars-Magica-Saga",
