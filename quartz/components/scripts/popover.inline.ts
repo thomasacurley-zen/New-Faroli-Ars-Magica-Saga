@@ -13,6 +13,10 @@ async function mouseEnterHandler(
   if (link.dataset.noPopover === "true") {
     return
   }
+  // Faroli: no link previews while reading a chronicle chapter (or the Chronicles index).
+  if ((document.body.dataset.slug ?? "").startsWith("Chronicles/")) {
+    return
+  }
 
   async function setPosition(popoverElement: HTMLElement) {
     const { x, y } = await computePosition(link, popoverElement, {
