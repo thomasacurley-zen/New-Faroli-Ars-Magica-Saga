@@ -22,7 +22,7 @@ source: https://rpggeek.com/thread/3500355/faroli-book-3-chapter-11-the-maid-of-
 >
 > **People:** [[Alastair]], [[Alexios]], [[Aston]], [[Barnabas]], [[Crispin]], [[Emeric]], [[Fat Billy]], [[Fotios]], [[Fredrik]], [[Gram]], [[Griffen]], [[Hotch]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Leofric]], [[Lukas]], [[The Maid of Withering Winds]]
 >
-> **Places:** [[Calf of Man]], [[Castletown]], [[Faroli]], [[Isle of Man]], [[Sulby]]
+> **Places:** [[Calf of Man]], [[Castletown]], [[Faroli]], [[Isle of Man]], [[Mooar Glen]], [[Sulby]]
 >
 > **Groups:** [[Hibernian Tribunal]], [[Loch Leglan Tribunal]]
 
