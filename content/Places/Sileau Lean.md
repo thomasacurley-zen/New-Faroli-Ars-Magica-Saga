@@ -7,7 +7,7 @@ tags:
   - isle-of-man
 ---
 
-A broad hill above Lonan and [[Ballaglass Glen]]. *Sileau* is Manx for "mountain."
+A broad hill above [[Lonan]] and [[Ballaglass Glen]]. *Sileau* is Manx for "mountain."
 
 ## Timeline
 

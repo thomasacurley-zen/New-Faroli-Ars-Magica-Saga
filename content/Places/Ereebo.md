@@ -7,7 +7,7 @@ tags:
   - isle-of-man
 ---
 
-A hill between [[Marown]] and Braddan, above the road from [[Douglas]] to [[Peel]].
+A hill between [[Marown]] and [[Braddan]], above the road from [[Douglas]] to [[Peel]].
 
 ## Timeline
 

@@ -7,7 +7,7 @@ tags:
   - isle-of-man
 ---
 
-A hill above the west shore of Lake Sulby, near [[Mooar Glen]].
+A hill above the west shore of [[Lake Sulby]], near [[Mooar Glen]].
 
 ## Timeline
 

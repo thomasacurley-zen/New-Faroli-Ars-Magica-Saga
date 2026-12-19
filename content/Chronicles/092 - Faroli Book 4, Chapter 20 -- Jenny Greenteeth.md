@@ -22,7 +22,7 @@ source: https://rpggeek.com/thread/3728688/faroli-book-4-chapter-20-jenny-greent
 >
 > **People:** [[Aed]], [[Alexios]], [[Alice]], [[Amergin]], [[Big Will]], [[Bollox]], [[Emeric]], [[Etta]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Gerard]], [[Giles]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[James]], [[Jenny Greenteeth]], [[John]], [[Jonny Rife]], [[Kurt]], [[Laisren]], [[Leofric]], [[Little Will]], [[Merton]], [[Mridul]], [[Natalia]], [[Noctis]], [[Pinker]], [[Rhodour]], [[Roland]], [[Sir Richard]], [[Will]], [[William]], [[Willis]]
 >
-> **Places:** [[Castletown]], [[Faroli]], [[Nebdon]], [[Peel]], [[River Neb]]
+> **Places:** [[Castletown]], [[Faroli]], [[King's Road]], [[Nebdon]], [[Peel]], [[River Neb]]
 >
 > **Groups:** [[Hibernian Tribunal]]
 >

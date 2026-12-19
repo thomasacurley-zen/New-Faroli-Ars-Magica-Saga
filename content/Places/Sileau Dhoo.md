@@ -7,7 +7,7 @@ tags:
   - isle-of-man
 ---
 
-"Black mountain," a dark hill west of [[Mooar Glen]], above Keill Vreeshey.
+"Black mountain," a dark hill west of [[Mooar Glen]], above [[Keill Vreeshey]].
 
 ## Timeline
 

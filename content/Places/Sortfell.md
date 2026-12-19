@@ -7,7 +7,7 @@ tags:
   - isle-of-man
 ---
 
-A western hill south of [[Freophane]], above the River Brew.
+A western hill south of [[Freophane]], above the [[River Brew]].
 
 ## Timeline
 

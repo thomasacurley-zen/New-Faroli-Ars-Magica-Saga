@@ -5,7 +5,7 @@ tags:
   - isle-of-man
 ---
 
-A small wooded glen in the hills above Ramsay.
+A small wooded glen in the hills above [[Ramsay]].
 
 ## Timeline
 

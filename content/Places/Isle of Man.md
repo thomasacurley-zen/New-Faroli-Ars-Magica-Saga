@@ -8,7 +8,7 @@ tags:
   - isle-of-man
 ---
 
-Island kingdom of [[Ragnall mac Gofraid|King Ragnall]]. Harvests failed badly in 1004–1005. The King's Road runs from the south to the north end.
+Island kingdom of [[Ragnall mac Gofraid|King Ragnall]]. Harvests failed badly in 1004–1005. The [[King's Road]] runs from the south to the north end.
 
 ![[map-isle-of-man.png|Map of the Isle of Man]]
 

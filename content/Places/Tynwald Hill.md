@@ -5,7 +5,7 @@ tags:
   - isle-of-man
 ---
 
-A stepped mound by St John's Chapel, below [[Sileau Whallan]].
+A stepped mound by [[St John's Chapel]], below [[Sileau Whallan]].
 
 ## Timeline
 

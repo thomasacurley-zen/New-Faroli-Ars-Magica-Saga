@@ -7,7 +7,7 @@ tags:
   - isle-of-man
 ---
 
-One of the highest peaks in the central hills, beside the King's Road above [[Bibaloe Glen]].
+One of the highest peaks in the central hills, beside the [[King's Road]] above [[Bibaloe Glen]].
 
 ## Timeline
 

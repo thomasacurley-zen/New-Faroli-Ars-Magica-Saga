@@ -5,7 +5,7 @@ tags:
   - isle-of-man
 ---
 
-Glen on the King's Road up the [[Isle of Man]], south of [[Sulby]].
+Glen on the [[King's Road]] up the [[Isle of Man]], south of [[Sulby]].
 
 ## Timeline
 

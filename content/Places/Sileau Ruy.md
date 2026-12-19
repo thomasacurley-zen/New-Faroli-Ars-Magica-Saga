@@ -7,7 +7,7 @@ tags:
   - isle-of-man
 ---
 
-"Red mountain," a hill above [[Marown]] and the [[Curragh Mooar]], near St Patrick's Chair.
+"Red mountain," a hill above [[Marown]] and the [[Curragh Mooar]], near [[St Patrick's Chair]].
 
 ## Timeline
 

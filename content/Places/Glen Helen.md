@@ -7,7 +7,7 @@ tags:
   - isle-of-man
 ---
 
-A wooded glen in the western hills above St John's Chapel, also called Rhenass.
+A wooded glen in the western hills above [[St John's Chapel]], also called Rhenass.
 
 ## Timeline
 

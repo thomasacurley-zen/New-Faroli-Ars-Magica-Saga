@@ -12,7 +12,7 @@ Grog of [[Faroli]] with keen eyes and quick hands.
 
 ## Timeline
 
-- **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Guards the rear against the wolf pack on the King's Road.
+- **[[057 - Faroli Book 3, Chapter 12 -- Wolves|Ch. 57]]** — Guards the rear against the wolf pack on the [[King's Road]].
 - **[[059 - Faroli Book 3, Chapter 14 -- Crates|Ch. 59]]** — Recognizes the smuggler [[Rhyddech]]; slips into the warehouse for the crates and, peeking into the largest, sees the face of a sleeping man.
 - **[[075 - Faroli, Book 4, Chapter 3 -- For Angus|Ch. 75]]** — Tells [[John]] of the rescue; picks purses in [[Dublin]], talks his way into the keep at [[Naas]] as an herb deliveryman, lifts the quartermaster's keys, frees the slaves from their collars, and pockets a fine goblet.
 - **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — Lifts a drunk patron's purse on Dory's signal; spots the buggane among the trees; returns for the second night's hunt.

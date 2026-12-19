@@ -7,7 +7,7 @@ tags:
   - isle-of-man
 ---
 
-A steep hill rising behind St John's Chapel and [[Tynwald Hill]].
+A steep hill rising behind [[St John's Chapel]] and [[Tynwald Hill]].
 
 ## Timeline
 

@@ -5,7 +5,7 @@ tags:
   - isle-of-man
 ---
 
-A hill at the mouth of Sulby Glen, near [[Sulby]], beside Fort Sumark.
+A hill at the mouth of [[Sulby Glen]], near [[Sulby]], beside [[Fort Sumark]].
 
 ## Timeline
 

@@ -5,7 +5,7 @@ tags:
   - isle-of-man
 ---
 
-The longest river on [[Isle of Man|Mann]]. It runs from the central hills past Lake Sulby and [[Sulby]] to the sea at Ramsay.
+The longest river on [[Isle of Man|Mann]]. It runs from the central hills past [[Lake Sulby]] and [[Sulby]] to the sea at [[Ramsay]].
 
 ## Timeline
 
