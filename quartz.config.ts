@@ -76,7 +76,11 @@ const config: QuartzConfig = {
       Plugin.AliasRedirects(),
       Plugin.ComponentResources(),
       Plugin.ContentPage(),
-      Plugin.FolderPage(),
+      // Faroli: lists in order of name, not of last edit, so Seasons stay chronological (Tom, 26 Dec 2026)
+      Plugin.FolderPage({
+        sort: (a, b) =>
+          (a.frontmatter?.title ?? "").localeCompare(b.frontmatter?.title ?? "", "en", { numeric: true }),
+      }),
       Plugin.TagPage(),
       Plugin.ContentIndex({
         enableSiteMap: false,

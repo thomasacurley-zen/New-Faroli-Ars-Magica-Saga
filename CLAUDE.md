@@ -23,6 +23,7 @@ Tom has approved light corrections to chapter text for consistency: the creature
   The body has a short summary, optional fact bullets, and a `## Timeline` with one line per chapter
   where something notable happens: `- **[[<chapter page>|Ch. N]]** — what happened`.
 - `Seasons/YYYY-N SSS.md` (e.g. `1005-3 SUM`): lists the chapters set in that season.
+  The Seasons page must stay in chronological order (Tom, 26 Dec 2026): section lists sort by title (`FolderPage` in `quartz.config.ts`).
 - `attachments/`: images, with short descriptive kebab-case names.
 - `index.md`: home page; keep its "Latest chapters" list current.
 
