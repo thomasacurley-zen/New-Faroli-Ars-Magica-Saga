@@ -12,11 +12,11 @@ seasons:
   - "1002-1 WIN"
 played:
   - "4/24/25"
-source: https://rpggeek.com/thread/3500355/faroli-book-3-chapter-11-the-maid-of-withering-win
+source: https://rpggeek.com/thread/3504553/faroli-book-3-chapter-12-wolves
 ---
 
 > [!info] In this chapter
-> **Seasons:** [[1001-4 AUT]], [[1002-1 WIN]] · **Played:** 4/24/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3500355/faroli-book-3-chapter-11-the-maid-of-withering-win)
+> **Seasons:** [[1001-4 AUT]], [[1002-1 WIN]] · **Played:** 4/24/25 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3504553/faroli-book-3-chapter-12-wolves)
 >
 > **Summary:** November 1001. The shepherds Lukas and Fat Billy see a big wolf on the Calf, where there have never been wolves. Griffen leads grogs after its tracks, which end abruptly, and at the stairs to nowhere a flock of ravens attacks Alastair until Fotios strikes the largest one and they all vanish. In January 1002 a letter, supposedly from a clerk at King Ragnall's old hall at Sulby, offers Faroli two books, a tractatus on magic theory and a Tremere summa on Rego. Hotch sets out with Ishaq, Barnabas and Alexios, and in Mooar Glen eight wolves close in. Ishaq's Jupiter's Resounding Blow and Hotch's Mighty Torrent fail to stop them, but Alexios's poleaxe, enchanted with flame, lights the Creeping Oil Ishaq spilled under the leader, and the wolf burns. The rest of the pack slinks off. At Sulby no one has heard of the clerk. Hotch explains the old tribunal rivalry over the Isle of Man and its record of failed covenants, Ishaq teaches him certamen on the road, and Faroli resolves to learn it quickly.
 >
