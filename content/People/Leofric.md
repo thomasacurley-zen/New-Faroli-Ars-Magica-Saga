@@ -28,6 +28,7 @@ Grog in charge of the [[Faroli]] grogs on the Sgoagh hunt; [[Jalen]]'s shield gr
 - **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Struck from behind by the unseen hag in the mist.
 - **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Joins the night search, audibly relieved when it ends at the woods.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Spots [[Sgoagh]]'s trail, clashes with [[Connla]], and hits the wyrm with a thrown axe and his sword.
+- **[[100 - Faroli Book 4, Chapter 28 -- Blight|Ch. 100]]** — Challenges [[Brother Cedric|Father Cedric]] at the gate until he learns who he is; last out of the pit; sees the imps' sickles against the moon.
 
 ## Background
 

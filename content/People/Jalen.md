@@ -47,6 +47,7 @@ Magus of [[Faroli]] whose strength is Perdo. His Twilight scar is a shadow that 
 - **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Backs Ishaq as Disceptator and proposes the three-year term; will create a formulaic dispelling spell for the covenant.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Describes his service spell, a dispelling spell for the other magi. Against the griffon he goes invisible, then wounds it with a spontaneous _Oblivion of the Magical Creature_ and escapes its charge with _Wizard's Leap_; afterward gathers its vis.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Hunts [[Sgoagh]] with Riona and wounds it with _Beast's Eternal Oblivion_; gives the vis to Riona. Opens [[Cormac]]'s sealed grimoire with his new spell _Touch of Magic's Oblivion_, on the second try.
+- **[[100 - Faroli Book 4, Chapter 28 -- Blight|Ch. 100]]** — Hides his reluctance to leave [[Riona ex Diedne|Riona]] and leads the way to the pit under the [[Wardfell]]. Destroys the first two gems, argues for keeping the third, stops [[Boyd]]'s rage with a perdo mentem spell, and breaks the last nail and its gem with Demon's Eternal Oblivion.
 
 ## Background
 

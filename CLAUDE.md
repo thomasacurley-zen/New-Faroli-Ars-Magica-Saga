@@ -80,7 +80,7 @@ notes in braces, no speculation), after reading the chapter in full:
 - `> **Summary:**` in the "In this chapter" box, after the Seasons line: one paragraph, starting with
   the season (e.g. "Spring 1002.").
 
-All chapters (1–99) have both summaries, plus the one-liner in `content/Chronicles/index.md` as
+All chapters (1–100) have both summaries, plus the one-liner in `content/Chronicles/index.md` as
 `<span class="chapter-summary">…</span>` under each link (done 18 Dec 2026). Add them to every new
 chapter as part of step 2 of "Adding a new chapter".
 
@@ -95,4 +95,4 @@ Summaries and timelines are written book by book with `tools/apply_notes.py NOTE
 - Book 1 (ch. 1–15): done
 - Book 2 (ch. 16–45): done
 - Book 3 (ch. 46–72): done
-- Book 4 (ch. 73–99): done
+- Book 4 (ch. 73–100): done

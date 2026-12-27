@@ -18,5 +18,6 @@ tags:
 - **[[079 - Faroli Book 4, Chapter 7 -- The Bell and the Duke of Hell|Ch. 79]]** — Brings [[Father Dougal]] and the bell to Darkstone; in the regio tower his chanting and the clapperless bell's two tolls drive [[UCKOBACH]] away into the distance, and he collapses, exhausted for days.
 - **[[091 - Faroli Book 4, Chapter 19 -- Dael Kalash Ned|Ch. 91]]** — Confirms strange goings-on at the Welsh cave.
 - **[[094 - Faroli Book 4, Chapter 22 -- Bag o' Demon|Ch. 94]]** — At [[Bishopscourt]], reads Sylvanus's letter and sends the [[Balhare]] men with a letter and a purse to Hotch at Faroli.
+- **[[100 - Faroli Book 4, Chapter 28 -- Blight|Ch. 100]]** — Comes to [[Faroli]] convinced the island's failed harvests are no natural thing; his order commissions [[Gunnvaldr]]'s hunters. Shields Gunnvaldr with a ritual that leaves him collapsed, reads the three nails in the withered heart as the three gems, and has the chamber under the [[Wardfell]] sealed.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

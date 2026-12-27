@@ -214,3 +214,5 @@ Every posted chapter, in posting order.
   <span class="chapter-summary">Four restless grogs slip off to stop bandits at Onchan and face the Boar Prince; back home, the wounded mother griffon attacks the sheep and is killed.</span>
 - [[099 - Faroli Book 4, Chapter 27 -- Sgoagh]]  
   <span class="chapter-summary">Riona brings Salmon's Eye's old Isle of Man vis sources; the magi harvest Corpus vis, wound the wyrm Sgoagh for Ignem vis, and lose the South Barrule frost.</span>
+- [[100 - Faroli Book 4, Chapter 28 -- Blight]]  
+  <span class="chapter-summary">Father Cedric brings monster hunter Gunnvaldr to help Faroli against a blight of sickle-bearing imps; three gems feeding a pit under the Wardfell are destroyed and the chamber is walled off.</span>

@@ -29,6 +29,7 @@ Grog of [[Faroli]]: a dice cheat with keen hearing and a sling, and none too bra
 - **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Frustrated at Sir Richard's lack of praise, makes a pact with Dory and [[Ilwan]] to prove themselves.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Fleeces [[Harrel]] at dice; helps lift a sailor's money box; lures the bandits with their own horn.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Spies on [[Bjorn]] and [[Kaithlyn]].
+- **[[100 - Faroli Book 4, Chapter 28 -- Blight|Ch. 100]]** — The subject of a well-loved drinking song in [[Carlisle]] about his reckless chain of robberies.
 
 ## Background
 

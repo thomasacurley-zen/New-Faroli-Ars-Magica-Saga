@@ -10,6 +10,7 @@ Local of the [[Isle of Man]] who knows its roads and tales; being sized up by [[
 
 - **[[094 - Faroli Book 4, Chapter 22 -- Bag o' Demon|Ch. 94]]** — Smashes most of the strange pods with his axe; trades his name for food; flirts with the [[Sulby]] woman; attacks the robbers near [[Ballaugh]] and warns [[Sorenn]] never to cross him again.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Tells what he knows of [[Sgoagh]]; gets mired in the [[Curragh Malau]].
+- **[[100 - Faroli Book 4, Chapter 28 -- Blight|Ch. 100]]** — Follows [[Hotch]] into the [[Whitestone Circle]]; finishes off the walking tree with his axe; after the fight with the bramble cats turns on [[Gunnvaldr]] in a rage, and storms off saying nothing can ever help. Takes the wounded [[Hnabi]] back to Faroli.
 
 ## Background
 

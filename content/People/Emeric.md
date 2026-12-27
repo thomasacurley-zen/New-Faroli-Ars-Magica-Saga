@@ -33,6 +33,7 @@ Long-serving grog of [[Faroli]] with a complicated history of drinking and curse
 - **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — A faerie lady in the shape of a strange bird 'gifts' him with retching whenever he takes strong drink, and worse if he is ever rid of it; two small beers are his limit, as he discovers at the grogs' toast.
 - **[[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95]]** — Works the taverns of [[Castletown]] and helps trail the Riverman's courier.
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Keeps the [[Belfast]] tavern friendly and nurses one cup all night; sees the black mist leave [[Sir Eric]].
+- **[[100 - Faroli Book 4, Chapter 28 -- Blight|Ch. 100]]** — Sees the seed pods smile; with [[Fredrik]], offers excuses to stay with the pavilion. A crow in [[Douglas]] is said to call his name in a human voice.
 
 ## Background
 

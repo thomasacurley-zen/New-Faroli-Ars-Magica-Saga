@@ -59,6 +59,7 @@ Young magus of [[Faroli]] who emphasizes Aquam. His sigil shows as monochrome fl
 - **[[094 - Faroli Book 4, Chapter 22 -- Bag o' Demon|Ch. 94]]** — Receives Cedric's letter and the 'bag o' demon'; his spell reveals a whole swarm of the things, and he goes pale; leaves the visitors waiting for [[Isolda of Chelsea|Isolda]].
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Spends his season of service with [[Ragnall mac Gofraid|King Ragnall]]'s campaign in the northern isles. Speeds their ship past Danish raiders, sets a pursuer's sail alight, rots a rebel's door, exposes a forged royal seal, and turns the keep of [[Castle Leòdamas]] to dust, ending the war.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Proposes repeatedly re-borrowing the silver owed to [[Dael Kalash-Ned]] so repayment always stays years away.
+- **[[100 - Faroli Book 4, Chapter 28 -- Blight|Ch. 100]]** — Home from the king; finds [[Brother Cedric|Cedric]]'s letter unanswered in his lab and its sample gone to powder. Mends [[John]]'s boat until sundown, brings [[Gunnvaldr]]'s hunters across the island, and learns from [[The Phynnodderee|the Phynnodderee]]'s tapestry map of a snake, an empty man and a cat. Two dazed spells and a brief Twilight follow, after which he throws up blood.
 
 ## Background
 

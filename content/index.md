@@ -28,8 +28,8 @@ Welcome to the players' reference for the **New Faroli Saga**, an *Ars Magica* c
 
 ## Latest chapters
 
+- [[100 - Faroli Book 4, Chapter 28 -- Blight|Ch. 100: Blight]]
 - [[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99: Sgoagh]]
 - [[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98: Proving Grounds]]
 - [[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97: King of Mann and the Isles]]
 - [[096 - Faroli Book 4, Chapter 24 -- Purple Moths|Ch. 96: Purple Moths]]
-- [[095 - Faroli Book 4, Chapter 23 -- Catching up with Cap'n Davey|Ch. 95: Catching up with Cap'n Davey]]

@@ -19,6 +19,7 @@ One of [[Faroli]]'s longest-serving grogs, and a gambler.
 - **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — Jalen's guard on the expedition, at a loss to guard an invisible wizard.
 - **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Joins the rescue at [[Nebdon]].
 - **[[097 - Faroli Book 4, Chapter 25 -- King of Mann and the Isles|Ch. 97]]** — Wins, then loses, at dice in [[Belfast]] and storms off after a sore-loser outburst.
+- **[[100 - Faroli Book 4, Chapter 28 -- Blight|Ch. 100]]** — Oblivious when [[Griffen]] is left at the foot of the cliff; shares the watch on which the imps wither a tree.
 
 ## Background
 

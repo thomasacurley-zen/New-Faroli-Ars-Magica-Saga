@@ -30,6 +30,7 @@ Ferryman between the [[Isle of Man]] and [[Faroli]] on the [[Calf of Man]]. A sa
 - **[[094 - Faroli Book 4, Chapter 22 -- Bag o' Demon|Ch. 94]]** — Ferries the seasick [[Balhare]] men across, and lets [[Domnal]] discover that the bell barely rings however hard you pull.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Asks for a bigger boat and help; gets [[Keelan]] as apprentice. The overloaded ferry runs aground.
 - **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Says he has not seen [[Laisren]].
+- **[[100 - Faroli Book 4, Chapter 28 -- Blight|Ch. 100]]** — His boat has been leaking since [[Keelan]]'s trouble; [[Hotch]]'s spell makes it sound until sundown.
 
 ## Background
 
