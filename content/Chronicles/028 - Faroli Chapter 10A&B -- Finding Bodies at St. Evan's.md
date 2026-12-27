@@ -11,12 +11,13 @@ played:
   - "02/22/2024"
   - "02/29/2024"
   - "03/07/2024"
+source: https://rpggeek.com/thread/3264191/faroli-chapter-10a-and-b-finding-bodies-at-st-evan
 ---
 
 # **Chapter 10a**
 
 > [!info] In this chapter
-> **Played:** 02/22/2024, 02/29/2024, 03/07/2024
+> **Played:** 02/22/2024, 02/29/2024, 03/07/2024 · **Posted:** [RPGGeek](https://rpggeek.com/thread/3264191/faroli-chapter-10a-and-b-finding-bodies-at-st-evan)
 >
 > **Summary:** Fall and winter 999. Young villagers from St. Evans, burned out by Danes two years earlier, explore the restored monastery, find bodies, smash one of two running grey carrot-like roots, and carry off books, jars and a winter's food; Matte buries the carrot's remains. Rostov, a Terram magus from the Novgorod Tribunal, returns from copying books at Durenmar with his brother Dubrov and the Flambeau Stanislav to the covenant they founded there in spring 999. They find their companions Rex, Timothy and Cyril murdered, but Rostov's underground lab untouched and Cyril's hidden cache of books and vis intact. Dubrov's second sight shows a spirit who speaks of three warriors led by a false priest, and Rostov raises a five-thousand-year-old blue boulder from under the churchyard, doubling the aura. Dubrov tames two wild dogs that had been digging there. At the solstice a shapeshifting stranger, Marius, demands vis; Rostov lures him beside the church and crushes him by collapsing its wall. They recast the Aegis and find on Marius a purple-and-orange mushroom and the glowing red gem, which had once been in Cyril's lab.
 >
