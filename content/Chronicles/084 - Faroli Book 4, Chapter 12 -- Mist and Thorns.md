@@ -36,7 +36,7 @@ Nat – grog of indeterminate gender who was orphaned and raised by faeries in t
 
 October 1003
 
-The time has come for Flynn’s annual trip to visit the court of the Lord of Shadows and Thorns. [There’s a standing agreement that they bring two dancing men each year and in exchange they receive 100 bolts of faerie cloth and 100 bushels of faerie apples. Oh, and also the Lord of Shadows and Thorns doesn’t use his enchanted jug to cut off Flynn’s breathing.](https://rpggeek.com/thread/3401511/faroli-chapter-24-thorns-and-ice)
+The time has come for Flynn’s annual trip to visit the court of the Lord of Shadows and Thorns. [[044 - Faroli Chapter 24 -- Thorns and Ice|There’s a standing agreement that they bring two dancing men each year and in exchange they receive 100 bolts of faerie cloth and 100 bushels of faerie apples. Oh, and also the Lord of Shadows and Thorns doesn’t use his enchanted jug to cut off Flynn’s breathing.]]
 
 Flynn made arrangements a couple of months ago for the two dancing men to be waiting in Douglas. Fredrik and Emeric were sent up to fetch them and that went uneventfully. There was a brief scare shortly before their departure because Flynn found out that the covenant had no coinage available whatsoever for the promised payment, since Cap’n Davey never returned with the proceeds from last year’s exchange, but then Griffen and Ishaq returned from the Tower of Cassiris with several silver mirrors, and Flynn had one sold off. Everything is prepared.
 

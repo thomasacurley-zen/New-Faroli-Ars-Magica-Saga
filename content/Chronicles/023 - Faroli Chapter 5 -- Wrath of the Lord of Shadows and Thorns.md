@@ -26,7 +26,7 @@ source: https://rpggeek.com/thread/3214972/faroli-chapter-5-wrath-of-the-lord-of
 
 Played on 12/19/2023
 
-Picking up right after the sudden [storm threw them overboard](https://rpggeek.com/thread/3185841/article/43243847#43243847)…
+Picking up right after the sudden [[018 - Faroli Chapter 3|storm threw them overboard]]…
 
 Flynn, Bollox, and Captain Davey awaken to find themselves lying in a pleasant sunny meadow sloping gently downward to the shore of a placid lake a few hundred feet across. Near the lake there’s a peaceful grove of tall golden trees. There’s no sign of the sea except in the smell of their still-drenched garments. Flynn casts a quick spell to dry his own garments, then looks at Bollox and Davey, ponders a moment, and shakes his head. A ways uphill from them is a striking assemblage, with several hundred armed warriors drawn up in ranks and standing at attention. They’re all armed identically with spears and shields, and their leather armor is intricately wrought. Davey notices that the spear-points are only sharpened wood, and the armor includes no metal at all.
 

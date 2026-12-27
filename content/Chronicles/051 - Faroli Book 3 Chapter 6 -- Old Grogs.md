@@ -33,7 +33,7 @@ Gordon, a grog of Blackthorn – NPC
 Lady Aalin, a maga of Blackthorn – NPC
 Sir Pheric, Lady Aalin’s trusty knight – NPC
 
-We pick up [where Lady Aalin’s expedition left off](https://rpggeek.com/thread/3307519/faroli-chapter-13-new-grogs).
+We pick up [[031 - Faroli Chapter 13 -- New Grogs|where Lady Aalin’s expedition left off]].
 
 [![precarious rope bridge](https://cf.geekdo-images.com/8sIfOCK53MGOmaXrLLO1gw__medium/img/HzR-u3AAYNprOB1BIBkYRocpge0=/fit-in/500x500/filters:no_upscale():strip_icc()/pic8229524.jpg)](https://rpggeek.com/image/8229524)
 Four grogs have crossed the rope bridge over the chasm and, after a sudden gust of wind, disappeared. Then Gordon emerges from a brief moment of haze across the bridge and seems surprised to see them – he says it was they who disappeared, at least from the perspective of the far side. Everybody stares for a few moments, then Lady Aalin begins with the gestures and strange language that the grogs know indicates magic. She peers across the chasm for a bit and then urgently says “Now! Cross now!”

@@ -28,7 +28,7 @@ source: https://rpggeek.com/thread/3570254/faroli-book-3-chapter-27-the-cairn
 
 Played 8/21/25
 
-This episode picks up where [this one](https://rpggeek.com/thread/3549976/faroli-book-3-chapter-24-to-the-tinder-falls-a-spa) left off, so you might want to read that first.
+This episode picks up where [[069 - Faroli Book 3, Chapter 24 -- To the Tinder Falls a Spark|this one]] left off, so you might want to read that first.
 
 Dramatis Personae:
 Griffen – Precocious young generalist magus, played by Mike

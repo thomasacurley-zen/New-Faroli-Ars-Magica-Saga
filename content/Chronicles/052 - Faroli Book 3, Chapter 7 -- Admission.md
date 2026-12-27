@@ -37,7 +37,7 @@ Alastair, a former senior grog weaponsmaster of Blackthorn – played by Jon
 Ratter, former mascot/junior grog of Blackthorn – played by Chris
 Aed, a former grog of Blackthorn – played by Mike
 
-[…picking up as they come down the stairway…](https://rpggeek.com/thread/3456847/faroli-book-3-chapter-6-old-grogs)
+[[051 - Faroli Book 3 Chapter 6 -- Old Grogs|…picking up as they come down the stairway…]]
 [![stairs to nowhere](https://cf.geekdo-images.com/uIM4McKpJ73_SIBmdDlPxQ__medium/img/owWlVcJzExoIfaj-n1uJa4KEi30=/fit-in/500x500/filters:no_upscale():strip_icc()/pic7998716.jpg)](https://rpggeek.com/image/7998716)
 The grogs are startled to notice someone standing at the base of the stairway. Everybody is pretty sure he wasn’t there a moment before. It’s a strange, exceptionally large man with an idiotic expression on his face, and holding some kind of very large club. Then they realize that there’s also someone standing back at the top of the stairway where it suddenly ends, and who most definitely wasn’t there when they came past just moments ago. This figure is even stranger, with a bushy red beard and hunched back. And is it just the perspective, or is he unusually short?
 

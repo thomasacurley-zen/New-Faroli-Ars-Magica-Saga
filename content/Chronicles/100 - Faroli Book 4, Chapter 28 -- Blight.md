@@ -42,7 +42,7 @@ Leofric and Aed are on duty at the gate when the bell rings to announce that Joh
 
 Hotch being still away with the king, the other magi who are present come down to receive Father Cedric. It emerges that Cedric had written to Hotch, but evidently the message never reached Faroli. Cedric has come to think that the recent failed harvests on the Isle of Man are not natural. He describes strange creatures shaped something like a human, but small enough to stand on the palm of a person’s hand, and with strange bat-like wings. They carry strange weapons shaped like sickles or scythes.
 
-After a few minutes discussion of this, Jalen stammers that he’s heard of such creatures. In fact, [he might know where they come from](https://rpggeek.com/thread/3680517/faroli-book-4-chapter-17-dig-dig-dig).
+After a few minutes discussion of this, Jalen stammers that he’s heard of such creatures. In fact, [[089 - Faroli Book 4, Chapter 17 -- Dig! Dig! Dig!|he might know where they come from]].
 
 ***
 
@@ -126,7 +126,7 @@ It’s a long walk from Douglas to the west coast. There’s a great deal of tal
 
        “It’s been my experience that the fight picks us.” –Hotch
 
-Cedric updates Hotch on other developments, including at [the convent of St. Runius](https://rpggeek.com/thread/3535240/faroli-book-3-chapter-20-get-thee-to-a-nunnery-hot). The bishop eventually saw fit to appoint Sister Cristory as abbess rather than the librarian Sister Ealisaid. Cedric laments that this has left Ealisaid quite sour on him, further impeding his access to the finest library on the isle. Hotch realizes that access to such a library might sometimes be of great value to Faroli, and Cedric suggests that when the need is great, there are always other friends who would be less objectionable to Ealisaid and might gain access.
+Cedric updates Hotch on other developments, including at [[065 - Faroli Book 3, Chapter 20 -- Get Thee to a Nunnery, Hotch!|the convent of St. Runius]]. The bishop eventually saw fit to appoint Sister Cristory as abbess rather than the librarian Sister Ealisaid. Cedric laments that this has left Ealisaid quite sour on him, further impeding his access to the finest library on the isle. Hotch realizes that access to such a library might sometimes be of great value to Faroli, and Cedric suggests that when the need is great, there are always other friends who would be less objectionable to Ealisaid and might gain access.
 
 Gunnvaldr talks of his band’s most recent victory over the pair of horses which had “developed a taste for human flesh” in his words. Cedric follows up with some additional questions – did their hooves strike flame? – but Gunnvaldr shrugs and says he didn’t have the best chance to observe such things. Cedric studies the sketches of the horses for quite a while before announcing that he doesn’t think they’re infernal.
 

@@ -40,7 +40,7 @@ Emeric - grog (npc/played by Chris)
 Fredrik - grog (npc/played by Chris)
 
 > [!EDITOR'S NOTE]
-> This is a follow-up to a previous session where the entrance to a hidden library was discovered. I recommend the reader check out the [previous session summary](https://rpggeek.com/thread/3419482/faroli-book-3-chapter-1-behind-the-waterfall) before reading this one as not all references will be explained
+> This is a follow-up to a previous session where the entrance to a hidden library was discovered. I recommend the reader check out the [[046 - Faroli Book 3 Chapter 1 -- Behind the Waterfall|previous session summary]] before reading this one as not all references will be explained
 
 Gram and Griffen are both prone to Visions. Since the last visit to the vault they have been having strong visions – Gram sees himself burning alive and Griffen repeatedly sees earthen walls closing in and crushing him. What does it mean?
 
@@ -90,7 +90,7 @@ The Librarian shakes his head. He seems truly remorseful as he explains, “That
 
 Jalen then asks if they can just go into the library themselves and look around for books that might interest them. The Librarian responds that it would be a bad idea because it’s very easy to get lost in the rooms of the library. (Ominous foreshadowing music plays in the background… everyone clearly heard him say that.)
 
-Finally Aston says the name of a book. It’s a book the magi stole from a dead master’s sanctum while they were still apprentices. They hid the book before they fled from their old covenant to Faroli and have not been able to retrieve it (The chronicle where they stole the book is [here](https://rpggeek.com/thread/3067316/apprenticeship-hell-chronicles-chapter-6). The explanation for why they couldn’t retrieve it is [here](https://rpggeek.com/thread/3349611/faroli-chapter-20a-recovery)). The Librarian seems hopeful at first, but then thoughtful and finally kind of sad. He explains that there is only one copy of that book, so unfortunately it’s not possible for there to also be a copy in the Library.
+Finally Aston says the name of a book. It’s a book the magi stole from a dead master’s sanctum while they were still apprentices. They hid the book before they fled from their old covenant to Faroli and have not been able to retrieve it (The chronicle where they stole the book is [[004 - Apprenticeship Hell Chronicles, Chapter 6|here]]. The explanation for why they couldn’t retrieve it is [[039 - Faroli Chapter 20A -- Recovery|here]]). The Librarian seems hopeful at first, but then thoughtful and finally kind of sad. He explains that there is only one copy of that book, so unfortunately it’s not possible for there to also be a copy in the Library.
 
 Visibly frustrated, Aston rattles off the name of a book he knows has multiple copies. A primer from his apprentice days, the equivalent of _Magic Theory for Dummies_. Expecting another brush-off, everyone is pleasantly surprised when the Librarian says, “Of course. I know just where it is! Please wait here, I’ll be right back!” And off he shuffles into the maze of rooms.
 

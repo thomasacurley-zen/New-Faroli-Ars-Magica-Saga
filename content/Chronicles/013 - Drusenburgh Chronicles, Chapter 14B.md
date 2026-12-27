@@ -24,7 +24,7 @@ source: https://rpggeek.com/thread/3171579/drusenburgh-chronicles-chapter-14b
 
 Played on 09/14/2023
 
-…picking up right after [Chapter 14A](https://rpggeek.com/thread/3147456/article/42897056#42897056), which is definitely helpful context…
+…picking up right after [[012 - Drusenburgh Chronicles, Chapter 14A|Chapter 14A]], which is definitely helpful context…
 
 Dramatis Personae:
 Abraxas – A young magus, played by Tony

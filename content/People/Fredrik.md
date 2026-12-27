@@ -47,7 +47,7 @@ Fredrik was born and grew up near [[Bath]] in Wales.  He's a bit hard of hearin
 
 He's always been good with a bow and for several years served as a huntsman for a minor lord in Wales.  During one hunt, Frederik shot one of the lord's prize hounds due to not hearing a warning that was being shouted to him.   Although it was understood to be an accident, the lord still removed Fredrik from his retinue.
 
-Fredrik made his way to [[York]] where he met [[Emeric]] and they had a crazy adventure together (https://boardgamegeek.com/thread/3177217/chapter-16).   They became close friends and have traveled together for about a year now, most recently working as guards for a minor merchant ([[Renald]]) in [[Douglas]] on the [[Isle of Man]].
+Fredrik made his way to [[York]] where he met [[Emeric]] and they had a [[016 - Chapter 1 of Book 2, wherein some magics endure while others expire, neither to everybody's satisfaction|crazy adventure together]].   They became close friends and have traveled together for about a year now, most recently working as guards for a minor merchant ([[Renald]]) in [[Douglas]] on the [[Isle of Man]].
 
 Then, about a week ago, [[Emeric]] heard a rumor about some wizards living in some old castle on the [[Calf of Man]].  [[Emeric]] has decided to seek out the wizards and offer his services, hoping to find a way to get his curse removed.  Fredrik, being a good friend, is tagging along.  
 

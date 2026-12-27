@@ -52,7 +52,7 @@ They backtrack to the chamber at the base of the stairs, and Flynn examines the 
 
 Beyond the doorway there’s what seems to be a maze of mineshafts. There are several wooden crates scattered about. There’s a faint sound of distant waves, reminding them that they’re very near the coast. There’s also a faint scratching sound, perhaps of metal on earth, but it’s hard to say exactly where it comes from. Maybe it’s from more than one place?
 
->  “Not good hear waves, under waves.” –Nat, thinking of [her recent experience](https://rpggeek.com/thread/3601012/faroli-book-4-chapter-6-ferrymanherald)
+>  “Not good hear waves, under waves.” –Nat, thinking of [[078 - Faroli Book 4, Chapter 6 -- Ferryman and Herald|her recent experience]]
 
 Everyone considers as those words hang in the air {Ominous Omen Whimsy Card}. Nat peers around, and despite the limited light produced by the lantern Boll carries thinks she spots {Awareness 11} one of the crates lifting slightly off the floor and scuttling several feet before settling down again.
 

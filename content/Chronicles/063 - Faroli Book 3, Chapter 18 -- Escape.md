@@ -43,7 +43,7 @@ Ishaq – A Tremere magus dispatched from his home covenant in the Levant, curre
 
 March 1002
 
-Bjorn, having been dispatched by Sir Richard, limps (literally) his way back to Faroli from Castletown. He’s bearing the news that [Sir Richard has been taken into custody by the King](https://rpggeek.com/thread/3521689/faroli-book-3-chapter-17-held) on suspicion that Faroli had something to do with [the burning of Sir Osbern’s toll tower](https://rpggeek.com/thread/3514598/faroli-book-3-chapter-15-old-faerie-bridge). He knows it’s not good news, and he’s intimidated by the magi. But he has a long walk to think it over and realizes that going to Isolda and letting her decide which magi to inform is the easy way to take at least that pressure off himself.
+Bjorn, having been dispatched by Sir Richard, limps (literally) his way back to Faroli from Castletown. He’s bearing the news that [[062 - Faroli Book 3, Chapter 17 -- Held|Sir Richard has been taken into custody by the King]] on suspicion that Faroli had something to do with [[060 - Faroli Book 3 Chapter 15 -- Old Faerie Bridge|the burning of Sir Osbern’s toll tower]]. He knows it’s not good news, and he’s intimidated by the magi. But he has a long walk to think it over and realizes that going to Isolda and letting her decide which magi to inform is the easy way to take at least that pressure off himself.
 
 Isolda, hearing the gist of it, sends Bjorn to the great hall to wait and immediately makes her rounds rousting the magi. It’s possible she’s the only one in the whole place who isn’t (visibly) afraid of them. In only a few minutes they’re all gathered in the great hall to find out what it is to do with Sir Richard that Isolda told them they’d just have to wait and hear all at once.
 
@@ -114,7 +114,7 @@ Hotch, young wizard of Faroli specializing in water magic, played by Tom
 Crispin, grog of Faroli, always looking to “earn” an extra coin, played by Mike
 Gerard, grog of Faroli, former gem merchant, played by Peter
 
-[Hotch and the grogs are dragged out of the tavern.](https://rpggeek.com/thread/3521689/faroli-book-3-chapter-17-held) Rope is found and their wrists and ankles are well bound. Before long a wagon appears, drawn by a pair of horses, and they’re loaded onto it and driven out of Douglas. Eventually Hotch regains consciousness, but he’s more groggy than the blows to the head would necessarily make him. Presumably the venom from the snakebite on his ankle is responsible. Crispin’s wound has soaked his quilted tunic with blood, and he’s not doing well at all. After a bit more than an hour of driving, they reach a well-fortified manor.
+[[062 - Faroli Book 3, Chapter 17 -- Held|Hotch and the grogs are dragged out of the tavern.]] Rope is found and their wrists and ankles are well bound. Before long a wagon appears, drawn by a pair of horses, and they’re loaded onto it and driven out of Douglas. Eventually Hotch regains consciousness, but he’s more groggy than the blows to the head would necessarily make him. Presumably the venom from the snakebite on his ankle is responsible. Crispin’s wound has soaked his quilted tunic with blood, and he’s not doing well at all. After a bit more than an hour of driving, they reach a well-fortified manor.
 
 ![[Pasted image 20251007205840.png]]
 

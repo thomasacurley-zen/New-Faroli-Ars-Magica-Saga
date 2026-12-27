@@ -77,4 +77,4 @@ But meanwhile Edgar has been squinting around and announces that there’s more 
 
 There’s speculation that the silver spears of the pixies and the missing silver mushrooms aren’t just a coincidence – maybe the mushrooms became the pixies?
 
-So the group heads back to the covenant, the common English name of which is Misthaven, setting in motion a chain of events of which the most significant have already been chronicled in [part 1](https://rpggeek.com/thread/3323486/faroli-chapter-16-oaths-violated)and [part 2](https://rpggeek.com/thread/3327222/faroli-chapter-17-the-code-enforced).
+So the group heads back to the covenant, the common English name of which is Misthaven, setting in motion a chain of events of which the most significant have already been chronicled in [[034 - Faroli Chapter 16 -- Oaths Violated|part 1]]and [[035 - Faroli Chapter 17 -- The Code Enforced|part 2]].

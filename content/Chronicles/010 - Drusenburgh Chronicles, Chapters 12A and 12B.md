@@ -28,9 +28,9 @@ Played 08/10/2023
 [RPG Geek chronicle link for Chapter 12b](https://rpggeek.com/thread/3139527/drusenburgh-chronicles-chapter-12b)
 Posted 08/20/2023
 
-**Chapter 12a:**
+**Chapter 12a:** ^chapter-12a
 
-Northern Mercia, beginning two days after Callum departs in [Chapter 11](https://rpggeek.com/thread/3128547/article/42721919#42721919)
+Northern Mercia, beginning two days after Callum departs in [[009 - Drusenburgh Chronicles, Chapter 11|Chapter 11]]
 
 A messenger arrives at Drusenburgh with news that the Earl has died after extended illness. All lords who owe him fealty are bidden to come immediately to swear their oaths to his son the new Earl. This is tricky for the magi in several ways, including that none of them are the typical warriors who will be making this trip. Another issue is that the Code of Hermes strictly forbids this sort of arrangement where magi involve themselves in the affairs of mundanes, but somehow that’s what was established long ago at Drusenburgh. Quintus, the only surviving founding member of the covenant, has been declining rapidly these last few months and can’t seem to remember much about the arrangements, nor is he well enough to travel.
 
@@ -66,9 +66,9 @@ They proceed on their way to the Earl’s.
 > “Why, what did you do?” –Abraxus
 > “Oh, nevermind.” –Edwin
 
-**Chapter 12b**
+**Chapter 12b** ^chapter-12b
 
-…continuing right where [12A](https://rpggeek.com/thread/3135543/drusenburgh-chronicles-chapter-12a) left off…
+…continuing right where [[010 - Drusenburgh Chronicles, Chapters 12A and 12B#^chapter-12a|12A]] left off…
 
 Simon, the newly discovered gifted kid who has some sort of second sight, finally speaks up as they near the far end of the Wilwood. He innocently asks “Why did the lady look so tired when we came back there again?”
 

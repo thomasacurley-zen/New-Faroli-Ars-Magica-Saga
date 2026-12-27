@@ -15,7 +15,10 @@ Tom has approved light corrections to chapter text for consistency: the creature
 ## Layout (everything under `content/`)
 
 - `Chronicles/NNN - Faroli Book B, Chapter C -- Title.md`: one page per posted chapter. The story text
-  stays exactly as posted, with no inline wikilinks. An "In this chapter" callout under the heading
+  stays exactly as posted, with no inline wikilinks, with one exception (Tom, 27 Dec 2026): where the post
+  itself links to another chapter's RPGGeek page, that link points to the chapter's page here instead,
+  with the same linked words (`[[<chapter page>|linked words]]`). Do this for new chapters too. Leave the
+  "Posted" links, picture links and links to anything else alone. An "In this chapter" callout under the heading
   links the season(s) and every person, place, group and thing that appears.
 - `People/`, `Places/`, `Groups/`, `Things/`, `Events/`: one page per subject. Covenants live in `Places/`
   (tag `covenant`); `Groups/` is for Hermetic houses, tribunals and factions. Frontmatter has `title`,

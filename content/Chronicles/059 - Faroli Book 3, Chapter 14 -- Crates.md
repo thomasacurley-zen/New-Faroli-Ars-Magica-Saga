@@ -70,4 +70,4 @@ The customers are very pleased with the delivery and immediately open the smalle
 
 >  “It’s a pleasure meeting you. Blackthorn thanks you for your service!” –Lady
 
-Farewells are quickly said, and they sail back to Port Soderick. Along the way Ratter explains about [Lady Aline and her knight Sir Pheric, and the way he, Leofric, Alastair and Aed abandoned them and watched them thrown over a cliff](https://rpggeek.com/thread/3456847/faroli-book-3-chapter-6-old-grogs) – which seemed much kinder than they deserved. Barnabas can’t get the image of what he saw in the biggest crate out of his head, the face of the sleeping man – and maybe even more than just the one in there?
+Farewells are quickly said, and they sail back to Port Soderick. Along the way Ratter explains about [[051 - Faroli Book 3 Chapter 6 -- Old Grogs|Lady Aline and her knight Sir Pheric, and the way he, Leofric, Alastair and Aed abandoned them and watched them thrown over a cliff]] – which seemed much kinder than they deserved. Barnabas can’t get the image of what he saw in the biggest crate out of his head, the face of the sleeping man – and maybe even more than just the one in there?
