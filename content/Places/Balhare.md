@@ -5,7 +5,7 @@ tags:
   - isle-of-man
 ---
 
-A small farming village in a glen south of [[Saint Maughold's Abbey|Maughold]], now abandoned.
+A small farming village in a glen south of [[Maughold (village)|Maughold]], now abandoned.
 
 ## Timeline
 

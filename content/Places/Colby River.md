@@ -5,7 +5,7 @@ tags:
   - isle-of-man
 ---
 
-A river running south from the slopes of Cronk ny Arrey Laa (kronk nuh ARR-uh LAA), past [[Arbory]], to the sea between [[Port St. Mary]] and [[Castletown]].
+A river running south from the slopes of [[Cronk ny Arrey Laa]] (kronk nuh ARR-uh LAA), past [[Arbory]], to the sea between [[Port St. Mary]] and [[Castletown]].
 
 ## Timeline
 
