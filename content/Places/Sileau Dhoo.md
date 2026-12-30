@@ -7,7 +7,7 @@ tags:
   - isle-of-man
 ---
 
-"Black mountain," a dark hill west of [[Mooar Glen]], above [[Keill Vreeshey]].
+Sileau Dhoo (slyoo DOO), "black mountain," is a dark hill west of [[Lake Sulby]] and north of [[Mooar Glen]], above [[Keill Vreeshey]].
 
 ## Timeline
 

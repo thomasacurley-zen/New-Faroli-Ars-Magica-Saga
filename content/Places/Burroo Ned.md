@@ -5,6 +5,8 @@ tags:
   - isle-of-man
 ---
 
+A mound near [[Bradde Head]], on the coast north of [[Port Erin]]. The buried covenant of [[Dael Kalash-Ned]] lies beneath it.
+
 ## Timeline
 
 - **[[089 - Faroli Book 4, Chapter 17 -- Dig! Dig! Dig!|Ch. 89]]** — Ringed with buried iron around a trapdoor and stairway, with old foundations to the north; the goblins fear a 'scary lady' there. [[Jalen]] believes it was once a covenant.

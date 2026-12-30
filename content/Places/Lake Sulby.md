@@ -5,7 +5,7 @@ tags:
   - isle-of-man
 ---
 
-A lake in the central hills on the [[Sulby River]], below [[Snaefell]] and [[Sileau Curn]].
+A lake in the central hills on the [[Sulby River]], below [[Snaefell]] and [[Sileau Dhoo]].
 
 ## Timeline
 

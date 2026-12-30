@@ -18,7 +18,7 @@ Grog of [[Faroli]] with a limp; tells a good story about the griffon fight.
 - **[[076 - Faroli Book 4, Chapter 4 -- Inky Blackness|Ch. 76]]** — Knocked senseless at the gate by a second lion.
 - **[[080 - Faroli Book 4, Chapter 8 -- Jalen in Hibernia|Ch. 80]]** — Wins Xavier's ram race by asking the black ram for a favour; it bows its head to him.
 - **[[090 - Faroli Book 4, Chapter 18 -- Seeking Jalen|Ch. 90]]** — On gate duty, argues that things leaving don't need reporting.
-- **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Goes with [[Griffen]] to [[South Barrule]], where [[Kaithlyn]] takes a liking to him.
+- **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Goes with [[Griffen]] to [[Wardfell|South Barrule]], where [[Kaithlyn]] takes a liking to him.
 
 ## Background
 

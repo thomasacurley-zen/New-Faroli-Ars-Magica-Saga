@@ -22,7 +22,7 @@ source: https://rpggeek.com/thread/3756333/faroli-book-4-chapter-26-proving-grou
 >
 > **People:** [[Aed]], [[Alastair]], [[Alexios]], [[Barnabas]], [[Captain Davey]], [[Dory]], [[Fotios]], [[Fredrik]], [[Griffen]], [[Harrel]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Jonny Rife]], [[Keelan]], [[Maia]], [[Sir Richard]], [[The Boar Prince]]
 >
-> **Places:** [[Castletown]], [[Dael Kalash-Ned]], [[Douglas]], [[Faroli]], [[Isle of Man]], [[Onchan]], [[Port St. Mary]]
+> **Places:** [[Castletown]], [[Dael Kalash-Ned]], [[Douglas]], [[Faroli]], [[Hilltop Fort Ruin]], [[Isle of Man]], [[Onchan]], [[Port St. Mary]]
 >
 > **Things & creatures:** [[Disceptator]], [[Griffons of Faroli]], [[Guardian Statue]]
 

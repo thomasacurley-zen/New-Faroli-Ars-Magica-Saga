@@ -1,11 +1,13 @@
 ---
-title: "River Brew"
+title: "Brew River"
+aliases:
+  - "River Brew"
 tags:
   - place
   - isle-of-man
 ---
 
-A river flowing west from the hills south of [[Sortfell]] to the coast.
+A short river flowing west to the coast north of [[Peel]], from the hills west of [[Sortfell]].
 
 ## Timeline
 

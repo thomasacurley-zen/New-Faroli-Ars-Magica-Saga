@@ -19,7 +19,7 @@ source: https://rpggeek.com/thread/3737976/faroli-book-4-chapter-22-bag-o-demon
 >
 > **People:** [[Anghus]], [[Boyd]], [[Brother Cedric]], [[Brother Sylvanus]], [[Domnal]], [[Hector]], [[Hotch]], [[Isolda of Chelsea]], [[John]], [[Shailyn]], [[Sorenn]], [[Tyvor]]
 >
-> **Places:** [[Balhare]], [[Ballaugh]], [[Bishopscourt]], [[Calf of Man]], [[Faroli]], [[Saint Maughold's Abbey]], [[Sulby]]
+> **Places:** [[Balhare]], [[Ballaugh]], [[Bishopscourt]], [[Calf of Man]], [[Faroli]], [[Ferry Landing]], [[Saint Maughold's Abbey]], [[Sulby]]
 >
 > **Things & creatures:** [[Griffons of Faroli]]
 

@@ -28,7 +28,7 @@ source: https://rpggeek.com/thread/3782514/faroli-book-4-chapter-28-blight
 >
 > **People:** [[Aed]], [[Aston]], [[Barnabas]], [[Boyd]], [[Brother Cedric]], [[Crispin]], [[Emeric]], [[Fredrik]], [[Griffen]], [[Gunnvaldr]], [[Hnabi]], [[Hotch]], [[Ishaq bar Ishodahd]], [[Isolda of Chelsea]], [[Jalen]], [[John]], [[Jonny Rife]], [[Keelan]], [[Kenworth]], [[Lawrence]], [[Leofric]], [[Riona ex Diedne]], [[Sir Richard]], [[Sister Cristory]], [[Sister Ealisaid]], [[The Phynnodderee]], [[William]]
 >
-> **Places:** [[Balhare]], [[Bibaloe Glen]], [[Burroo Ned]], [[Calf of Man]], [[Carlisle]], [[Chester]], [[Douglas]], [[Faroli]], [[Isle of Man]], [[Mooar Glen]], [[Port Soderick Glen]], [[River Brew]], [[Salmon's Eye]], [[Sanctan (town)]], [[St. Runius's Abbey]], [[Wardfell]], [[Whitestone Circle]]
+> **Places:** [[Balhare]], [[Bibaloe Glen]], [[Brew River]], [[Burroo Ned]], [[Calf of Man]], [[Carlisle]], [[Chester]], [[Douglas]], [[Faroli]], [[Isle of Man]], [[Mooar Glen]], [[Port Soderick Glen]], [[Salmon's Eye]], [[Sanctan (town)]], [[St. Runius's Abbey]], [[The Devil's Den]], [[Wardfell]], [[Whitestone Circle]]
 >
 > **Things & creatures:** [[Blight Imps]]
 

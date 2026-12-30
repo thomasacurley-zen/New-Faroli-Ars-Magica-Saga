@@ -19,7 +19,7 @@ source: https://rpggeek.com/thread/3419482/faroli-book-3-chapter-1-behind-the-wa
 >
 > **People:** [[Aston]], [[Bollox]], [[Emeric]], [[Flynn]], [[Fredrik]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[John]], [[Rhodour]], [[Roland]], [[Sir Richard]]
 >
-> **Places:** [[Cregneash]], [[Faroli]], [[Foxdale]], [[Library Vault]], [[Mount Dauby]], [[Rushen]]
+> **Places:** [[Cregneash]], [[Faroli]], [[Foxdale Glen]], [[Library Vault]], [[Mount Dauby]], [[Rushen]]
 >
 > **Things & creatures:** [[Aerigerius' Arts]], [[Captain's Badge]], [[Control the Guardian Statues (ReVi 10)]], [[Gatekeeper's Badge]], [[Mind over Matter, Thoughts about Thinking]], [[Open Faroli's Gates (ReVi 2)]], [[Pertinent Details Regarding the Structure, Environs, and History of the Covenant of Faroli]], [[Practical Magic vol.1 Focusing on a Singular Topic]], [[Practical Magic vol.2 Strengthening the Magical Shield]], [[Practical Magic vol.3 A Delicate Touch]], [[Practical Magic vol.5 Piercing the Magical Shield]], [[Prior Analytics]], [[Seneschal's Badge]], [[Theoretical Magic]]
 >

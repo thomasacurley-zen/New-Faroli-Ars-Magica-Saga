@@ -5,6 +5,8 @@ tags:
   - isle-of-man
 ---
 
+Lezayre (luh-ZAIR) is a small village tucked into a clearing in the woods of the northern hills, southwest of [[Ramsay]].
+
 ## Timeline
 
 - **[[087 - Faroli Book 4, Chapter 15 -- Lezayre|Ch. 87]]** — Its 'villagers' prove to be enchanted cats, compelled by rings and pendants bearing a horned-skull insignia and watched by black dogs; [[Jalen]] frees them all.

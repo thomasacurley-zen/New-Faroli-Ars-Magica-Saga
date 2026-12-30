@@ -2,16 +2,16 @@
 title: "Wardfell"
 aliases:
   - "the Wardfell"
+  - "South Barrule"
 tags:
   - place
   - isle-of-man
-  - open-thread
 ---
 
-Mountain on the [[Isle of Man]], north of the crossing from [[Calf of Man|the Calf]]. A pit reached from a cave mouth twelve feet up its cliff leads to a circular chamber and a smaller side chamber with an infernal aura, the source of the blight on the island's harvests.
+Mountain in the south of the [[Isle of Man]], also called South Barrule, with an ancient cairn at the top where the Wind Screams Auram vis is gathered. It stands north of the crossing from [[Calf of Man|the Calf]]. [[The Devil's Den]], the pit the [[Blight Imps]] came from, lies under it.
 
 ## Timeline
 
-- **[[100 - Faroli Book 4, Chapter 28 -- Blight|Ch. 100]]** — The pit is found full of seed pods, gnawed bones, black mildew and pulsing walls. After the three gems and nails are destroyed, the inner chamber is walled off, though nobody is confident it is enough.
+- **[[100 - Faroli Book 4, Chapter 28 -- Blight|Ch. 100]]** — [[The Devil's Den]] beneath it proves to be the source of the blight on the island's harvests.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

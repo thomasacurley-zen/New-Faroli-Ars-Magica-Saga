@@ -21,7 +21,7 @@ source: https://rpggeek.com/thread/3601012/faroli-book-4-chapter-6-ferrymanheral
 >
 > **People:** [[Aed]], [[Barnabas]], [[Bollox]], [[Captain Davey]], [[Esmarina]], [[Flynn]], [[Hotch]], [[Isolda of Chelsea]], [[John]], [[Lester]], [[Natalia]], [[Ranulf]], [[Roland]], [[Sir Richard]]
 >
-> **Places:** [[Calf of Man]], [[Castletown]], [[Faroli]], [[Port Erin]]
+> **Places:** [[Calf of Man]], [[Castletown]], [[Esmarina's Cave]], [[Faroli]], [[Port Erin]]
 >
 > **Things & creatures:** [[Disceptator]], [[Griffons of Faroli]], [[Theia]]
 

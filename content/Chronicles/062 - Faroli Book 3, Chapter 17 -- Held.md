@@ -21,7 +21,7 @@ source: https://rpggeek.com/thread/3521689/faroli-book-3-chapter-17-held
 >
 > **People:** [[Aed]], [[Bjorn]], [[Brother Cedric]], [[Captain Edwulf]], [[Crispin]], [[Father Jerome]], [[Flynn]], [[Gerard]], [[Gram]], [[Hotch]], [[Ragnall mac Gofraid]], [[Sir Dolrich]], [[Sir Dolyn]], [[Sir Osbern]], [[Sir Richard]]
 >
-> **Places:** [[Arbory]], [[Blackthorn]], [[Calf of Man]], [[Castletown]], [[Chester]], [[Cregneash]], [[Douglas]], [[Faroli]], [[Isle of Man]], [[Peel]], [[Rushen]], [[St. Runius's Abbey]]
+> **Places:** [[Arbory]], [[Arbory Toll Bridge]], [[Blackthorn]], [[Calf of Man]], [[Castletown]], [[Chester]], [[Cregneash]], [[Douglas]], [[Faroli]], [[Isle of Man]], [[Peel]], [[Rushen]], [[St. Runius's Abbey]]
 >
 > **Groups:** [[Hibernian Tribunal]]
 >

@@ -5,6 +5,6 @@ tags:
   - isle-of-man
 ---
 
-Village below [[South Barrule]].
+Malew (muh-LYOO) is a village north of [[Castletown]], with [[Wardfell]] in sight.
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

@@ -1,9 +1,13 @@
 ---
 title: "Kirk Christ"
+aliases:
+  - "Kirk Christ, Lezayre"
 tags:
   - place
   - isle-of-man
 ---
+
+The church at [[Lezayre]].
 
 ## Timeline
 

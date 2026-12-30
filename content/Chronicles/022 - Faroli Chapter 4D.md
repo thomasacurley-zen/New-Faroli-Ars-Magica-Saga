@@ -19,7 +19,7 @@ source: https://rpggeek.com/thread/3213221/faroli-chapter-4d
 >
 > **People:** [[Allister]], [[Aston]], [[Cathal]], [[Devon]], [[Flynn]], [[Geoffrey]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[John]], [[Rhodour]], [[Roland]], [[Sir Richard]], [[William]]
 >
-> **Places:** [[Calf of Man]], [[Claimew River]], [[Faroli]], [[Foxdale]], [[Isle of Man]], [[Mount Dauby]]
+> **Places:** [[Calf of Man]], [[Claimew River]], [[Faroli]], [[Foxdale Glen]], [[Isle of Man]], [[Mount Dauby]]
 >
 > **Things & creatures:** [[Aerigerius' Arts]], [[Captain's Badge]], [[Daylight Lantern]], [[De Essentia Magicae]], [[De Intellego]], [[Gatekeeper's Badge]], [[Glaudium Flammae]], [[Griffons of Faroli]], [[Seneschal's Badge]], [[Tempestas]]
 >

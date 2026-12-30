@@ -6,6 +6,8 @@ tags:
   - isle-of-man
 ---
 
+The hidden library of old [[Faroli]], behind a waterfall at the head of the [[Claimew River]], below [[Mount Dauby]].
+
 ## Timeline
 
 - **[[046 - Faroli Book 3 Chapter 1 -- Behind the Waterfall|Ch. 46]]** — Its doors appear behind the waterfall at the head of the Claimew at the January full moon (September proved wrong). Rhodour's talking statue explains the three badges; at the February full moon they open the inner door, find a history of Faroli, and [[Jalen]] floats across a silent, dark chasm to bring back a chest of books. Only those who entered the first time can see the doors.

@@ -1,8 +1,13 @@
 ---
 title: "Whitestone Circle"
+aliases:
+  - "Yn Cheance Rhunt"
 tags:
   - place
+  - isle-of-man
 ---
+
+A circle of weathered white stones near the head of the [[Silverburn River]], also called Yn Cheance Rhunt, "the Round Meadow."
 
 ## Timeline
 

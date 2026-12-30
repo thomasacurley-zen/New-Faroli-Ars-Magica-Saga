@@ -7,7 +7,7 @@ tags:
   - isle-of-man
 ---
 
-Tidal island off [[Peel]], where the [[River Neb]] reaches the sea, and where by tradition Saint Patrick first landed. It holds a monastery with St Patrick's Church and a round tower of refuge.
+Tidal island off [[Peel]], where the [[Neb River]] reaches the sea, and where by tradition Saint Patrick first landed. It holds a monastery with St Patrick's Church and a round tower of refuge.
 
 ## Timeline
 

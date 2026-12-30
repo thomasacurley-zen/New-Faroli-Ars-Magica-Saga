@@ -20,7 +20,7 @@ source: https://rpggeek.com/thread/3608439/faroli-book-4-chapter-7-the-bell-and-
 >
 > **People:** [[Alexios]], [[Bishop Stirbjorn]], [[Brother Cedric]], [[Crispin]], [[Emeric]], [[Father Dougal]], [[Father Gallant]], [[Fotios]], [[Fredrik]], [[Gram]], [[Griffen]], [[Hotch]], [[Jalen]], [[John]], [[Leofric]], [[Maughold]], [[Traehern]], [[UCKOBACH]], [[William]]
 >
-> **Places:** [[Blackthorn]], [[Carlisle]], [[Castletown]], [[Darkstone]], [[Faroli]], [[Isle of Man]], [[Saint Maughold's Abbey]]
+> **Places:** [[Blackthorn]], [[Carlisle]], [[Castletown]], [[Darkstone]], [[Faroli]], [[Isle of Man]], [[Saint Maughold's Abbey]], [[St. Maughold's Well]]
 >
 > **Things & creatures:** [[Disceptator]]
 

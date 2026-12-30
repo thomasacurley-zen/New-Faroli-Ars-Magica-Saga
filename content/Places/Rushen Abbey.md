@@ -2,7 +2,10 @@
 title: "Rushen Abbey"
 tags:
   - place
+  - isle-of-man
 ---
+
+An abbey on the [[Silverburn River]], north of [[Castletown]].
 
 ## Timeline
 

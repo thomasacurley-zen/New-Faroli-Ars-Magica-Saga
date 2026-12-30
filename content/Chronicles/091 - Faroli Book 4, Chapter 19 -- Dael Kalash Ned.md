@@ -25,7 +25,7 @@ source: https://rpggeek.com/thread/3718984/faroli-book-4-chapter-19-dael-kalash-
 >
 > **People:** [[Aed]], [[Aemelia]], [[Alexios]], [[Alilainia]], [[Aston]], [[Bjorn]], [[Bollox]], [[Brother Cedric]], [[Callychrowney]], [[Captain Davey]], [[Crispin]], [[Emeric]], [[Flynn]], [[Fotios]], [[Fredrik]], [[Gerard]], [[Griffen]], [[Hotch]], [[Ilwan]], [[Ishaq bar Ishodahd]], [[Jalen]], [[Jalen's Gnome]], [[John]], [[Jonny Rife]], [[Leofric]], [[Maldouen]], [[Marin]], [[Master Gerrylt]], [[Natalia]], [[Nollick]], [[Praelix]], [[Ragnall mac Gofraid]], [[Reynylt]], [[Shailyn]], [[Sir Richard]], [[Tyvor]]
 >
-> **Places:** [[Blackthorn]], [[Burroo Ned]], [[Calf of Man]], [[Castletown]], [[Dael Kalash-Ned]], [[Faroli]], [[Isle of Man]], [[Lezayre]]
+> **Places:** [[Blackthorn]], [[Burroo Ned]], [[Calf of Man]], [[Castletown]], [[Dael Kalash-Ned]], [[Faroli]], [[Ferry Landing]], [[Isle of Man]], [[Lezayre]]
 >
 > **Groups:** [[Loch Leglan Tribunal]]
 >

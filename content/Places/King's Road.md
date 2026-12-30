@@ -1,11 +1,13 @@
 ---
 title: "King's Road"
+aliases:
+  - "Great King Orrey's Road"
 tags:
   - place
   - isle-of-man
 ---
 
-The main road up the length of the Isle of Man, running from [[Castletown]] north past [[Marown]] and Sulby to [[Ramsay]].
+The main road up the length of the [[Isle of Man]], also called Great King Orrey's (ORR-eez) Road. It runs from [[Castletown]] north past [[Marown]] and [[Sulby]] to [[Ramsay]]. It crosses the [[Silverburn River]] by [[Rushen Abbey]] and the [[Sulby River]] at [[Sulby]], and runs on a causeway through the [[Curragh Mooar]].
 
 ## Timeline
 

@@ -7,7 +7,7 @@ tags:
   - isle-of-man
 ---
 
-A hill above the west shore of [[Lake Sulby]], near [[Mooar Glen]].
+Sileau Curn (slyoo KURN) is a hill northwest of [[Lake Sulby]], beyond [[Sileau Dhoo]].
 
 ## Timeline
 

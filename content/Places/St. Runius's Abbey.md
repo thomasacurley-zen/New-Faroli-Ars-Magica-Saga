@@ -10,6 +10,8 @@ tags:
   - isle-of-man
 ---
 
+An abbey on the headland beyond [[Douglas]].
+
 ## Timeline
 
 - **[[061 - Faroli Book 3, Chapter 16 -- Of Farms and Felines|Ch. 61]]** — Its bell, ordered taken down by the new abbess, rings out and cracks.

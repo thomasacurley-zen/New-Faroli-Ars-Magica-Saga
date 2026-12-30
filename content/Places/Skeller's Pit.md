@@ -5,6 +5,8 @@ tags:
   - isle-of-man
 ---
 
+An abandoned silver mine in the hills north of [[Arbory]].
+
 ## Timeline
 
 - **[[037 - Faroli Chapter 15B -- More Oaths|Ch. 37]]** — [[Gram]] and [[Jalen]] return from the mine with two mentem crystals.

@@ -21,7 +21,7 @@ source: https://rpggeek.com/thread/3361546/faroli-chapter-21-to-castle-town
 >
 > **People:** [[Agatha]], [[Anghus]], [[Bernice of Castle Town]], [[Cyric]], [[Elmore]], [[Hugh]], [[John]], [[Lang]], [[Quisten]], [[Stiurt]]
 >
-> **Places:** [[Arbory]], [[Calf of Man]], [[Castletown]], [[Cregneash]], [[Isle of Man]]
+> **Places:** [[Arbory]], [[Arbory Toll Bridge]], [[Calf of Man]], [[Castletown]], [[Coastal Path]], [[Cregneash]], [[Isle of Man]]
 >
 > **Things & creatures:** [[buggane]]
 

@@ -21,7 +21,7 @@ source: https://rpggeek.com/thread/3514598/faroli-book-3-chapter-15-old-faerie-b
 >
 > **People:** [[Brother Cedric]], [[Crispin]], [[Gerard]], [[Hotch]], [[Old man]], [[Wulfric]]
 >
-> **Places:** [[Castletown]], [[Faroli]], [[Isle of Man]], [[Old Faerie Bridge]], [[Port St. Mary]], [[Rushen]], [[Silverburn river]]
+> **Places:** [[Arbory Toll Bridge]], [[Castletown]], [[Faroli]], [[Isle of Man]], [[Old Faerie Bridge]], [[Port St. Mary]], [[Rushen]], [[Silverburn River]]
 >
 > **Things & creatures:** [[buggane]]
 

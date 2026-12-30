@@ -2,6 +2,7 @@
 title: "Ereebo"
 aliases:
   - "Greeba"
+  - "Ereebo Mountain"
 tags:
   - place
   - isle-of-man

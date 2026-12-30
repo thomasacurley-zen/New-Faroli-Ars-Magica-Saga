@@ -30,7 +30,7 @@ Grog of [[Faroli]] formerly called Ratter, a nickname he has asked people to dro
 - **[[092 - Faroli Book 4, Chapter 20 -- Jenny Greenteeth|Ch. 92]]** — Struck by 'the bog' in the regio; glimpses Jenny's face trying to re-form as the party flees.
 - **[[093 - Faroli Book 4, Chapter 21 -- 1004-1005|Ch. 93]]** — Asks to be called by his real name, Ilwann; on night watch sees a short, stout figure with glinting eyes fall outside the gate and flee, babbling something like 'Zgygylmrph', and tracks it to the woods.
 - **[[098 - Faroli Book 4, Chapter 26 -- Proving Grounds|Ch. 98]]** — Joins the trip to [[Onchan]] and patches up the others; tries to tend the dying griffon.
-- **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Catches [[Bjorn]] on the climb to [[South Barrule]].
+- **[[099 - Faroli Book 4, Chapter 27 -- Sgoagh|Ch. 99]]** — Catches [[Bjorn]] on the climb to [[Wardfell|South Barrule]].
 
 ## Background
 

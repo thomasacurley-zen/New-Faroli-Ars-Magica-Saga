@@ -1,10 +1,10 @@
 ---
-title: "South Barrule"
+title: "Baldwin River"
 tags:
   - place
   - isle-of-man
 ---
 
-Mountain with an ancient cairn; source of the Wind Screams Auram vis.
+Runs south from [[Beinn y Phott]] to join the [[Glass River]] below [[Bibaloe Glen]].
 
 *Every chapter that mentions this page is listed under **Backlinks** below.*

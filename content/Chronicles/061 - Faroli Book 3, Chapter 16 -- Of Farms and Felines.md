@@ -19,7 +19,7 @@ source: https://rpggeek.com/thread/3526142/faroli-book-3-chapter-16-of-farms-and
 >
 > **People:** [[Brigid Cintyre]], [[Brother Cedric]], [[Brother Sylvanus]], [[Calypatric Cintyre]], [[Crispin]], [[Ealish Cintyre]], [[Flann Mainistrech]], [[Flynn]], [[Gerard]], [[Hotch]], [[Lugh Cintyre]], [[Mael Sechnail MacDomnail]], [[Seamus Cintyre]], [[Sorley Cintyre]], [[The Phynnodderee]]
 >
-> **Places:** [[Calf of Man]], [[Curragh Mooar]], [[Douglas]], [[Faroli]], [[Kirk St. Sanctan]], [[Old Faerie Bridge]], [[Port Soderick]], [[Rushen]], [[Rushen Abbey]], [[Silverburn river]], [[St. Ninian's Braid]], [[St. Runius's Abbey]], [[Whitestone Circle]]
+> **Places:** [[Calf of Man]], [[Curragh Mooar]], [[Douglas]], [[Faroli]], [[Kirk St. Sanctan]], [[Old Faerie Bridge]], [[Port Soderick]], [[Rushen]], [[Rushen Abbey]], [[Silverburn River]], [[St. Ninian's Braid]], [[St. Runius's Abbey]], [[Whitestone Circle]]
 >
 > **Groups:** [[Congress of Autumn]]
 

@@ -19,7 +19,7 @@ source: https://rpggeek.com/thread/3748787/faroli-book-4-chapter-25-king-of-mann
 >
 > **People:** [[Brian Boru]], [[Crispin]], [[Dory]], [[Earl of Orkney]], [[Emeric]], [[Eric]], [[Fredrik]], [[Hotch]], [[Isolda of Chelsea]], [[Jarl Gilli]], [[Ragnall mac Gofraid]], [[Sir Aedan]], [[Sir Eric]], [[Sir Finlo]], [[Sir Richard]], [[Sturri]], [[Sven Forkbeard]], [[William]]
 >
-> **Places:** [[Belfast]], [[Castle Leòdamas]], [[Castletown]], [[Faroli]], [[Isle of Islay]], [[Isle of Man]], [[Isle of Skye]]
+> **Places:** [[Belfast]], [[Castle Leòdamas]], [[Castletown]], [[Coastal Path]], [[Faroli]], [[Isle of Islay]], [[Isle of Man]], [[Isle of Skye]]
 >
 > **Things & creatures:** [[Disceptator]]
 

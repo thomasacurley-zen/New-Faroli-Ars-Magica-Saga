@@ -10,7 +10,7 @@ tags:
   - open-thread
 ---
 
-Bat-winged, human-shaped creatures three to four inches tall, carrying sickles or scythes, that hatch from spiky reddish seed pods and wither crops and trees. The pods hang thick in the pit under the [[Wardfell]].
+Bat-winged, human-shaped creatures three to four inches tall, carrying sickles or scythes, that hatch from spiky reddish seed pods and wither crops and trees. The pods hang thick in [[The Devil's Den]], the pit under the [[Wardfell]].
 
 ## Timeline
 

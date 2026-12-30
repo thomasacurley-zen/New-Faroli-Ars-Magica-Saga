@@ -5,6 +5,8 @@ tags:
   - isle-of-man
 ---
 
+A port on the southwest coast, just north of [[Cregneash]].
+
 ## Timeline
 
 - **[[088 - Faroli Book 4, Chapter 16 -- Fur Flies|Ch. 88]]** — The buggane terrorised its outskirts two nights before reaching [[Cregneash]].
