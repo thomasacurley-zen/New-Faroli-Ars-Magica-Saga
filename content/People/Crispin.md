@@ -8,7 +8,7 @@ tags:
 <!-- portraits -->
 ![[portrait-crispin-1.png|260]]
 
-Long-serving grog of [[Faroli]] and [[Hotch]]'s shield grog. Lost a foot saving Hotch's life but got it back.
+Long-serving grog of [[Faroli]] who is often [[Hotch]]'s shield grog. Lost a foot saving Hotch's life but got it back.
 
 ## Timeline
 
