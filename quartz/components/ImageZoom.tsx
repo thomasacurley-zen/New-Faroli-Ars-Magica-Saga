@@ -23,13 +23,12 @@ window.addEventListener("popstate", (e) => {
   } else if (again && again.slug === document.body.dataset.slug) {
     // the Forward button, after Back
     e.stopImmediatePropagation()
-    openImageZoom(again.src, again.alt, again.full, true)
+    openImageZoom(again.src, again.alt, true)
   }
 }, true)
 document.addEventListener("prenav", () => viewer?.remove())
 
-// full: start at full resolution instead of fitted to the screen
-function openImageZoom(src, alt, full = false, fromHistory = false) {
+function openImageZoom(src, alt, fromHistory = false) {
   const overlay = document.createElement("div")
   overlay.className = "image-zoom-overlay"
   const big = document.createElement("img")
@@ -141,18 +140,9 @@ function openImageZoom(src, alt, full = false, fromHistory = false) {
   document.body.appendChild(overlay)
   if (!fromHistory) {
     const slug = document.body.dataset.slug
-    history.pushState({ imageZoom: { src, alt, full, slug } }, "", location.href)
+    history.pushState({ imageZoom: { src, alt, slug } }, "", location.href)
   }
   viewer = { url: location.href, remove }
-  if (full) {
-    // as soon as the picture's size is known
-    const start = () => {
-      if (!overlay.isConnected || zoomed) return
-      if (big.naturalWidth) zoomTo(big.naturalWidth, overlay.clientWidth / 2, overlay.clientHeight / 2)
-      else requestAnimationFrame(start)
-    }
-    start()
-  }
 }
 function setupImageZoom() {
   const imgs = document.querySelectorAll("article img")
@@ -170,14 +160,14 @@ function setupImageZoom() {
     })
   })
 }
-// links marked data-image-zoom open their picture in the same viewer, zoomed in
+// links marked data-image-zoom open their picture in the same viewer, the whole picture showing
 // (Ctrl/Cmd/Shift-click still opens the file itself)
 document.addEventListener("click", (e) => {
   const link = e.target.closest?.("a[data-image-zoom]")
   if (!link || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return
   e.preventDefault()
   e.stopPropagation()
-  openImageZoom(link.href, link.dataset.imageZoom, true)
+  openImageZoom(link.href, link.dataset.imageZoom)
 })
 document.addEventListener("nav", setupImageZoom)
 `
