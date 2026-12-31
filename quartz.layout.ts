@@ -26,6 +26,7 @@ export const defaultContentPageLayout: PageLayout = {
     Component.ArticleTitle(),
     Component.ContentMeta(),
     Component.TagList(),
+    Component.MapLink(),
     Component.QuickLinks({ place: "top" }),
   ],
   left: [

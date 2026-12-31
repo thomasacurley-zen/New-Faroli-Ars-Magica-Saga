@@ -29,6 +29,9 @@ Tom has approved light corrections to chapter text for consistency: the creature
   The Seasons page must stay in chronological order (Tom, 26 Dec 2026): section lists sort by title (`FolderPage` in `quartz.config.ts`).
 - `attachments/`: images, with short descriptive kebab-case names.
 - Quick links to the two maps, on the home page and the Chronicles list: `quartz/components/QuickLinks.tsx`.
+- "See it on the 3D map" (Tom, 31 Dec 2026): every page in `Places/` tagged `isle-of-man`, and Faroli's, gets the link by itself
+  (`quartz/components/MapLink.tsx`). The map finds the place by the page's name, so when a place page is added or renamed, the map's own
+  list (`isle-wiki.js` on the Claude page "The Calf of Man in 3D") needs the same name.
 - `index.md`: home page; keep its "Latest chapters" list current.
 
 ## Adding a new chapter (Tom pastes the posted text into chat)

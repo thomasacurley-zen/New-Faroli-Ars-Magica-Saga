@@ -25,6 +25,7 @@ import Flex from "./Flex"
 import ConditionalRender from "./ConditionalRender"
 import ImageZoom from "./ImageZoom"
 import QuickLinks from "./QuickLinks"
+import MapLink from "./MapLink"
 
 export {
   ArticleTitle,
@@ -54,4 +55,5 @@ export {
   ConditionalRender,
   ImageZoom,
   QuickLinks,
+  MapLink,
 }
