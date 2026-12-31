@@ -24,6 +24,7 @@ import Comments from "./Comments"
 import Flex from "./Flex"
 import ConditionalRender from "./ConditionalRender"
 import ImageZoom from "./ImageZoom"
+import QuickLinks from "./QuickLinks"
 
 export {
   ArticleTitle,
@@ -52,4 +53,5 @@ export {
   Flex,
   ConditionalRender,
   ImageZoom,
+  QuickLinks,
 }
