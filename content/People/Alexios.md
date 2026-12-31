@@ -6,7 +6,7 @@ tags:
 ---
 
 <!-- portraits -->
-<img src="https://files.d20.io/images/439240332/mHG-b9qL5ekvYuhB40YtgQ/med.jpg?1746146681" alt="Alexios" width="260">
+![[portrait-alexios-1.png|260]]
 
 *Grog of [[Faroli]].*
 
