@@ -1,5 +1,6 @@
 // Faroli: click an image that is shown smaller than its real size to open it
 // full screen; click again to see it at full resolution and scroll around it.
+// Ctrl+wheel zooms the open picture in and out; drag it to move around.
 // Also used by QuickLinks, through links with a data-image-zoom attribute.
 import { QuartzComponent, QuartzComponentConstructor } from "./types"
 
@@ -15,16 +16,59 @@ function openImageZoom(src, alt) {
   overlay.appendChild(big)
   const close = () => { overlay.remove(); document.removeEventListener("keydown", onKey) }
   const onKey = (e) => { if (e.key === "Escape") close() }
+
+  // fit = the width that fits the screen; zoomed = an explicit width is set
+  let fit = 0, zoomed = false
+  const zoomTo = (width, x, y) => {
+    if (!big.naturalWidth) return
+    const r = big.getBoundingClientRect()
+    if (!zoomed) fit = r.width
+    const fx = (x - r.left) / r.width, fy = (y - r.top) / r.height
+    const w = Math.min(width, Math.max(big.naturalWidth * 2, fit))
+    zoomed = w > fit * 1.01
+    overlay.classList.toggle("zoomed", zoomed)
+    big.style.width = zoomed ? w + "px" : ""
+    // keep the spot under the pointer where it is
+    const n = big.getBoundingClientRect()
+    overlay.scrollLeft += n.left + fx * n.width - x
+    overlay.scrollTop += n.top + fy * n.height - y
+  }
+
+  // Ctrl+wheel (or a trackpad pinch) zooms the picture, not the browser page
+  overlay.addEventListener("wheel", (e) => {
+    if (!e.ctrlKey && !e.metaKey) return
+    e.preventDefault()
+    const d = e.deltaMode === 1 ? e.deltaY * 33 : e.deltaY
+    const step = Math.max(-0.2, Math.min(0.2, -d * (Math.abs(d) < 40 ? 0.01 : 0.002)))
+    zoomTo(big.getBoundingClientRect().width * Math.exp(step), e.clientX, e.clientY)
+  }, { passive: false })
+
+  // drag with the mouse to move around a zoomed picture
+  let drag = null, dragged = false
+  big.draggable = false
+  big.addEventListener("pointerdown", (e) => {
+    dragged = false
+    if (!zoomed || e.pointerType !== "mouse" || e.button !== 0) return
+    drag = { x: e.clientX, y: e.clientY, l: overlay.scrollLeft, t: overlay.scrollTop }
+    big.setPointerCapture(e.pointerId)
+  })
+  big.addEventListener("pointermove", (e) => {
+    if (!drag) return
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y
+    if (Math.abs(dx) + Math.abs(dy) > 4) dragged = true
+    if (!dragged) return
+    overlay.scrollLeft = drag.l - dx
+    overlay.scrollTop = drag.t - dy
+  })
+  const endDrag = () => { drag = null }
+  big.addEventListener("pointerup", endDrag)
+  big.addEventListener("pointercancel", endDrag)
+
+  // a plain click switches between fitting the screen and full resolution
   overlay.addEventListener("click", (e) => {
-    if (e.target === big) {
-      const r = big.getBoundingClientRect()
-      const fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height
-      overlay.classList.toggle("full")
-      if (overlay.classList.contains("full")) {
-        overlay.scrollLeft = fx * big.naturalWidth - overlay.clientWidth / 2
-        overlay.scrollTop = fy * big.naturalHeight - overlay.clientHeight / 2
-      }
-    } else close()
+    if (dragged) { dragged = false; return }
+    if (e.target === big) zoomTo(zoomed ? 0 : big.naturalWidth, e.clientX, e.clientY)
+    else close()
   })
   document.addEventListener("keydown", onKey)
   document.body.appendChild(overlay)
@@ -67,8 +111,9 @@ article img.zoomable { cursor: zoom-in; }
 .image-zoom-overlay img {
   max-width: 96vw; max-height: 96vh; margin: auto; cursor: zoom-in; border-radius: 0;
 }
-.image-zoom-overlay.full { display: block; }
-.image-zoom-overlay.full img { max-width: none; max-height: none; cursor: zoom-out; }
+.image-zoom-overlay img { flex: none; }
+.image-zoom-overlay.zoomed img { max-width: none; max-height: none; height: auto; cursor: grab; }
+.image-zoom-overlay.zoomed img:active { cursor: grabbing; }
 `
 
 export default (() => ImageZoom) satisfies QuartzComponentConstructor
