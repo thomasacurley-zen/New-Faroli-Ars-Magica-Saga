@@ -10,8 +10,7 @@ tags:
 
 Young magus of [[Faroli]] who emphasizes Aquam. His sigil shows as monochrome flames. Played by Tom.
 
-- Hopes to become [[Disceptator]] for an extended term.
-- [[Crispin]] serves as his shield grog.
+- [[Crispin]] often serves as his shield grog.
 
 ## Timeline
 
