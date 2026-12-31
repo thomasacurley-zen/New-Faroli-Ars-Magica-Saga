@@ -8,7 +8,7 @@ tags:
 ---
 
 <!-- portraits -->
-<img src="https://files.d20.io/images/439231814/BlbBV4-NoWFnfBvOvBU2FQ/med.jpg?1746142327" alt="Isolda of Chelsea" width="260">
+![[portrait-isolda-of-chelsea-1.jpg|460]] <img src="https://files.d20.io/images/439231814/BlbBV4-NoWFnfBvOvBU2FQ/med.jpg?1746142327" alt="Isolda of Chelsea" width="260">
 
 Member of the [[Faroli]] household who understands polite society. Carries the enchanted badge that lets her go up to the magi's floor past the [[Guardian Statue]]. Played by Peter.
 

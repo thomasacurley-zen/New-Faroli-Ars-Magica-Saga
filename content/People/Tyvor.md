@@ -6,7 +6,7 @@ tags:
 ---
 
 <!-- portraits -->
-![[portrait-tyvor-1.webp|260]]
+![[portrait-tyvor-2.jpg|460]]
 
 Smith at [[Faroli]].
 

@@ -4,6 +4,9 @@ tags:
   - companion
 ---
 
+<!-- portraits -->
+![[portrait-boyd-1.jpg|260]]
+
 Local of the [[Isle of Man]] who knows its roads and tales; being sized up by [[Faroli]]. Played by Tom.
 
 ## Timeline

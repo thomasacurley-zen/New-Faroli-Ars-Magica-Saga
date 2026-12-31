@@ -6,7 +6,7 @@ tags:
 ---
 
 <!-- portraits -->
-<img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXdjgj8JjNsJhpu24bNLArHVbWWvVcz7bPEC0sz7A89GQgK4VTefdinnqIOQFUPkxVXSJC8ZM14lyzinGNHRVePXrMIjJR41_xAh7MIhOC0DSKv-zq6tKJQKCTlladGyu2G7lBiq?key=bVmevWuxh0Ug0iLOxVW5oUqL" alt="Fredrik" width="260">
+![[portrait-fredrik-1.jpg|260]] <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXdjgj8JjNsJhpu24bNLArHVbWWvVcz7bPEC0sz7A89GQgK4VTefdinnqIOQFUPkxVXSJC8ZM14lyzinGNHRVePXrMIjJR41_xAh7MIhOC0DSKv-zq6tKJQKCTlladGyu2G7lBiq?key=bVmevWuxh0Ug0iLOxVW5oUqL" alt="Fredrik" width="260">
 
 Long-serving grog of [[Faroli]], best friend of [[Emeric]]; keen-eyed but dull-eared, and a crack shot with the longbow.
 

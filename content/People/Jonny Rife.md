@@ -10,7 +10,7 @@ tags:
 ---
 
 <!-- portraits -->
-<img src="https://files.d20.io/images/448805852/40Dluyi85-N-SR65KCVswQ/med.png?1752578476" alt="Jonny Rife" width="260">
+![[portrait-jonny-rife-1.jpg|260]] <img src="https://files.d20.io/images/448805852/40Dluyi85-N-SR65KCVswQ/med.png?1752578476" alt="Jonny Rife" width="260">
 
 Grog of [[Faroli]]: a dice cheat with keen hearing and a sling, and none too brave.
 

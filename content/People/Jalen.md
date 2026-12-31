@@ -8,7 +8,7 @@ tags:
 ---
 
 <!-- portraits -->
-![[portrait-jalen-1.png|260]]
+![[portrait-jalen-2.jpg|260]] ![[portrait-jalen-1.png|260]]
 
 Magus of [[Faroli]] whose strength is Perdo. His Twilight scar is a shadow that shows only while he is invisible. Played by Jon. First found as Galen, an apprentice of [[Rileh]] from long ago who fled his own gauntlet and was held for years by a gnome in faerie; a monstrous white rabbit took his hand and ear.
 

@@ -6,7 +6,7 @@ tags:
 ---
 
 <!-- portraits -->
-![[portrait-william-1.png|260]]
+![[portrait-william-2.jpg|260]] ![[portrait-william-1.png|260]]
 
 One of [[Faroli]]'s longest-serving grogs, and a gambler.
 

@@ -6,7 +6,7 @@ tags:
 ---
 
 <!-- portraits -->
-![[portrait-dory-1.png|260]]
+![[portrait-dory-2.jpg|460]] ![[portrait-dory-1.png|260]]
 
 Young, fiery Irish grog of [[Faroli]]; daughter of [[Anghus]] and [[Maia]], sister of [[Keelan]]. Her family was rescued in Eire by Faroli grogs.
 

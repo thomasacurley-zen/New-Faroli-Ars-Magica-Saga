@@ -5,6 +5,9 @@ tags:
   - faroli
 ---
 
+<!-- portraits -->
+![[portrait-griffen-1.jpg|260]]
+
 Magus of [[Faroli]] with a talent for Terram magic. Played by Mike.
 
 - Served as [[Disceptator]] in 1004.

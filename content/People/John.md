@@ -8,7 +8,7 @@ tags:
 ---
 
 <!-- portraits -->
-![[portrait-john-1.png|260]]
+![[portrait-john-2.jpg|260]] ![[portrait-john-1.png|260]]
 
 Ferryman between the [[Isle of Man]] and [[Faroli]] on the [[Calf of Man]]. A sailor shipwrecked on the Calf with the apprentices, brother of [[William]], with a knack for noticing things.
 

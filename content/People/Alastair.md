@@ -6,7 +6,7 @@ tags:
 ---
 
 <!-- portraits -->
-<img src="https://files.d20.io/images/426817252/GT9-df8GzdiNBh-BAOrDhw/med.png?1738205588" alt="Alastair" width="260">
+![[portrait-alastair-1.jpg|460]] <img src="https://files.d20.io/images/426817252/GT9-df8GzdiNBh-BAOrDhw/med.png?1738205588" alt="Alastair" width="260">
 
 Companion of [[Faroli]] (formerly one of its grogs) who commands the guard when [[Sir Richard]] is away. Fatherly toward [[Dory]]. Played by Jon.
 

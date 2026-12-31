@@ -6,7 +6,7 @@ tags:
 ---
 
 <!-- portraits -->
-<img src="https://files.d20.io/images/426815204/9WhxiKtTGwQT7-WKkWs8LA/med.png?1738204411" alt="Leofric" width="260">
+![[portrait-leofric-1.jpg|260]] <img src="https://files.d20.io/images/426815204/9WhxiKtTGwQT7-WKkWs8LA/med.png?1738204411" alt="Leofric" width="260">
 
 Grog in charge of the [[Faroli]] grogs on the Sgoagh hunt; [[Jalen]]'s shield grog.
 

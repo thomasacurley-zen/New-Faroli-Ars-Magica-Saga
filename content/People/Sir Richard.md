@@ -6,7 +6,7 @@ tags:
 ---
 
 <!-- portraits -->
-![[portrait-sir-richard-1.png|260]]
+![[portrait-sir-richard-2.jpg|460]]
 
 Dispossessed knight who has sworn allegiance to [[Faroli]] and is its Captain of the Guard. Played by Mike.
 

@@ -6,7 +6,7 @@ tags:
 ---
 
 <!-- portraits -->
-<img src="https://files.d20.io/images/439240211/1frk6TcEHgbn5BXjSyN9hg/med.jpg?1746146616" alt="Leser" width="260">
+![[portrait-leser-1.jpg|260]] <img src="https://files.d20.io/images/439240211/1frk6TcEHgbn5BXjSyN9hg/med.jpg?1746146616" alt="Leser" width="260">
 
 *Grog of [[Faroli]].*
 
